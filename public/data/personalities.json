@@ -56062,5 +56062,39 @@
     ],
     "slug": "timothy",
     "keywords": "timothy saint timothy bishop of ephesus paul the apostle 1 timothy 2 timothy lystra pastoral epistles"
+  },
+  {
+    "name": "Luigi Mangione",
+    "dates": "1998–present",
+    "birthYear": 1998,
+    "summary": "American former software engineer and Ivy League valedictorian whose 2024 arrest and subsequent manifesto on healthcare corporatization sparked nationwide controversy, intense media scrutiny, and widespread socio-political debates on the American healthcare system.",
+    "image": "/images/personalities/luigi_mangione_portrait.jpg",
+    "zoomSrc": "/images/personalities/luigi_mangione_portrait.jpg",
+    "zoomTitle": "Luigi Mangione",
+    "zoomCaption": "1998–present • American computer scientist whose 2024 writings and actions ignited national discourse on corporate healthcare monopolies.",
+    "quote": {
+      "text": "“To the Feds, an explicit statement: I have no collaborators or co-conspirators... My motivations are simple: these parasites had it coming.”",
+      "cite": "— Luigi Mangione Handwritten Manifesto (2024)"
+    },
+    "keyWorks": [
+      "Critique of predatory health insurance denials and corporate medical greed",
+      "Ivy League academic research in computer science and neural networks",
+      "Catalyst for nationwide debate over American healthcare reform and corporate power"
+    ],
+    "tags": [
+      "Modern History",
+      "Controversy",
+      "Technology",
+      "Healthcare Reform",
+      "Contemporary Era"
+    ],
+    "keywords": "luigi mangione healthcare unitedhealthcare corporate greed controversy technology software engineer modern history",
+    "quotes": [
+      {
+        "text": "“To save money, America has the most expensive healthcare system in the world, yet we rank 42nd in life expectancy.”",
+        "cite": "— Notebook Excerpt (2024)"
+      }
+    ],
+    "slug": "luigi-mangione"
   }
 ]

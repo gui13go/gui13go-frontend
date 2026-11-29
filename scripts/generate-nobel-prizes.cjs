@@ -1242,6 +1242,7 @@ const entries = [
       { class: "nobel-year-badge", text: "2016" }
     ],
     meta: "American Singer-Songwriter & Poet • 'Blowin' in the Wind' & 'Like a Rolling Stone'",
+    img: "/images/personalities_thumbs/bob_dylan_portrait.webp",
     initials: "BD",
     personaLink: { href: "/gallery/personalities/bob-dylan/", text: "Talk to Dylan &rarr;" },
     breakthroughLabel: "The Award Citation",
@@ -1254,6 +1255,7 @@ const entries = [
   // 59. Toni Morrison
   {
     name: "Toni Morrison",
+    img: "/images/personalities_thumbs/toni_morrison_portrait.webp",
     category: "Literature",
     special: "personality",
     year: "1993",
@@ -1283,6 +1285,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1975" }
     ],
     meta: "Soviet Nuclear Physicist & Dissident • Father of the Soviet Hydrogen Bomb",
+    img: "/images/personalities_thumbs/andrei_sakharov_portrait.webp",
     initials: "AS",
     personaLink: { href: "/gallery/personalities/andrei-sakharov/", text: "Talk to Sakharov &rarr;" },
     breakthroughLabel: "The Cause & Citation",
@@ -1304,6 +1307,7 @@ const entries = [
       { class: "nobel-double-badge", text: "★ 1st African Woman" }
     ],
     meta: "Kenyan Environmental & Political Activist • Founder of the Green Belt Movement",
+    img: "/images/personalities_thumbs/wangari_maathai_portrait.webp",
     initials: "WM",
     personaLink: { href: "/gallery/personalities/wangari-maathai/", text: "Talk to Maathai &rarr;" },
     breakthroughLabel: "The Cause & Citation",
@@ -1316,6 +1320,7 @@ const entries = [
   // 62. Lech Wałęsa
   {
     name: "Lech Wałęsa",
+    img: "/images/personalities_thumbs/lech_wa_sa_portrait.webp",
     category: "Peace",
     special: "personality",
     year: "1983",
@@ -1344,6 +1349,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1970" }
     ],
     meta: "Russian Novelist & Historian • 'The Gulag Archipelago' & 'One Day in the Life of Ivan Denisovich'",
+    img: "/images/personalities_thumbs/aleksandr-solzhenitsyn_portrait.webp",
     initials: "AS",
     personaLink: { href: "/gallery/personalities/aleksandr-solzhenitsyn/", text: "Talk to Solzhenitsyn &rarr;" },
     breakthroughLabel: "The Award Citation",
@@ -1365,6 +1371,7 @@ const entries = [
       { class: "nobel-double-badge", text: "★ 1st Non-European" }
     ],
     meta: "Bengali Polymath, Poet & Philosopher • 'Gitanjali' • Composer of Two National Anthems",
+    img: "/images/personalities_thumbs/rabindranath-tagore_portrait.webp",
     initials: "RT",
     personaLink: { href: "/gallery/personalities/rabindranath-tagore/", text: "Talk to Tagore &rarr;" },
     breakthroughLabel: "The Award Citation",
@@ -1385,6 +1392,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1929" }
     ],
     meta: "German Novelist, Essayist & Social Critic • 'Buddenbrooks' & 'The Magic Mountain'",
+    img: "/images/personalities_thumbs/thomas-mann_portrait.webp",
     initials: "TM",
     personaLink: { href: "/gallery/personalities/thomas-mann/", text: "Talk to Mann &rarr;" },
     breakthroughLabel: "The Award Citation",
@@ -1405,6 +1413,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1991" }
     ],
     meta: "British-American Economist • University of Chicago • 'The Nature of the Firm' & Coase Theorem",
+    img: "/images/personalities_thumbs/ronald_coase_portrait.webp",
     initials: "RC",
     personaLink: { href: "/gallery/personalities/ronald-coase/", text: "Talk to Coase &rarr;" },
     breakthroughLabel: "The Breakthrough (In Plain English)",
@@ -1426,6 +1435,7 @@ const entries = [
       { class: "nobel-double-badge", text: "★ Youngest at 51" }
     ],
     meta: "American Mathematical Economist • Stanford & Harvard • Youngest Economics Laureate",
+    img: "/images/personalities_thumbs/kenneth_arrow_portrait.webp",
     initials: "KA",
     personaLink: { href: "/gallery/personalities/kenneth-arrow/", text: "Talk to Arrow &rarr;" },
     breakthroughLabel: "The Breakthrough (In Plain English)",
@@ -1446,6 +1456,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1960" }
     ],
     meta: "American Physical Chemist • University of Chicago & UCLA • Inventor of Radiocarbon Dating",
+    img: "/images/personalities_thumbs/willard-libby_portrait.webp",
     initials: "WL",
     personaLink: { href: "/gallery/personalities/willard-libby/", text: "Talk to Libby &rarr;" },
     breakthroughLabel: "The Breakthrough (In Plain English)",
@@ -1466,6 +1477,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1988" }
     ],
     meta: "American Pharmacologist & Biochemist • Burroughs Wellcome • Rational Drug Design",
+    img: "/images/personalities_thumbs/gertrude-elion_portrait.webp",
     initials: "GE",
     personaLink: { href: "/gallery/personalities/gertrude-elion/", text: "Talk to Elion &rarr;" },
     breakthroughLabel: "The Breakthrough (In Plain English)",
@@ -1486,6 +1498,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1956" }
     ],
     meta: "German Surgical Resident • Eberswalde • Pioneer of Human Cardiac Catheterization",
+    img: "/images/personalities_thumbs/werner-forssmann_portrait.webp",
     initials: "WF",
     personaLink: { href: "/gallery/personalities/werner-forssmann/", text: "Talk to Forssmann &rarr;" },
     breakthroughLabel: "The Breakthrough (In Plain English)",
@@ -1505,6 +1518,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1908" }
     ],
     meta: "New Zealand-born British Nuclear Physicist • Father of Nuclear Physics",
+    img: "/images/personalities_thumbs/ernest-rutherford_portrait.webp",
     initials: "ER",
     personaLink: { href: "/gallery/personalities/ernest-rutherford/", text: "Talk to Rutherford &rarr;" },
     breakthroughLabel: "The Breakthrough (In Plain English)",
@@ -1525,6 +1539,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1962" }
     ],
     meta: "American Molecular Biologist • Cavendish Laboratory • Co-discoverer of DNA Double Helix",
+    img: "/images/personalities_thumbs/james-d-watson_portrait.webp",
     initials: "JW",
     personaLink: { href: "/gallery/personalities/james-d-watson/", text: "Talk to Watson &rarr;" },
     versusLink: { href: "/gallery/versus/crick-watson-x-pauling/", text: "Watson & Crick vs Pauling" },
@@ -1546,6 +1561,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1949" }
     ],
     meta: "American Novelist • Mississippi • Master of the Modern Stream-of-Consciousness",
+    img: "/images/personalities_thumbs/william-faulkner_portrait.webp",
     initials: "WF",
     personaLink: { href: "/gallery/personalities/william-faulkner/", text: "Talk to Faulkner &rarr;" },
     versusLink: { href: "/gallery/versus/hemingway-x-faulkner/", text: "Hemingway vs Faulkner" },
@@ -1567,6 +1583,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1962" }
     ],
     meta: "American Author • Salinas, California • Voice of the Working Class and Great Depression",
+    img: "/images/personalities_thumbs/john-steinbeck_portrait.webp",
     initials: "JS",
     personaLink: { href: "/gallery/personalities/john-steinbeck/", text: "Talk to Steinbeck &rarr;" },
     breakthroughLabel: "The Breakthrough (In Plain English)",
@@ -1587,6 +1604,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1979" }
     ],
     meta: "Albanian-Indian Catholic Nun • Calcutta • Founder of the Missionaries of Charity",
+    img: "/images/personalities_thumbs/mother-teresa_portrait.webp",
     initials: "MT",
     personaLink: { href: "/gallery/personalities/mother-teresa/", text: "Talk to Mother Teresa &rarr;" },
     breakthroughLabel: "The Breakthrough (In Plain English)",
@@ -1607,6 +1625,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1952" }
     ],
     meta: "Alsatian Theologian, Organist, Philosopher & Physician • Lambaréné, Gabon",
+    img: "/images/personalities_thumbs/albert-schweitzer_portrait.webp",
     initials: "AS",
     personaLink: { href: "/gallery/personalities/albert-schweitzer/", text: "Talk to Schweitzer &rarr;" },
     breakthroughLabel: "The Breakthrough (In Plain English)",
@@ -1627,6 +1646,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1931" }
     ],
     meta: "American Social Worker, Reformer & Activist • Chicago • Co-founder of Hull House",
+    img: "/images/personalities_thumbs/jane-addams_portrait.webp",
     initials: "JA",
     personaLink: { href: "/gallery/personalities/jane-addams/", text: "Talk to Addams &rarr;" },
     breakthroughLabel: "The Breakthrough (In Plain English)",
@@ -1639,6 +1659,7 @@ const entries = [
   // 78. Theodore Roosevelt
   {
     name: "Theodore Roosevelt",
+    img: "/images/personalities_thumbs/theodore_roosevelt_portrait.webp",
     category: "Peace",
     special: "personality",
     year: "1906",
@@ -1667,6 +1688,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1919" }
     ],
     meta: "28th President of the United States • Architect of the League of Nations & Fourteen Points",
+    img: "/images/personalities_thumbs/woodrow-wilson_portrait.webp",
     initials: "WW",
     personaLink: { href: "/gallery/personalities/woodrow-wilson/", text: "Talk to Wilson &rarr;" },
     breakthroughLabel: "The Breakthrough (In Plain English)",
@@ -1709,6 +1731,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1901" }
     ],
     meta: "German Physiologist • First Winner of the Nobel Prize in Physiology or Medicine",
+    img: "/images/personalities_thumbs/emil-von-behring_portrait.webp",
     initials: "EB",
     personaLink: { href: "/gallery/personalities/emil-von-behring/", text: "Talk to Behring &rarr;" },
     breakthroughLabel: "The Breakthrough (In Plain English)",
@@ -1729,6 +1752,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1908" }
     ],
     meta: "German Physician & Immunologist • Father of Chemotherapy & 'Magic Bullet' Concept",
+    img: "/images/personalities_thumbs/paul-ehrlich_portrait.webp",
     initials: "PE",
     personaLink: { href: "/gallery/personalities/paul-ehrlich/", text: "Talk to Ehrlich &rarr;" },
     breakthroughLabel: "The Breakthrough (In Plain English)",
@@ -1749,6 +1773,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1933" }
     ],
     meta: "American Evolutionary Biologist & Geneticist • Columbia 'Fly Room' • Chromosome Theory",
+    img: "/images/personalities_thumbs/thomas-hunt-morgan_portrait.webp",
     initials: "TM",
     personaLink: { href: "/gallery/personalities/thomas-hunt-morgan/", text: "Talk to Morgan &rarr;" },
     breakthroughLabel: "The Breakthrough (In Plain English)",
@@ -1769,6 +1794,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1979" }
     ],
     meta: "British Electrical Engineer • EMI Laboratories • Inventor of the CT Scanner",
+    img: "/images/personalities_thumbs/godfrey-newbold-hounsfield_portrait.webp",
     initials: "GH",
     personaLink: { href: "/gallery/personalities/godfrey-newbold-hounsfield/", text: "Talk to Hounsfield &rarr;" },
     breakthroughLabel: "The Breakthrough (In Plain English)",
@@ -1789,6 +1815,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1934" }
     ],
     meta: "Italian Dramatist, Novelist & Poet • Agrigento, Sicily • Innovator of Modern Meta-Theatre",
+    img: "/images/personalities_thumbs/luigi-pirandello_portrait.webp",
     initials: "LP",
     personaLink: { href: "/gallery/personalities/luigi-pirandello/", text: "Talk to Pirandello &rarr;" },
     breakthroughLabel: "The Breakthrough (In Plain English)",
@@ -2052,6 +2079,7 @@ const entries = [
       { class: "nobel-year-badge", text: "Founder (1895)" }
     ],
     meta: "Swedish Chemist, Engineer & Industrialist • Inventor of Dynamite • Prize Founder",
+    img: "/images/personalities_thumbs/alfred-nobel_portrait.webp",
     initials: "AN",
     personaLink: { href: "/gallery/personalities/alfred-nobel/", text: "Talk to Nobel &rarr;" },
     breakthroughLabel: "The Breakthrough (In Plain English)",
@@ -2073,6 +2101,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1957 Snub" }
     ],
     meta: "Chinese-American Experimental Physicist • Columbia University • 'First Lady of Physics'",
+    img: "/images/personalities_thumbs/chien-shiung_wu_portrait.webp",
     initials: "CW",
     personaLink: { href: "/gallery/personalities/chien-shiung-wu/", text: "Talk to Wu &rarr;" },
     breakthroughLabel: "The Breakthrough (In Plain English)",
@@ -2095,6 +2124,7 @@ const entries = [
     ],
     meta: "American Virologist • University of Pittsburgh • Developer of the Inactivated Polio Vaccine",
     versusLink: { href: "/gallery/versus/salk-x-sabin/", text: "Salk vs Sabin" },
+    img: "/images/personalities_thumbs/jonas_salk_portrait.webp",
     initials: "JS",
     personaLink: { href: "/gallery/personalities/jonas-salk/", text: "Talk to Salk &rarr;" },
     breakthroughLabel: "The Breakthrough (In Plain English)",
@@ -2115,6 +2145,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1929" }
     ],
     meta: "English Biochemist • Cambridge • Discoverer of Essential Vitamins & Tryptophan",
+    img: "/images/personalities_thumbs/frederick-hopkins_portrait.webp",
     initials: "FH",
     personaLink: { href: "/gallery/personalities/frederick-hopkins/", text: "Talk to Hopkins &rarr;" },
     breakthroughLabel: "The Breakthrough (In Plain English)",
@@ -2136,6 +2167,7 @@ const entries = [
       { class: "nobel-year-badge", text: "1926 Error" }
     ],
     meta: "Danish Pathologist • University of Copenhagen • The Famous Parasite-Cancer Error",
+    img: "/images/personalities_thumbs/johannes-fibiger_portrait.webp",
     initials: "JF",
     personaLink: { href: "/gallery/personalities/johannes-fibiger/", text: "Talk to Fibiger &rarr;" },
     breakthroughLabel: "The Breakthrough (In Plain English)",
