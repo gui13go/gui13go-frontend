@@ -78,6 +78,12 @@ const HUB_META = {
       'Interactive utilities, focus timers, currency visualizers, and performance benchmarking tools.',
     image: '/favicon.svg',
   },
+  '/tools/open-webui/': {
+    title: 'Open WebUI | Self-Hosted AI Workspace',
+    description:
+      'Self-hosted multi-model AI workspace running on mss1 via Cloudflare Tunnel with local Ollama inference, RAG pipelines, and persistent chat history.',
+    image: '/favicon.svg',
+  },
   '/geolayers/': {
     title: 'GeoLayers & Geospatial Intelligence | Gui13go',
     description:
@@ -109,9 +115,6 @@ const ALIASES = {
   'usa-nuked-greenland-1968': 'usa-dropped-nukes-on-greenland',
   'usa-nuked-spain-1966': 'usa-dropped-nukes-on-spain',
   'reveolution-os-review': 'revolution-os-review',
-  'turing-test': 'turing-eva-test',
-  'eva-test': 'turing-eva-test',
-  'turing-eva': 'turing-eva-test',
   'revolution-os-timeline': 'revolution-os',
   'j4ck3s0n': 'j4ck3s0n-the-hacker',
   'j4ck3s0n-hacker': 'j4ck3s0n-the-hacker',
@@ -553,6 +556,25 @@ export async function prerenderAll() {
       </main>
     `,
     outPath: path.join(DIST_DIR, 'status', 'index.html'),
+  })
+
+  // 5b. Open WebUI Workspace (/tools/open-webui/)
+  tasks.push({
+    route: '/tools/open-webui/',
+    content: `
+      <main class="main" style="max-width: 1040px; margin: 0 auto; padding: 24px 20px 80px;">
+        <header class="gallery-header" style="margin-bottom: 28px;">
+          <div class="gallery-breadcrumbs">
+            <a href="/">Home</a> <span>/</span> <a href="/tools/">Tools</a> <span>/</span> <span>Open WebUI</span>
+          </div>
+          <h1 class="gallery-title">Open WebUI Workspace</h1>
+          <p class="gallery-subtitle">
+            Self-hosted multi-model AI workspace running on mss1 via Cloudflare Tunnel with local Ollama inference, RAG pipelines, and persistent chat history.
+          </p>
+        </header>
+      </main>
+    `,
+    outPath: path.join(DIST_DIR, 'tools', 'open-webui', 'index.html'),
   })
 
   // 6. Agora Swarm Chamber routes (/agents/agora/ and /agents/agora-swarm/)

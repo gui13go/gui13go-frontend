@@ -19,6 +19,9 @@ const NotFoundPage = lazy(() =>
 const SwarmRoom = lazy(() =>
   import('./pages/SwarmRoom').then((m) => ({ default: m.SwarmRoom }))
 )
+const OpenWebUIPage = lazy(() =>
+  import('./pages/OpenWebUIPage').then((m) => ({ default: m.OpenWebUIPage }))
+)
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -79,6 +82,12 @@ export function App() {
             <Route path="agents/agora/" element={<SwarmRoom />} />
             <Route path="agents/agora-swarm" element={<SwarmRoom />} />
             <Route path="agents/agora-swarm/" element={<SwarmRoom />} />
+
+            {/* Dedicated Open WebUI Workspace Hub */}
+            <Route path="tools/open-webui" element={<OpenWebUIPage />} />
+            <Route path="tools/open-webui/" element={<OpenWebUIPage />} />
+            <Route path="tools/openwebui" element={<OpenWebUIPage />} />
+            <Route path="tools/openwebui/" element={<OpenWebUIPage />} />
 
             {/* Individual Interactive Items and Articles */}
             <Route path="agents/:slug" element={<DynamicItemPage section="rendered_agents" />} />

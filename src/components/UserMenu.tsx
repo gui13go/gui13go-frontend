@@ -1,7 +1,8 @@
 import React, { useState, useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
-import { Sparkles, ChevronDown, LogOut, Bot, Activity, Shield } from 'lucide-react'
+import { Sparkles, ChevronDown, LogOut, Bot, Activity, Shield, ExternalLink } from 'lucide-react'
 import { useSession, signOut } from '../lib/auth-client'
+import { OPEN_WEBUI_URL } from '../config/api'
 import { AuthModal } from './AuthModal'
 
 export const UserMenu: React.FC = () => {
@@ -129,6 +130,18 @@ export const UserMenu: React.FC = () => {
             <Activity size={15} style={{ color: '#34d399' }} />
             <span>Ollama Cluster Status</span>
           </Link>
+
+          <a
+            href={OPEN_WEBUI_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="user-nav-dropdown-item"
+            onClick={() => setDropdownOpen(false)}
+          >
+            <Sparkles size={15} style={{ color: '#60a5fa' }} />
+            <span style={{ flex: 1 }}>Open WebUI</span>
+            <ExternalLink size={13} style={{ opacity: 0.65 }} />
+          </a>
 
           {isAdmin && (
             <div

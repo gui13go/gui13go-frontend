@@ -107,6 +107,18 @@ const FEATURED_ITEMS: HighlightedItem[] = [
       'An exhaustive technical dissection of automated dictionary attacks, distributed password spraying, and offline hash cracking against authentication endpoints with resilient Linux defense architectures.',
     tags: ['Security', 'Linux', 'Authentication'],
   },
+  {
+    id: 'open-webui',
+    title: 'Open WebUI: Self-Hosted AI Workspace',
+    url: '/tools/open-webui/',
+    badge: 'Tool',
+    metaLeft: 'Self-Hosted AI',
+    metaRight: 'Node mss1',
+    image: '/images/tools/open-webui-cover.webp',
+    summary:
+      'Private multi-model AI workspace hosted on mss1 via Cloudflare Tunnel — combining local Ollama CPU inference, document RAG collections, interactive code artifacts, and isolated workspace sessions.',
+    tags: ['OpenWebUI', 'Ollama', 'SelfHosted', 'AI'],
+  },
 ]
 
 const getBadgeConfig = (
@@ -381,7 +393,7 @@ export const HomePage: React.FC = () => {
               </div>
               <p style={{ margin: 0, fontSize: '0.88rem', color: 'var(--secondary)', lineHeight: 1.5 }}>
                 {isOnline
-                  ? `Active encrypted link via Cloudflare Tunnel. Ollama running on local GPU (${health?.models?.length || 0} models ready).`
+                  ? `Active encrypted link via Cloudflare Tunnel. Ollama running on mss1 (${health?.models?.length || 0} models ready).`
                   : 'Mini PC is currently powered off. The frontend is operating in resilient CDN fallback mode via GitHub Pages.'}
               </p>
             </div>

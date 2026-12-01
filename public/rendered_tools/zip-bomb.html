@@ -1,0 +1,1149 @@
+<main class="main">
+<style>
+  .main:has(.zb-workbench) {
+    max-width: 1120px;
+  }
+
+  .zb-workbench {
+    width: 100%;
+    padding-bottom: 48px;
+    color: var(--primary);
+  }
+
+  .zb-header {
+    margin-bottom: 28px;
+  }
+
+  .zb-header-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .zb-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 13px;
+    border-radius: 999px;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: #f43f5e;
+    background: rgba(244, 63, 94, 0.1);
+    border: 1px solid rgba(244, 63, 94, 0.28);
+    margin-bottom: 12px;
+  }
+
+  .zb-badge-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #f43f5e;
+    box-shadow: 0 0 10px #f43f5e;
+  }
+
+  .zb-presets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .zb-preset-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 13px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    border-radius: 999px;
+    background: var(--entry);
+    color: var(--secondary);
+    border: 1px solid var(--theme-border);
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .zb-preset-btn:hover {
+    color: var(--primary);
+    border-color: rgba(244, 63, 94, 0.45);
+    transform: translateY(-1px);
+  }
+
+  /* Main Interactive Stage */
+  .zb-stage-card {
+    background: var(--entry);
+    border: 1px solid var(--theme-border);
+    border-radius: var(--theme-card-radius, 20px);
+    padding: 28px;
+    box-shadow: 0 12px 34px rgba(0, 0, 0, 0.12);
+    margin-bottom: 28px;
+  }
+
+  .zb-stage-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--theme-border);
+    margin-bottom: 24px;
+  }
+
+  .zb-stage-heading h2 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin: 0 0 4px;
+  }
+
+  .zb-stage-heading p {
+    font-size: 0.92rem;
+    color: var(--secondary);
+    margin: 0;
+  }
+
+  .zb-tabs {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 5px;
+    background: var(--tertiary);
+    border: 1px solid var(--theme-border);
+    border-radius: 12px;
+  }
+
+  .zb-tab {
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--secondary);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .zb-tab:hover {
+    color: var(--primary);
+  }
+
+  .zb-tab.active {
+    background: linear-gradient(135deg, #f43f5e, #e11d48);
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(244, 63, 94, 0.35);
+  }
+
+  /* Two-Column Workbench Layout */
+  .zb-workbench-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-bottom: 24px;
+  }
+
+  @media (min-width: 880px) {
+    .zb-workbench-grid {
+      grid-template-columns: 1.05fr 0.95fr;
+    }
+  }
+
+  .zb-controls-pane {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .zb-control-group {
+    display: grid;
+    gap: 14px;
+    background: var(--tertiary);
+    padding: 18px 20px;
+    border-radius: 14px;
+    border: 1px solid var(--theme-border);
+  }
+
+  .zb-slider-row {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .zb-slider-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--primary);
+  }
+
+  .zb-slider-val {
+    font-family: var(--code-font);
+    font-size: 0.82rem;
+    padding: 2px 8px;
+    border-radius: 6px;
+    background: var(--entry);
+    color: #fb7185;
+    border: 1px solid rgba(244, 63, 94, 0.25);
+  }
+
+  .zb-range {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 6px;
+    border-radius: 999px;
+    background: var(--border);
+    outline: none;
+    cursor: pointer;
+  }
+
+  .zb-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #f43f5e;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 8px rgba(244, 63, 94, 0.5);
+    cursor: pointer;
+    transition: transform 0.15s ease;
+  }
+
+  .zb-range::-webkit-slider-thumb:hover {
+    transform: scale(1.15);
+  }
+
+  .zb-range::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #f43f5e;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 8px rgba(244, 63, 94, 0.5);
+    cursor: pointer;
+  }
+
+  /* Parser Guardrails Box */
+  .zb-guardrails-box {
+    background: var(--tertiary);
+    border: 1px solid var(--theme-border);
+    border-radius: 14px;
+    padding: 16px 20px;
+  }
+
+  .zb-guardrails-title {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--secondary);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .zb-guardrails-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+    gap: 10px;
+  }
+
+  .zb-check-pill {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 11px;
+    border-radius: 9px;
+    background: var(--entry);
+    border: 1px solid var(--theme-border);
+    font-size: 0.82rem;
+    font-weight: 500;
+    cursor: pointer;
+    user-select: none;
+    transition: border-color 0.15s ease;
+  }
+
+  .zb-check-pill:hover {
+    border-color: var(--theme-accent);
+  }
+
+  .zb-check-pill input[type="checkbox"] {
+    width: 15px;
+    height: 15px;
+    accent-color: #10b981;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  /* Visual Diagram Pane */
+  .zb-diagram-pane {
+    background: var(--tertiary);
+    border: 1px solid var(--theme-border);
+    border-radius: 14px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 280px;
+  }
+
+  .zb-diagram-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--secondary);
+    margin-bottom: 10px;
+  }
+
+  .zb-svg-stage {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .zb-svg-stage svg {
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+
+  .zb-verdict-banner {
+    margin-top: 12px;
+    padding: 11px 14px;
+    border-radius: 10px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    line-height: 1.4;
+  }
+
+  .zb-verdict-blocked {
+    background: rgba(16, 185, 129, 0.12);
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    color: #10b981;
+  }
+
+  .zb-verdict-exposed {
+    background: rgba(244, 63, 94, 0.12);
+    border: 1px solid rgba(244, 63, 94, 0.35);
+    color: #fb7185;
+  }
+
+  /* Telemetry KPI Row */
+  .zb-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 14px;
+  }
+
+  .zb-kpi-card {
+    background: var(--tertiary);
+    border: 1px solid var(--theme-border);
+    border-radius: 14px;
+    padding: 16px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .zb-kpi-card.highlight {
+    background: rgba(244, 63, 94, 0.08);
+    border-color: rgba(244, 63, 94, 0.35);
+  }
+
+  .zb-kpi-label {
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--secondary);
+  }
+
+  .zb-kpi-val {
+    font-size: 1.55rem;
+    font-weight: 800;
+    font-family: var(--code-font);
+    letter-spacing: -0.02em;
+    color: var(--primary);
+  }
+
+  .zb-kpi-card.highlight .zb-kpi-val {
+    color: #fb7185;
+  }
+
+  .zb-kpi-sub {
+    font-size: 0.8rem;
+    color: var(--secondary);
+  }
+
+  /* Section Title */
+  .zb-section-header {
+    margin: 36px 0 18px;
+  }
+
+  .zb-section-header h2 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    margin: 0 0 6px;
+  }
+
+  .zb-section-header p {
+    font-size: 0.96rem;
+    color: var(--secondary);
+    margin: 0;
+  }
+
+  /* 4 Architecture Cards */
+  .zb-arch-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+  }
+
+  .zb-arch-card {
+    position: relative;
+    overflow: hidden;
+    background: var(--entry);
+    border: 1px solid var(--theme-border);
+    border-radius: var(--theme-card-radius, 20px);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .zb-arch-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--card-accent, var(--theme-accent-gradient));
+    opacity: 0.85;
+  }
+
+  .zb-arch-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(96, 165, 250, 0.4);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+  }
+
+  .zb-arch-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .zb-tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 3px 9px;
+    border-radius: 6px;
+  }
+
+  .zb-tag-rose { background: rgba(244, 63, 94, 0.14); color: #fb7185; }
+  .zb-tag-amber { background: rgba(245, 158, 11, 0.14); color: #fbbf24; }
+  .zb-tag-blue { background: rgba(59, 130, 246, 0.14); color: #60a5fa; }
+  .zb-tag-purple { background: rgba(168, 85, 247, 0.14); color: #c084fc; }
+
+  .zb-ratio-pill {
+    font-family: var(--code-font);
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--secondary);
+    background: var(--tertiary);
+    padding: 3px 8px;
+    border-radius: 6px;
+    border: 1px solid var(--theme-border);
+  }
+
+  .zb-arch-card h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: -0.015em;
+  }
+
+  .zb-arch-card p {
+    font-size: 0.93rem;
+    line-height: 1.6;
+    color: var(--secondary);
+    margin: 0;
+  }
+
+  .zb-arch-card code {
+    font-family: var(--code-font);
+    font-size: 0.84em;
+    padding: 2px 5px;
+    border-radius: 5px;
+    background: var(--tertiary);
+    color: var(--primary);
+  }
+
+  .zb-defense-callout {
+    margin-top: auto;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: var(--tertiary);
+    border-left: 3px solid #10b981;
+    font-size: 0.84rem;
+    line-height: 1.5;
+    color: var(--content);
+  }
+
+  .zb-defense-callout strong {
+    color: #10b981;
+  }
+
+  /* Reference Table */
+  .zb-table-card {
+    background: var(--entry);
+    border: 1px solid var(--theme-border);
+    border-radius: var(--theme-card-radius, 20px);
+    overflow-x: auto;
+    margin-top: 16px;
+  }
+
+  .zb-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    text-align: left;
+  }
+
+  .zb-table th {
+    padding: 14px 18px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--secondary);
+    background: var(--tertiary);
+    border-bottom: 1px solid var(--theme-border);
+  }
+
+  .zb-table td {
+    padding: 14px 18px;
+    border-bottom: 1px solid var(--theme-border);
+    color: var(--content);
+  }
+
+  .zb-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  .zb-table tr:hover td {
+    background: rgba(96, 165, 250, 0.04);
+  }
+
+  .zb-mono {
+    font-family: var(--code-font);
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--primary);
+  }
+</style>
+
+<div class="zb-workbench">
+  <header class="gallery-header zb-header">
+    <div class="gallery-breadcrumbs">
+      <a href="/">Home</a> <span>/</span> <a href="/tools/">Tools</a> <span>/</span> <span>Zip Bomb Guide</span>
+    </div>
+    <div class="zb-header-row">
+      <div>
+        <div class="zb-badge">
+          <span class="zb-badge-dot"></span>
+          <span>Archive Internals &amp; Parser Security</span>
+        </div>
+        <h1 class="gallery-title">Zip Bombs: Anatomy &amp; Mechanics</h1>
+        <p class="gallery-subtitle" style="margin-bottom: 0;">
+          Interactive exploration of extreme compression ratios, recursive vs. overlapping DEFLATE structures, and the parser guardrails that neutralize them.
+        </p>
+      </div>
+      <div class="zb-presets" aria-label="Famous Archive Presets">
+        <button type="button" class="zb-preset-btn" data-preset="42zip">Load <code>42.zip</code></button>
+        <button type="button" class="zb-preset-btn" data-preset="zbsm">Load <code>zbsm.zip</code></button>
+        <button type="button" class="zb-preset-btn" data-preset="zblg">Load <code>zblg.zip</code></button>
+        <button type="button" class="zb-preset-btn" data-preset="gzip10">Load <code>10MB.gz</code></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Interactive Simulator Card -->
+  <section class="zb-stage-card" aria-label="Interactive Expansion & Defense Simulator">
+    <div class="zb-stage-top">
+      <div class="zb-stage-heading">
+        <h2>Expansion &amp; Parser Guardrail Simulator</h2>
+        <p>Model theoretical archive expansion across three compression techniques and test how modern extractors respond.</p>
+      </div>
+      <div class="zb-tabs" role="tablist">
+        <button type="button" class="zb-tab active" data-mode="recursive" role="tab" aria-selected="true">Recursive (42.zip)</button>
+        <button type="button" class="zb-tab" data-mode="overlap" role="tab" aria-selected="false">Overlapping (zblg.zip)</button>
+        <button type="button" class="zb-tab" data-mode="stream" role="tab" aria-selected="false">Single-Stream Gzip</button>
+      </div>
+    </div>
+
+    <div class="zb-workbench-grid">
+      <div class="zb-controls-pane">
+        <!-- Recursive Sliders -->
+        <div class="zb-control-group" id="ctrlRecursive">
+          <div class="zb-slider-row">
+            <div class="zb-slider-label">
+              <span>Nesting Depth (Layers)</span>
+              <span class="zb-slider-val" id="valDepth">5 layers</span>
+            </div>
+            <input type="range" class="zb-range" id="inDepth" min="1" max="6" step="1" value="5">
+          </div>
+          <div class="zb-slider-row">
+            <div class="zb-slider-label">
+              <span>Archives per Layer (Branching)</span>
+              <span class="zb-slider-val" id="valBranch">16×</span>
+            </div>
+            <input type="range" class="zb-range" id="inBranch" min="2" max="20" step="1" value="16">
+          </div>
+          <div class="zb-slider-row">
+            <div class="zb-slider-label">
+              <span>Uncompressed Leaf File Size</span>
+              <span class="zb-slider-val" id="valLeaf">4.3 GB</span>
+            </div>
+            <input type="range" class="zb-range" id="inLeaf" min="0.5" max="8.0" step="0.1" value="4.3">
+          </div>
+        </div>
+
+        <!-- Overlapping Sliders -->
+        <div class="zb-control-group" id="ctrlOverlap" style="display: none;">
+          <div class="zb-slider-row">
+            <div class="zb-slider-label">
+              <span>Shared Kernel Archive Size</span>
+              <span class="zb-slider-val" id="valKernel">10 MB</span>
+            </div>
+            <input type="range" class="zb-range" id="inKernel" min="1" max="46" step="1" value="10">
+          </div>
+          <div class="zb-slider-row">
+            <div class="zb-slider-label">
+              <span>Overlapping Central Directory Entries</span>
+              <span class="zb-slider-val" id="valEntries">65,534 files</span>
+            </div>
+            <input type="range" class="zb-range" id="inEntries" min="100" max="65534" step="500" value="65534">
+          </div>
+        </div>
+
+        <!-- Stream Sliders -->
+        <div class="zb-control-group" id="ctrlStream" style="display: none;">
+          <div class="zb-slider-row">
+            <div class="zb-slider-label">
+              <span>Compressed Gzip Payload</span>
+              <span class="zb-slider-val" id="valStreamMB">10 MB</span>
+            </div>
+            <input type="range" class="zb-range" id="inStreamMB" min="1" max="100" step="1" value="10">
+          </div>
+          <div class="zb-slider-row">
+            <div class="zb-slider-label">
+              <span>DEFLATE Run-Length Ratio</span>
+              <span class="zb-slider-val" id="valRatio">1,032 : 1</span>
+            </div>
+            <input type="range" class="zb-range" id="inRatio" min="50" max="1032" step="10" value="1032">
+          </div>
+        </div>
+
+        <!-- Parser Defense Toggles -->
+        <div class="zb-guardrails-box">
+          <div class="zb-guardrails-title">
+            <span>Simulated Parser Guardrails</span>
+            <span style="font-size: 0.72rem; opacity: 0.8;">Toggle to test vulnerability</span>
+          </div>
+          <div class="zb-guardrails-grid">
+            <label class="zb-check-pill">
+              <input type="checkbox" id="guardDepth" checked>
+              <span>Recursion Cap (&le; 2 layers)</span>
+            </label>
+            <label class="zb-check-pill">
+              <input type="checkbox" id="guardOverlap" checked>
+              <span>Reject Header Overlap</span>
+            </label>
+            <label class="zb-check-pill">
+              <input type="checkbox" id="guardRatio" checked>
+              <span>Max Ratio (&le; 200:1)</span>
+            </label>
+            <label class="zb-check-pill">
+              <input type="checkbox" id="guardQuota" checked>
+              <span>Byte Quota (&le; 15 GB)</span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dynamic Architecture SVG & Verdict -->
+      <div class="zb-diagram-pane">
+        <div class="zb-diagram-header">
+          <span id="diagramTitle">Structure: Multi-Layer Tree</span>
+          <span id="diagramSub" style="font-family: var(--code-font); font-size: 0.75rem;">depth = 5</span>
+        </div>
+        <div class="zb-svg-stage" id="zbSvgContainer"></div>
+        <div class="zb-verdict-banner zb-verdict-blocked" id="zbVerdict">
+          <span id="zbVerdictText">BLOCKED BY PARSER: Recursion depth limit (&le; 2 layers) halted nested extraction at Layer 1.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 Telemetry KPIs -->
+    <div class="zb-kpi-grid">
+      <div class="zb-kpi-card">
+        <span class="zb-kpi-label">Compressed Input</span>
+        <span class="zb-kpi-val" id="kpiIn">42 KB</span>
+        <span class="zb-kpi-sub" id="kpiInSub">Initial archive payload</span>
+      </div>
+      <div class="zb-kpi-card">
+        <span class="zb-kpi-label">Leaf Files / Entries</span>
+        <span class="zb-kpi-val" id="kpiFiles">1,048,576</span>
+        <span class="zb-kpi-sub" id="kpiFilesSub">16⁵ bottom-tier entries</span>
+      </div>
+      <div class="zb-kpi-card highlight">
+        <span class="zb-kpi-label">Uncompressed Output</span>
+        <span class="zb-kpi-val" id="kpiOut">4.51 PB</span>
+        <span class="zb-kpi-sub" id="kpiOutSub">Full theoretical expansion</span>
+      </div>
+      <div class="zb-kpi-card">
+        <span class="zb-kpi-label">Expansion Factor</span>
+        <span class="zb-kpi-val" id="kpiFactor">107.4B×</span>
+        <span class="zb-kpi-sub" id="kpiFactorSub">Output-to-input byte ratio</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 Architecture Breakdown Cards -->
+  <div class="zb-section-header">
+    <h2>Core Decompression Bomb Architectures</h2>
+    <p>How archive formats achieve extreme compression ratios—and how modern libraries detect them before exhausting disk or RAM.</p>
+  </div>
+
+  <section class="zb-arch-grid">
+    <article class="zb-arch-card" style="--card-accent: linear-gradient(90deg, #f43f5e, #fb7185);">
+      <div class="zb-arch-top">
+        <span class="zb-tag zb-tag-rose">Recursive Tree</span>
+        <span class="zb-ratio-pill">42 KB &rarr; 4.5 PB</span>
+      </div>
+      <h3>1. Nested Zip-in-Zip (<code>42.zip</code>)</h3>
+      <p>
+        The classic <code>42.zip</code> archive contains 16 zipped files; each of those contains another 16, repeating 5 layers deep (<code>16⁵ = 1,048,576</code> leaf files). Every leaf file decompresses to a 4.3 GB stream of repeating bytes.
+      </p>
+      <div class="zb-defense-callout">
+        <strong>Modern Defense:</strong> Standard CLI tools (<code>unzip</code>, 7-Zip) only extract a single layer unless scripted, while recursive virus scanners enforce strict depth and cumulative byte ceilings.
+      </div>
+    </article>
+
+    <article class="zb-arch-card" style="--card-accent: linear-gradient(90deg, #f59e0b, #fbbf24);">
+      <div class="zb-arch-top">
+        <span class="zb-tag zb-tag-amber">Non-Recursive</span>
+        <span class="zb-ratio-pill">10 MB &rarr; 281 TB</span>
+      </div>
+      <h3>2. Overlapping DEFLATE (<code>zblg.zip</code>)</h3>
+      <p>
+        Published by David Fifield in 2019, non-recursive zip bombs place tens of thousands of entries in the ZIP Central Directory that all reference <em>overlapping byte offsets</em> of a single highly compressed DEFLATE kernel—expanding in one flat pass.
+      </p>
+      <div class="zb-defense-callout">
+        <strong>Modern Defense:</strong> Patched parsers (<code>unzip 6.0+</code>, Python <code>zipfile</code>, Rust <code>zip</code>) validate byte-range disjointness across local file headers and abort immediately on overlap.
+      </div>
+    </article>
+
+    <article class="zb-arch-card" style="--card-accent: linear-gradient(90deg, #3b82f6, #60a5fa);">
+      <div class="zb-arch-top">
+        <span class="zb-tag zb-tag-blue">Single-Stream</span>
+        <span class="zb-ratio-pill">1,032 : 1 Max</span>
+      </div>
+      <h3>3. Gzip / HTTP Stream Exhaustion</h3>
+      <p>
+        Because RFC 1951 DEFLATE encodes up to 258 identical bytes per back-reference token, long runs of <code>0x00</code> compress up to <strong>1,032:1</strong>. Unbounded HTTP clients or APIs auto-inflating <code>Content-Encoding: gzip</code> can exhaust heap memory.
+      </p>
+      <div class="zb-defense-callout">
+        <strong>Modern Defense:</strong> Reverse proxies (Nginx, Envoy, Cloudflare) and HTTP runtimes wrap <code>inflate()</code> in bounded stream readers (e.g. Go's <code>io.LimitReader</code>).
+      </div>
+    </article>
+
+    <article class="zb-arch-card" style="--card-accent: linear-gradient(90deg, #a855f7, #c084fc);">
+      <div class="zb-arch-top">
+        <span class="zb-tag zb-tag-purple">Application Layer</span>
+        <span class="zb-ratio-pill">KB &rarr; 40+ GB RAM</span>
+      </div>
+      <h3>4. PNG Pixel &amp; XML Entity Bombs</h3>
+      <p>
+        Decompression asymmetry isn't limited to ZIP: a solid-color PNG with a <code>100,000 × 100,000</code> <code>IHDR</code> header requires 40 GB of RGBA framebuffers, while XML <em>Billion Laughs</em> nests 10 levels of 10-way entity references into ~3 GB of strings.
+      </p>
+      <div class="zb-defense-callout">
+        <strong>Modern Defense:</strong> Image libraries (<code>libpng</code>, Pillow) enforce max pixel-count budgets before <code>malloc</code>, and modern XML parsers disable DTD entity expansion by default.
+      </div>
+    </article>
+  </section>
+
+  <!-- Historical & Technical Comparison Table -->
+  <div class="zb-section-header">
+    <h2>Notable Decompression Benchmarks in Security Literature</h2>
+    <p>Published academic and industry test cases that shaped modern archive parser hardening.</p>
+  </div>
+
+  <div class="zb-table-card">
+    <table class="zb-table">
+      <thead>
+        <tr>
+          <th>Identifier</th>
+          <th>Technique</th>
+          <th>Compressed</th>
+          <th>Uncompressed</th>
+          <th>Primary Parser Mitigation</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="zb-mono">42.zip</td>
+          <td>5-layer recursive ZIP (ZIP32)</td>
+          <td class="zb-mono">42 KB</td>
+          <td class="zb-mono">4.5 PB</td>
+          <td>Single-pass extraction; recursion depth cap</td>
+        </tr>
+        <tr>
+          <td class="zb-mono">zbsm.zip</td>
+          <td>Non-recursive overlapping DEFLATE</td>
+          <td class="zb-mono">42 KB</td>
+          <td class="zb-mono">5.5 GB</td>
+          <td>Disjoint local-header interval verification</td>
+        </tr>
+        <tr>
+          <td class="zb-mono">zblg.zip</td>
+          <td>Non-recursive overlapping DEFLATE</td>
+          <td class="zb-mono">10 MB</td>
+          <td class="zb-mono">281 TB</td>
+          <td>Disjoint local-header interval verification</td>
+        </tr>
+        <tr>
+          <td class="zb-mono">zbxl.zip</td>
+          <td>Non-recursive overlapping ZIP64</td>
+          <td class="zb-mono">46 MB</td>
+          <td class="zb-mono">4.5 PB</td>
+          <td>ZIP64 header overlap detection &amp; byte quotas</td>
+        </tr>
+        <tr>
+          <td class="zb-mono">Billion Laughs</td>
+          <td>Recursive XML DTD general entities</td>
+          <td class="zb-mono">&lt; 1 KB</td>
+          <td class="zb-mono">~3 GB RAM</td>
+          <td>Disable <code>DOCTYPE</code> / entity expansion limits</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+(function () {
+  var tabs = document.querySelectorAll('.zb-tab');
+  var presetBtns = document.querySelectorAll('.zb-preset-btn');
+
+  var ctrlRecursive = document.getElementById('ctrlRecursive');
+  var ctrlOverlap = document.getElementById('ctrlOverlap');
+  var ctrlStream = document.getElementById('ctrlStream');
+
+  var inDepth = document.getElementById('inDepth');
+  var inBranch = document.getElementById('inBranch');
+  var inLeaf = document.getElementById('inLeaf');
+  var inKernel = document.getElementById('inKernel');
+  var inEntries = document.getElementById('inEntries');
+  var inStreamMB = document.getElementById('inStreamMB');
+  var inRatio = document.getElementById('inRatio');
+
+  var valDepth = document.getElementById('valDepth');
+  var valBranch = document.getElementById('valBranch');
+  var valLeaf = document.getElementById('valLeaf');
+  var valKernel = document.getElementById('valKernel');
+  var valEntries = document.getElementById('valEntries');
+  var valStreamMB = document.getElementById('valStreamMB');
+  var valRatio = document.getElementById('valRatio');
+
+  var guardDepth = document.getElementById('guardDepth');
+  var guardOverlap = document.getElementById('guardOverlap');
+  var guardRatio = document.getElementById('guardRatio');
+  var guardQuota = document.getElementById('guardQuota');
+
+  var diagramTitle = document.getElementById('diagramTitle');
+  var diagramSub = document.getElementById('diagramSub');
+  var svgContainer = document.getElementById('zbSvgContainer');
+  var verdictEl = document.getElementById('zbVerdict');
+  var verdictText = document.getElementById('zbVerdictText');
+
+  var kpiIn = document.getElementById('kpiIn');
+  var kpiInSub = document.getElementById('kpiInSub');
+  var kpiFiles = document.getElementById('kpiFiles');
+  var kpiFilesSub = document.getElementById('kpiFilesSub');
+  var kpiOut = document.getElementById('kpiOut');
+  var kpiOutSub = document.getElementById('kpiOutSub');
+  var kpiFactor = document.getElementById('kpiFactor');
+  var kpiFactorSub = document.getElementById('kpiFactorSub');
+
+  var currentMode = 'recursive';
+
+  function formatGB(gb) {
+    if (gb >= 1e6) return (gb / 1e6).toFixed(2) + ' PB';
+    if (gb >= 1e3) return (gb / 1e3).toFixed(2) + ' TB';
+    if (gb >= 1) return gb.toFixed(2) + ' GB';
+    return (gb * 1024).toFixed(0) + ' MB';
+  }
+
+  function formatFactor(f) {
+    if (f >= 1e9) return (f / 1e9).toFixed(1) + 'B×';
+    if (f >= 1e6) return (f / 1e6).toFixed(1) + 'M×';
+    if (f >= 1e3) return (f / 1e3).toFixed(1) + 'K×';
+    return Math.round(f) + '×';
+  }
+
+  function renderSvg(mode, p1, p2) {
+    if (mode === 'recursive') {
+      var layers = Math.min(p1, 5);
+      var svg = '<svg viewBox="0 0 420 190" role="img" aria-label="Recursive tree diagram">';
+      var topY = 24;
+      var stepY = 140 / Math.max(layers, 1);
+      // Root node
+      svg += '<circle cx="210" cy="' + topY + '" r="9" fill="#f43f5e"/>';
+      svg += '<text x="226" y="' + (topY + 4) + '" fill="currentColor" font-size="11" opacity="0.8">root.zip</text>';
+      var prevXs = [210];
+      for (var l = 1; l <= layers; l++) {
+        var y = topY + l * stepY;
+        var count = Math.min(Math.pow(3, l), 9);
+        var nextXs = [];
+        var span = Math.min(340, count * 42);
+        var startX = 210 - span / 2;
+        for (var i = 0; i < count; i++) {
+          var nx = count === 1 ? 210 : startX + (i * span) / (count - 1);
+          nextXs.push(nx);
+          var px = prevXs[Math.floor((i / count) * prevXs.length)];
+          svg += '<line x1="' + px + '" y1="' + (y - stepY + 7) + '" x2="' + nx + '" y2="' + (y - 6) + '" stroke="#fb7185" stroke-opacity="0.4" stroke-width="1.4"/>';
+          var color = l === layers ? '#fbbf24' : '#60a5fa';
+          svg += '<circle cx="' + nx + '" cy="' + y + '" r="5.5" fill="' + color + '"/>';
+        }
+        prevXs = nextXs;
+      }
+      svg += '<text x="210" y="184" text-anchor="middle" fill="currentColor" font-size="11" opacity="0.7">Each of ' + p1 + ' layers multiplies archives by ' + p2 + '×</text>';
+      svg += '</svg>';
+      svgContainer.innerHTML = svg;
+    } else if (mode === 'overlap') {
+      var headers = 6;
+      var s = '<svg viewBox="0 0 420 190" role="img" aria-label="Overlapping central directory diagram">';
+      s += '<text x="210" y="18" text-anchor="middle" fill="currentColor" font-size="11" opacity="0.75">Central Directory Entries (' + p2.toLocaleString() + ' headers)</text>';
+      for (var h = 0; h < headers; h++) {
+        var hx = 45 + h * 64;
+        s += '<rect x="' + (hx - 24) + '" y="28" width="48" height="24" rx="5" fill="rgba(245,158,11,0.18)" stroke="#fbbf24" stroke-width="1.3"/>';
+        s += '<text x="' + hx + '" y="44" text-anchor="middle" fill="currentColor" font-size="10">hdr #' + (h + 1) + '</text>';
+        var targetX = 115 + h * 26;
+        s += '<path d="M ' + hx + ' 52 C ' + hx + ' 92, ' + targetX + ' 92, ' + targetX + ' 122" fill="none" stroke="#f43f5e" stroke-opacity="0.65" stroke-width="1.6"/>';
+      }
+      s += '<rect x="70" y="124" width="280" height="34" rx="8" fill="rgba(244,63,94,0.16)" stroke="#f43f5e" stroke-width="1.6"/>';
+      s += '<text x="210" y="145" text-anchor="middle" fill="currentColor" font-size="11" font-weight="600">Single Shared DEFLATE Kernel (' + p1 + ' MB)</text>';
+      s += '<text x="210" y="180" text-anchor="middle" fill="currentColor" font-size="11" opacity="0.7">All entries read overlapping slices of the same compressed bytes</text>';
+      s += '</svg>';
+      svgContainer.innerHTML = s;
+    } else {
+      var st = '<svg viewBox="0 0 420 190" role="img" aria-label="Single stream inflate diagram">';
+      st += '<rect x="26" y="72" width="84" height="46" rx="8" fill="rgba(59,130,246,0.18)" stroke="#60a5fa" stroke-width="1.5"/>';
+      st += '<text x="68" y="93" text-anchor="middle" fill="currentColor" font-size="11" font-weight="600">' + p1 + ' MB .gz</text>';
+      st += '<text x="68" y="108" text-anchor="middle" fill="currentColor" font-size="9.5" opacity="0.75">RLE tokens</text>';
+      st += '<line x1="114" y1="95" x2="168" y2="95" stroke="#60a5fa" stroke-width="2" stroke-dasharray="4 3"/>';
+      st += '<rect x="172" y="76" width="76" height="38" rx="19" fill="rgba(168,85,247,0.18)" stroke="#c084fc" stroke-width="1.5"/>';
+      st += '<text x="210" y="99" text-anchor="middle" fill="currentColor" font-size="11" font-weight="600">inflate()</text>';
+      st += '<line x1="252" y1="95" x2="296" y2="95" stroke="#f43f5e" stroke-width="2.5"/>';
+      st += '<rect x="300" y="48" width="98" height="94" rx="10" fill="rgba(244,63,94,0.16)" stroke="#f43f5e" stroke-width="1.6"/>';
+      st += '<text x="349" y="91" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700">' + formatGB((p1 * p2) / 1024) + '</text>';
+      st += '<text x="349" y="109" text-anchor="middle" fill="currentColor" font-size="10" opacity="0.75">0x00 buffer</text>';
+      st += '<text x="210" y="176" text-anchor="middle" fill="currentColor" font-size="11" opacity="0.7">Each 258-byte zero run encodes into ~2 bits (' + p2 + ':1)</text>';
+      st += '</svg>';
+      svgContainer.innerHTML = st;
+    }
+  }
+
+  function update() {
+    var totalGB = 0;
+    var factor = 1;
+    var triggers = [];
+
+    if (currentMode === 'recursive') {
+      var d = parseInt(inDepth.value, 10);
+      var b = parseInt(inBranch.value, 10);
+      var leaf = parseFloat(inLeaf.value);
+
+      valDepth.textContent = d + (d === 1 ? ' layer' : ' layers');
+      valBranch.textContent = b + '×';
+      valLeaf.textContent = leaf.toFixed(1) + ' GB';
+
+      var files = Math.pow(b, d);
+      totalGB = files * leaf;
+      var inKB = Math.max(12, Math.round(8.4 * d));
+      factor = (totalGB * 1024 * 1024) / inKB;
+
+      kpiIn.textContent = inKB + ' KB';
+      kpiInSub.textContent = 'Nested ZIP32 container';
+      kpiFiles.textContent = files.toLocaleString();
+      kpiFilesSub.textContent = b + '^' + d + ' leaf streams';
+      kpiOut.textContent = formatGB(totalGB);
+      kpiOutSub.textContent = 'Cumulative across all layers';
+      kpiFactor.textContent = formatFactor(factor);
+      kpiFactorSub.textContent = 'Recursive amplification';
+
+      diagramTitle.textContent = 'Structure: Multi-Layer ZIP Tree';
+      diagramSub.textContent = 'depth = ' + d + ' | branch = ' + b;
+      renderSvg('recursive', d, b);
+
+      if (guardDepth.checked && d > 2) {
+        triggers.push('Recursion depth cap (≤ 2 layers) stopped nested unpacking');
+      }
+      if (guardRatio.checked && factor > 200) {
+        triggers.push('Compression ratio ceiling (≤ 200:1) exceeded');
+      }
+      if (guardQuota.checked && totalGB > 15) {
+        triggers.push('Output byte quota (≤ 15 GB) reached');
+      }
+    } else if (currentMode === 'overlap') {
+      var kernelMB = parseInt(inKernel.value, 10);
+      var entries = parseInt(inEntries.value, 10);
+
+      valKernel.textContent = kernelMB + ' MB';
+      valEntries.textContent = entries.toLocaleString() + ' files';
+
+      // Approximate Fifield overlapping quadratic-like amplification
+      var perEntryGB = (kernelMB * 1032) / 1024 * 0.42;
+      totalGB = entries * perEntryGB;
+      factor = (totalGB * 1024) / kernelMB;
+
+      kpiIn.textContent = kernelMB + ' MB';
+      kpiInSub.textContent = 'Single flat .zip archive';
+      kpiFiles.textContent = entries.toLocaleString();
+      kpiFilesSub.textContent = 'Central directory headers';
+      kpiOut.textContent = formatGB(totalGB);
+      kpiOutSub.textContent = 'Single-pass extraction output';
+      kpiFactor.textContent = formatFactor(factor);
+      kpiFactorSub.textContent = 'Zero recursion required';
+
+      diagramTitle.textContent = 'Structure: Overlapping Byte Spans';
+      diagramSub.textContent = entries.toLocaleString() + ' headers → 1 kernel';
+      renderSvg('overlap', kernelMB, entries);
+
+      if (guardOverlap.checked) {
+        triggers.push('Overlapping local-file-header byte intervals rejected');
+      }
+      if (guardRatio.checked && factor > 200) {
+        triggers.push('Compression ratio ceiling (≤ 200:1) exceeded');
+      }
+      if (guardQuota.checked && totalGB > 15) {
+        triggers.push('Output byte quota (≤ 15 GB) reached');
+      }
+    } else {
+      var sMB = parseInt(inStreamMB.value, 10);
+      var r = parseInt(inRatio.value, 10);
+
+      valStreamMB.textContent = sMB + ' MB';
+      valRatio.textContent = r.toLocaleString() + ' : 1';
+
+      totalGB = (sMB * r) / 1024;
+      factor = r;
+
+      kpiIn.textContent = sMB + ' MB';
+      kpiInSub.textContent = 'Single DEFLATE / Gzip stream';
+      kpiFiles.textContent = '1';
+      kpiFilesSub.textContent = 'Continuous byte stream';
+      kpiOut.textContent = formatGB(totalGB);
+      kpiOutSub.textContent = 'In-memory or disk stream';
+      kpiFactor.textContent = formatFactor(factor);
+      kpiFactorSub.textContent = 'RFC 1951 max is 1,032×';
+
+      diagramTitle.textContent = 'Structure: Single DEFLATE Stream';
+      diagramSub.textContent = sMB + ' MB × ' + r + ':1';
+      renderSvg('stream', sMB, r);
+
+      if (guardRatio.checked && factor > 200) {
+        triggers.push('Stream output ratio guard (≤ 200:1) aborted inflate()');
+      }
+      if (guardQuota.checked && totalGB > 15) {
+        triggers.push('Bounded reader byte quota (≤ 15 GB) reached');
+      }
+    }
+
+    if (triggers.length > 0) {
+      verdictEl.className = 'zb-verdict-banner zb-verdict-blocked';
+      verdictText.textContent = 'SAFE — HALTED BY PARSER: ' + triggers[0] + '.';
+    } else {
+      verdictEl.className = 'zb-verdict-banner zb-verdict-exposed';
+      verdictText.textContent = 'UNPROTECTED PARSER: Guardrails disabled — extractor would attempt to write ' + formatGB(totalGB) + '.';
+    }
+  }
+
+  function setMode(mode) {
+    currentMode = mode;
+    tabs.forEach(function (t) {
+      var active = t.getAttribute('data-mode') === mode;
+      t.classList.toggle('active', active);
+      t.setAttribute('aria-selected', active ? 'true' : 'false');
+    });
+    ctrlRecursive.style.display = mode === 'recursive' ? 'grid' : 'none';
+    ctrlOverlap.style.display = mode === 'overlap' ? 'grid' : 'none';
+    ctrlStream.style.display = mode === 'stream' ? 'grid' : 'none';
+    update();
+  }
+
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () {
+      setMode(t.getAttribute('data-mode'));
+    });
+  });
+
+  presetBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var p = btn.getAttribute('data-preset');
+      if (p === '42zip') {
+        inDepth.value = 5;
+        inBranch.value = 16;
+        inLeaf.value = 4.3;
+        setMode('recursive');
+      } else if (p === 'zbsm') {
+        inKernel.value = 1;
+        inEntries.value = 1200;
+        setMode('overlap');
+      } else if (p === 'zblg') {
+        inKernel.value = 10;
+        inEntries.value = 65534;
+        setMode('overlap');
+      } else if (p === 'gzip10') {
+        inStreamMB.value = 10;
+        inRatio.value = 1032;
+        setMode('stream');
+      }
+    });
+  });
+
+  [inDepth, inBranch, inLeaf, inKernel, inEntries, inStreamMB, inRatio, guardDepth, guardOverlap, guardRatio, guardQuota].forEach(function (el) {
+    el.addEventListener('input', update);
+    el.addEventListener('change', update);
+  });
+
+  update();
+})();
+</script>
+</main>
