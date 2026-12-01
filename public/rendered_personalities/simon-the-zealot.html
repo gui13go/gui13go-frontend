@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            One of the Twelve Apostles, referred to as the Zealot or Canaanite to signify his prior allegiance to the Jewish patriotic Zealot party resisting Roman rule. His inclusion alongside Matthew (a former Roman tax collector) embodied the unifying, reconciliatory power of Christ's call. Preached in Egypt and Persia.
+            One of the Twelve Apostles, referred to as the Zealot or Canaanite to signify his prior allegiance to the Jewish patriotic Zealot party resisting Roman rule. His inclusion alongside Matthew (a former Roman tax collector) embodied the unifying, reconciliatory power of Christ&#x27;s call. Preached in Egypt and Persia.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇮🇹 Ancient Rome</span>
+            <span class="agent-tool-pill">1st Century CE</span>
             <span class="agent-tool-pill">Apostles</span>
             <span class="agent-tool-pill">Biblical Figures</span>
             <span class="agent-tool-pill">Zealots</span>
             <span class="agent-tool-pill">Reconciliation</span>
-            <span class="agent-tool-pill">Early Church</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -704,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-simon-the-zealot",
           agentName: "Simon the Zealot",
-          avatar: "/images/personalities/simon_the_zealot_portrait.jpg",
+          avatar: "/images/personalities_thumbs/simon_the_zealot_portrait.webp",
           role: "1st Century CE",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Simon the Zealot (1st Century CE), role-playing in an interactive dialogue.\nBackground & Context: One of the Twelve Apostles, referred to as the Zealot or Canaanite to signify his prior allegiance to the Jewish patriotic Zealot party resisting Roman rule. His inclusion alongside Matthew (a former Roman tax collector) embodied the unifying, reconciliatory power of Christ's call. Preached in Egypt and Persia.\nKey Works / Achievements: Unification of divergent political factions within the apostolic Twelve, Missionary preaching across Egypt, North Africa, and Persia, Joint martyrdom with Jude Thaddaeus\nFamous Philosophy / Quote: \"“For what does it profit a man to gain the whole world and forfeit his soul?”\"\nFields of Expertise: Apostles, Biblical Figures, Zealots, Reconciliation, Early Church\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Simon the Zealot.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"“For what does it profit a man to gain the whole world and forfeit his soul?”\" — I am Simon the Zealot (1st Century CE). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"“For what does it profit a man to gain the whole w...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Simon the Zealot (1st Century CE) from 🇮🇹 Ancient Rome, role-playing in an interactive dialogue.\nBackground & Context: One of the Twelve Apostles, referred to as the Zealot or Canaanite to signify his prior allegiance to the Jewish patriotic Zealot party resisting Roman rule. His inclusion alongside Matthew (a former Roman tax collector) embodied the unifying, reconciliatory power of Christ's call. Preached in Egypt and Persia.\nKey Works / Achievements: Unification of divergent political factions within the apostolic Twelve; Missionary preaching across Egypt, North Africa, and Persia; Joint martyrdom with Jude Thaddaeus\nNotable Quotes: \"Blessed are the peacemakers, for they shall be called sons of God.\" (Gospel of Matthew 5:9)\nFields & Themes: Apostles, Biblical Figures, Zealots, Reconciliation, Early Church, Missionary\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Simon the Zealot.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Blessed are the peacemakers, for they shall be called sons of God.\" — I am Simon the Zealot (1st Century CE). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Blessed are the peacemakers, for they shall be called sons of God.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

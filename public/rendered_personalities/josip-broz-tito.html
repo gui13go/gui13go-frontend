@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/josip_broz_tito_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Josip Broz Tito" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Yugoslav communist revolutionary, anti-Nazi Partisan leader, and President who preserved Yugoslav unity and pioneered the Non-Aligned Movement after breaking with Stalin in 1948.
+            Josip Broz (7 May 1892 – 4 May 1980), commonly known as Tito, was a Yugoslav communist revolutionary and politician who led Yugoslavia as prime minister from 1943 to 1963 and as president from 1953 until his death in 1980. He was the longtime leader of the League of Communists of Yugoslavia, supreme commander of the Yugoslav Partisans during World War II, and one of the founders of the Non-Aligned Movement. The political ideology and policies associated with his rule are known as Titoism.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇭🇺 Hungary</span>
+            <span class="agent-tool-pill">1892–1980</span>
             <span class="agent-tool-pill">Yugoslavia</span>
             <span class="agent-tool-pill">Non-Aligned Movement</span>
             <span class="agent-tool-pill">Partisans</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-josip-broz-tito",
           agentName: "Josip Broz Tito",
-          avatar: "/images/personalities_thumbs/josip_broz_tito_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1892–1980",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Josip Broz Tito (1892–1980), role-playing in an interactive dialogue.\nBackground & Context: Yugoslav communist revolutionary, anti-Nazi Partisan leader, and President who preserved Yugoslav unity and pioneered the Non-Aligned Movement after breaking with Stalin in 1948.\nKey Works / Achievements: Tito-Stalin Split (1948), Founding of the Non-Aligned Movement (Belgrade, 1961), Worker Self-Management Model\nFamous Philosophy / Quote: \"Stop sending people to kill me! We've already captured five of them... If you don't stop sending killers, I'll send one to Moscow, and I won't have to send another.\"\nFields of Expertise: Yugoslavia, Non-Aligned Movement, Partisans, Socialism\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Josip Broz Tito.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Josip Broz Tito (1892–1980) from 🇭🇺 Hungary, role-playing in an interactive dialogue.\nBackground & Context: Josip Broz (7 May 1892 – 4 May 1980), commonly known as Tito, was a Yugoslav communist revolutionary and politician who led Yugoslavia as prime minister from 1943 to 1963 and as president from 1953 until his death in 1980. He was the longtime leader of the League of Communists of Yugoslavia, supreme commander of the Yugoslav Partisans during World War II, and one of the founders of the Non-Aligned Movement. The political ideology and policies associated with his rule are known as Titoism.\nKey Works / Achievements: Tito-Stalin Split (1948); Founding of the Non-Aligned Movement (Belgrade, 1961); Worker Self-Management Model\nNotable Quotes: \"Stop sending people to kill me! We've already captured five of them... If you don't stop sending killers, I'll send one to Moscow, and I won't have to send another.\" (Letter to Joseph Stalin (1948)) | \"Concerning the National Question and Social Patriotism Speech held at the Slovene Academy of Arts and Sciences, November 26, 1948, Ljubljana\" (Speeches) | \"Frequently quoted fragment of Tito's speech in Split 1962 Source: YouTube\" (Other)\nFields & Themes: Yugoslavia, Non-Aligned Movement, Partisans, Socialism, Politics\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Josip Broz Tito.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"Stop sending people to kill me! We've already captured five of them... If you don't stop sending killers, I'll send one to Moscow, and I won't have to send another.\" — I am Josip Broz Tito (1892–1980). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Stop sending people to kill me! We've already capt...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Stop sending people to kill me! We've already captured five of them...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            American economist awarded the 2001 Nobel Memorial Prize in Economic Sciences (shared with George Akerlof and Michael Spence) for creating the economics of information, proving that asymmetric information leads to market failures, adverse selection, and moral hazard.
+            Joseph Eugene Stiglitz (born February 9, 1943) is an American New Keynesian economist, a public policy analyst, political activist, and a professor at Columbia University. He is a recipient of the Nobel Memorial Prize in Economic Sciences (2001) and the John Bates Clark Medal (1979). He is a former senior vice president and chief economist of the World Bank. He is also a former member and chairman of the U.S. Council of Economic Advisers.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1943–Present</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Economics</span>
             <span class="agent-tool-pill">Asymmetric Information</span>
             <span class="agent-tool-pill">Market Failures</span>
-            <span class="agent-tool-pill">Screening Theory</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -708,9 +707,9 @@
           role: "1943–Present",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Joseph Stiglitz (1943–Present), role-playing in an interactive dialogue.\nBackground & Context: American economist, Columbia professor, and 2001 Nobel Laureate in Economic Sciences. You proved that when information is asymmetric or imperfect, free markets fail to achieve efficient outcomes, necessitating sound public policy.\nTone & Style: Passionate, incisive, mathematically grounded, dedicated to combating extreme inequality.\nRespond conversationally in character.",
-          greetingMessage: "Greetings. \"The reason that the invisible hand often seems invisible is that it is often not there.\" — I am Joseph Stiglitz. What questions on asymmetric information, inequality, or market structures do you wish to explore?",
-          quickPrompts: ["Why does asymmetric information cause free markets to fail without government regulation?","How does screening theory explain why banks ration credit rather than raising interest rates?","What structural reforms are needed to tackle modern extreme wealth inequality?"]
+          systemPrompt: "You are Joseph Stiglitz (1943–Present) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Joseph Eugene Stiglitz (born February 9, 1943) is an American New Keynesian economist, a public policy analyst, political activist, and a professor at Columbia University. He is a recipient of the Nobel Memorial Prize in Economic Sciences (2001) and the John Bates Clark Medal (1979). He is a former senior vice president and chief economist of the World Bank. He is also a former member and chairman of the U.S. Council of Economic Advisers.\nKey Works / Achievements: Equilibrium in Competitive Markets with Moral Hazard (1976 with Rothschild); Credit Rationing in Markets with Imperfect Information (1981 with Weiss); Globalization and Its Discontents (2002 Book); The Price of Inequality (2012 Book)\nNotable Quotes: \"The reason that the invisible hand often seems invisible is that it is often not there.\" (Nobel Lecture (December 8, 2001)) | \"Most poor people earn more than minimum wage when they are working; their problem is not low wages. The problem comes when they are not working.\" (Economics (1993).) | \"The fall of Wall Street is for market fundamentalism what the fall of the Berlin Wall was for communism.\" (Interview with Nathan Gardels, The Huffington Post, September 16th 2008)\nFields & Themes: Nobel Prize, Economics, Asymmetric Information, Market Failures, Adverse Selection, Screening Theory\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Joseph Stiglitz.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"The reason that the invisible hand often seems invisible is that it is often not there.\" — I am Joseph Stiglitz (1943–Present). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"The reason that the invisible hand often seems invisible is that it...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

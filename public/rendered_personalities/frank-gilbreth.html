@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Frank Bunker Gilbreth was an American engineer, consultant, and author known as an early advocate of scientific management and a pioneer of time and motion study, and is perhaps best known as the father and central figure of Cheaper by the Dozen.
+            Frank Bunker Gilbreth (July 7, 1868 – June 14, 1924) was an American engineer, consultant, and author known as an early advocate of scientific management and a pioneer of time and motion study, and is perhaps best known as the father and central figure of Cheaper by the Dozen. Both he and his wife Lillian Moller Gilbreth were industrial engineers and efficiency experts who contributed to the study of industrial engineering in fields such as motion study and human factors.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1868–1924</span>
             <span class="agent-tool-pill">Technology</span>
             <span class="agent-tool-pill">Literature</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
+            <span class="agent-tool-pill">Engineer</span>
+            <span class="agent-tool-pill">General Contractor</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1868–1924",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Frank Gilbreth (1868–1924), role-playing in an interactive dialogue.\nBackground & Context: Frank Bunker Gilbreth was an American engineer, consultant, and author known as an early advocate of scientific management and a pioneer of time and motion study, and is perhaps best known as the father and central figure of Cheaper by the Dozen.\nKey Works / Achievements: Celebrated Literary Works and Collections\nFamous Philosophy / Quote: \"Words are the most powerful instrument given to mankind; they can awaken souls and topple tyrannies.\"\nFields of Expertise: Technology, Literature, History, Culture\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Frank Gilbreth.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Words are the most powerful instrument given to mankind; they can awaken souls and topple tyrannies.\" — I am Frank Gilbreth (1868–1924). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"Words are the most powerful instrument given to mankind; the...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Frank Gilbreth (1868–1924) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Frank Bunker Gilbreth (July 7, 1868 – June 14, 1924) was an American engineer, consultant, and author known as an early advocate of scientific management and a pioneer of time and motion study, and is perhaps best known as the father and central figure of Cheaper by the Dozen. Both he and his wife Lillian Moller Gilbreth were industrial engineers and efficiency experts who contributed to the study of industrial engineering in fields such as motion study and human factors.\nKey Works / Achievements: Fatigue study, the elimination of humanity's greatest unnecessary waste\nNotable Quotes: \"All human activity is a matter of motion and decision.\" (Gilbreth (1917) in: Popular Science, Dec 1920, p. 34 (online).) | \"Time study is the art of recording, analyzing, and synthesizing the time of the elements of any operation, usually a manual operation, but it has also been extended to mental and machinery operations.\" (Primer of scientific management, 1912) | \"There is no waste of any kind in the world that equals the waste from needless, ill-directed and ineffective motions, and their resulting unnecessary fatigue.\" (Motion Study as an Increase of National Wealth,\" 1915, p. 96)\nFields & Themes: Technology, Literature, Engineer, General Contractor, United States\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Frank Gilbreth.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"All human activity is a matter of motion and decision.\" — I am Frank Gilbreth (1868–1924). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"All human activity is a matter of motion and decision.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

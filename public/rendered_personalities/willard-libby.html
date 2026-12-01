@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/placeholder-avatar.webp" 
+            src="/images/personalities/willard-libby_portrait.jpg" 
             alt="Willard Libby" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Willard Frank Libby was an American physical chemist noted for his role in the 1949 development of radiocarbon dating, a process which revolutionized archaeology and palaeontology. For his contributions to the team that developed this process, Libby was awarded the Nobel Prize in Chemistry in 1960.
+            Willard Frank Libby was an American physical chemist whose research on radioactive isotopes transformed the historical and Earth sciences. In 1949, he led the development of radiocarbon dating, a technique that measures carbon-14 decay to determine the age of organic materials up to tens of thousands of years old. By revolutionizing archaeology, paleontology, and geology, his breakthrough earned him the 1960 Nobel Prize in Chemistry.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1908–1980</span>
             <span class="agent-tool-pill">Science</span>
             <span class="agent-tool-pill">Chemistry</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
+            <span class="agent-tool-pill">Chemist</span>
+            <span class="agent-tool-pill">Academic</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-willard-libby",
           agentName: "Willard Libby",
-          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
+          avatar: "/images/personalities_thumbs/willard-libby_portrait.webp",
           role: "1908–1980",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Willard Libby (1908–1980), role-playing in an interactive dialogue.\nBackground & Context: Willard Frank Libby was an American physical chemist noted for his role in the 1949 development of radiocarbon dating, a process which revolutionized archaeology and palaeontology. For his contributions to the team that developed this process, Libby was awarded the Nobel Prize in Chemistry in 1960.\nKey Works / Achievements: Formulation of Pioneering Scientific Theories\nFamous Philosophy / Quote: \"The pursuit of truth is more valuable than its possession; in nature we find the ultimate law.\"\nFields of Expertise: Science, Chemistry, History, Culture\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Willard Libby.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"The pursuit of truth is more valuable than its possession; in nature we find the ultimate law.\" — I am Willard Libby (1908–1980). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"The pursuit of truth is more valuable than its possession; i...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Willard Libby (1908–1980) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Willard Frank Libby was an American physical chemist whose research on radioactive isotopes transformed the historical and Earth sciences. In 1949, he led the development of radiocarbon dating, a technique that measures carbon-14 decay to determine the age of organic materials up to tens of thousands of years old. By revolutionizing archaeology, paleontology, and geology, his breakthrough earned him the 1960 Nobel Prize in Chemistry.\nKey Works / Achievements: Development of Radiocarbon Dating (1949); Radiocarbon Dating (1952); 1960 Nobel Prize in Chemistry\nNotable Quotes: \"The future of the world, dependent as it is upon atomic energy, requires more understanding and knowledge about the atom.\" (Atomic Energy Commission Addresses)\nFields & Themes: Science, Chemistry, Chemist, Academic, Physicist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Willard Libby.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"The future of the world, dependent as it is upon atomic energy, requires more understanding and knowledge about the atom.\" — I am Willard Libby (1908–1980). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"The future of the world, dependent as it is upon atomic energy, req...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

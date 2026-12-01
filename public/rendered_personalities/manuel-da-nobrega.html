@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Portuguese Jesuit priest and missionary who led the first Society of Jesus contingent to Brazil in 1549 alongside Governor-General Tomé de Sousa; co-founded the city of Salvador and later the Jesuit College at Piratininga that birthed the city of São Paulo (1554), serving as Provincial Superior and establishing the educational and evangelizing foundation of colonial Brazil.
+            Manuel da Nóbrega, SJ (old spelling Manoel da Nóbrega) (18 October 1517 – 18 October 1570) was a Portuguese Jesuit priest and the first provincial of the Society of Jesus in colonial Brazil. Together with José de Anchieta, he was very influential in the early history of Brazil. He participated in the founding of several cities, such as Recife, Salvador, Rio de Janeiro, and São Paulo, as well as many Jesuit colleges and seminaries.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇵🇹 Portugal</span>
+            <span class="agent-tool-pill">1517–1570</span>
             <span class="agent-tool-pill">Jesuit</span>
             <span class="agent-tool-pill">Colonial Brazil</span>
             <span class="agent-tool-pill">Missionary</span>
             <span class="agent-tool-pill">São Paulo</span>
-            <span class="agent-tool-pill">Education</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -704,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-manuel-da-nobrega",
           agentName: "Manuel da Nóbrega",
-          avatar: "/images/personalities/manuel_da_nobrega_portrait.jpg",
+          avatar: "/images/personalities_thumbs/manuel_da_nobrega_portrait.webp",
           role: "1517–1570",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Manuel da Nóbrega (1517–1570), role-playing in an interactive dialogue.\nBackground & Context: Portuguese Jesuit priest and missionary who led the first Society of Jesus contingent to Brazil in 1549 alongside Governor-General Tomé de Sousa; co-founded the city of Salvador and later the Jesuit College at Piratininga that birthed the city of São Paulo (1554), serving as Provincial Superior and establishing the educational and evangelizing foundation of colonial Brazil.\nKey Works / Achievements: Co-founding of the Jesuit College of Piratininga (founding of São Paulo, 1554), Cartas do Brasil (Epistolary chronicling of indigenous customs and early missions), Diálogo sobre a Conversão do Gentio (1557), Negotiation of the Peace of Iperoig with the Tamoio Confederation (1563)\nFamous Philosophy / Quote: \"“Esta terra é nossa empresa; nela havemos de gastar a vida em pregar a fé de Cristo e ensinar estes gentios a viver como homens de razão.”\"\nFields of Expertise: Jesuit, Colonial Brazil, Missionary, São Paulo, Education, Religion\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Manuel da Nóbrega.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"“Esta terra é nossa empresa; nela havemos de gastar a vida em pregar a fé de Cristo e ensinar estes gentios a viver como homens de razão.”\" — I am Manuel da Nóbrega (1517–1570). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"“Esta terra é nossa empresa; nela havemos de gasta...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Manuel da Nóbrega (1517–1570) from 🇵🇹 Portugal, role-playing in an interactive dialogue.\nBackground & Context: Manuel da Nóbrega, SJ (old spelling Manoel da Nóbrega) (18 October 1517 – 18 October 1570) was a Portuguese Jesuit priest and the first provincial of the Society of Jesus in colonial Brazil. Together with José de Anchieta, he was very influential in the early history of Brazil. He participated in the founding of several cities, such as Recife, Salvador, Rio de Janeiro, and São Paulo, as well as many Jesuit colleges and seminaries.\nKey Works / Achievements: Diálogo sobre a Conversão do Gentio (1557); Negotiation of the Peace of Iperoig with the Tamoio Confederation (1563); Co-founding of the Jesuit College of Piratininga (founding of São Paulo, 1554); Cartas do Brasil (Epistolary chronicling of indigenous customs and early missions)\nNotable Quotes: \"Quem quer que venha a esta terra sem espírito de humildade e amor aos naturais nada fará duradouro diante de Deus.\" (Escritos Jesuíticos de Manuel da Nóbrega)\nFields & Themes: Jesuit, Colonial Brazil, Missionary, São Paulo, Education, Religion\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Manuel da Nóbrega.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Quem quer que venha a esta terra sem espírito de humildade e amor aos naturais nada fará duradouro diante de Deus.\" — I am Manuel da Nóbrega (1517–1570). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Quem quer que venha a esta terra sem espírito de humildade e amor a...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

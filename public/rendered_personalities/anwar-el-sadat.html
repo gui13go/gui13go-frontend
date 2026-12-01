@@ -591,14 +591,14 @@
         <a href="/">Home</a> <span>/</span> 
         <a href="/gallery/">Gallery</a> <span>/</span> 
         <a href="/gallery/personalities/">Personalities</a> <span>/</span> 
-        <span>Anwar El-Sadat ~~ أنور السادات</span>
+        <span>Anwar El-Sadat</span>
       </div>
 
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
             src="/images/personalities_thumbs/placeholder-avatar.webp" 
-            alt="Anwar El-Sadat ~~ أنور السادات" 
+            alt="Anwar El-Sadat" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
             onerror="this.onerror=null;this.src='/images/personalities_thumbs/placeholder-avatar.webp';"
@@ -608,20 +608,22 @@
         
         <div class="agent-profile-info">
           <div class="agent-profile-title-row">
-            <h1 class="agent-chat-name">Anwar El-Sadat ~~ أنور السادات</h1>
+            <h1 class="agent-chat-name">Anwar El-Sadat</h1>
             <span class="agent-status-badge">
               <span class="agent-status-dot"></span>
               <span id="agentConnectionStatus">Operational</span>
             </span>
           </div>
           <p class="agent-chat-bio">
-            Historical figure.
+            Muhammad Anwar es-Sadat (25 December 1918 – 6 October 1981) was an Egyptian politician and military officer who was the third president of Egypt from 1970 until his assassination in 1981. A former member of the Free Officers movement, Sadat was vice president under Gamal Abdel Nasser on two occasions and assumed the office on Nasser&#x27;s death in 1970. In his 11 years as president, he changed Egypt&#x27;s trajectory, departing from many political and economic tenets of Nasserism, reinstituting a multi-party system, and launching the Infitah economic policy.
           </p>
           <div class="agent-profile-tags">
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
-            <span class="agent-tool-pill">Biography</span>
-            <span class="agent-tool-pill">Civilization</span>
+            <span class="agent-tool-pill">🇪🇬 Egypt</span>
+            <span class="agent-tool-pill">1918–1981</span>
+            <span class="agent-tool-pill">Politics</span>
+            <span class="agent-tool-pill">Military Officer</span>
+            <span class="agent-tool-pill">Statesperson</span>
+            <span class="agent-tool-pill">Diplomat</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -671,9 +673,9 @@
           <textarea 
             id="chatUserInput" 
             class="agent-textarea" 
-            placeholder="Ask Anwar El-Sadat ~~ أنور السادات about their ideas, philosophy, or historical perspective..." 
+            placeholder="Ask Anwar El-Sadat about their ideas, philosophy, or historical perspective..." 
             rows="1" 
-            aria-label="Your message to Anwar El-Sadat ~~ أنور السادات"
+            aria-label="Your message to Anwar El-Sadat"
           ></textarea>
           <button type="submit" id="chatSendBtn" class="agent-send-btn" aria-label="Send Message" title="Send (Enter)">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
@@ -700,14 +702,14 @@
 
         window.initAgentChat({
           agentId: "personality-anwar-el-sadat",
-          agentName: "Anwar El-Sadat ~~ أنور السادات",
+          agentName: "Anwar El-Sadat",
           avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1918–1981",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Anwar El-Sadat ~~ أنور السادات (1918–1981), role-playing in an interactive dialogue.\nBackground & Context: Historical figure.\nKey Works / Achievements: Lasting Contributions to World Civilization\nFamous Philosophy / Quote: \"A life devoted to duty and wisdom leaves a light that darkness cannot extinguish.\"\nFields of Expertise: History, Culture, Biography, Civilization\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Anwar El-Sadat ~~ أنور السادات.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"A life devoted to duty and wisdom leaves a light that darkness cannot extinguish.\" — I am Anwar El-Sadat ~~ أنور السادات (1918–1981). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"A life devoted to duty and wisdom leaves a light that darkne...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Anwar El-Sadat (1918–1981) from 🇪🇬 Egypt, role-playing in an interactive dialogue.\nBackground & Context: Muhammad Anwar es-Sadat (25 December 1918 – 6 October 1981) was an Egyptian politician and military officer who was the third president of Egypt from 1970 until his assassination in 1981. A former member of the Free Officers movement, Sadat was vice president under Gamal Abdel Nasser on two occasions and assumed the office on Nasser's death in 1970. In his 11 years as president, he changed Egypt's trajectory, departing from many political and economic tenets of Nasserism, reinstituting a multi-party system, and launching the Infitah economic policy.\nKey Works / Achievements: Egypt\nNotable Quotes: \"I am convinced that we owe it to this generation and the generations to come, not to leave a stone unturned in our pursuit of peace.\" | \"The goal is to bring security to the peoples of the area, and the Palestinians in particular, restoring to them all their right to a life of liberty and dignity… This is what I stand for.\" | \"Russians can give you arms, but only the United States can give you a solution.\"\nFields & Themes: Politics, Military Officer, Statesperson, Diplomat, Military Leader\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Anwar El-Sadat.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"I am convinced that we owe it to this generation and the generations to come, not to leave a stone unturned in our pursuit of peace.\" — I am Anwar El-Sadat (1918–1981). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"I am convinced that we owe it to this generation and the generation...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

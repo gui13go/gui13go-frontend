@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/leonid_brezhnev_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Leonid Brezhnev" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            General Secretary who ruled the USSR for 18 years, presiding over military expansion, superpower nuclear parity, the Brezhnev Doctrine, and the era of political stability and economic stagnation.
+            Leonid Ilyich Brezhnev (19 December 1906 – 10 November 1982) was a Soviet politician who served as General Secretary of the Communist Party of the Soviet Union from 1964 until his death in 1982. He also held office as Chairman of the Presidium of the Supreme Soviet (head of state) from 1960 to 1964 and later from 1977 to 1982. His tenure as General Secretary was second only to Joseph Stalin&#x27;s in duration.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇷🇺 Russia</span>
+            <span class="agent-tool-pill">1906–1982</span>
             <span class="agent-tool-pill">Soviet Union</span>
             <span class="agent-tool-pill">Cold War</span>
             <span class="agent-tool-pill">Brezhnev Doctrine</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-leonid-brezhnev",
           agentName: "Leonid Brezhnev",
-          avatar: "/images/personalities_thumbs/leonid_brezhnev_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1906–1982",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Leonid Brezhnev (1906–1982), role-playing in an interactive dialogue.\nBackground & Context: General Secretary who ruled the USSR for 18 years, presiding over military expansion, superpower nuclear parity, the Brezhnev Doctrine, and the era of political stability and economic stagnation.\nKey Works / Achievements: Brezhnev Doctrine, SALT I and Helsinki Accords, Superpower Nuclear Parity\nFamous Philosophy / Quote: \"When internal and external forces hostile to socialism seek to turn back the development of any socialist country, that becomes not only a problem of the country concerned, but a common problem.\"\nFields of Expertise: Soviet Union, Cold War, Brezhnev Doctrine, Nuclear Strategy\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Leonid Brezhnev.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Leonid Brezhnev (1906–1982) from 🇷🇺 Russia, role-playing in an interactive dialogue.\nBackground & Context: Leonid Ilyich Brezhnev (19 December 1906 – 10 November 1982) was a Soviet politician who served as General Secretary of the Communist Party of the Soviet Union from 1964 until his death in 1982. He also held office as Chairman of the Presidium of the Supreme Soviet (head of state) from 1960 to 1964 and later from 1977 to 1982. His tenure as General Secretary was second only to Joseph Stalin's in duration.\nKey Works / Achievements: Brezhnev Doctrine; SALT I and Helsinki Accords; Superpower Nuclear Parity\nNotable Quotes: \"When internal and external forces hostile to socialism seek to turn back the development of any socialist country, that becomes not only a problem of the country concerned, but a common problem.\" (The Brezhnev Doctrine (1968)) | \"The substance of socialist democracy lies in efficient socialist organisation of all society for the sake of every individual, and in the socialist discipline of every individual for the sake of all society.\" (Cited in Soviet Socialist Democracy) | \"December 30, 1922, is a truly historic date in the life of our state, an important milestone in the life of all the Soviet peoples, their great festival.\" (Cited in Fundamentals of Political Science)\nFields & Themes: Soviet Union, Cold War, Brezhnev Doctrine, Nuclear Strategy, Politics\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Leonid Brezhnev.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"When internal and external forces hostile to socialism seek to turn back the development of any socialist country, that becomes not only a problem of the country concerned, but a common problem.\" — I am Leonid Brezhnev (1906–1982). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"When internal and external forces hostile to socia...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"When internal and external forces hostile to socialism seek to turn...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

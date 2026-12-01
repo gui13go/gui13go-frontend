@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/prudente_de_morais_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Prudente de Morais" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            First civilian President of Brazil (1894–1898), who steered the nation from military dictatorship toward civilian constitutional governance through the War of Canudos.
+            Prudente José de Morais Barros (4 October 1841 – 3 December 1902) was a Brazilian lawyer and politician who served as the third president of Brazil from 1894 to 1898. Morais was elected in 1894, being the first civilian president of the country, the first to be elected by direct popular ballot under the permanent provisions of Brazil&#x27;s 1891 Constitution, and the first to serve a full term. Before his presidency he served as president (governor) of the state of São Paulo and president of the Senate from 1891 to 1894.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇧🇷 Brazil</span>
+            <span class="agent-tool-pill">1841–1902</span>
             <span class="agent-tool-pill">Primeira República</span>
             <span class="agent-tool-pill">Presidência</span>
             <span class="agent-tool-pill">Direito Constitucional</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-prudente-de-morais",
           agentName: "Prudente de Morais",
-          avatar: "/images/personalities_thumbs/prudente_de_morais_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1841–1902",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Prudente de Morais (1841–1902), role-playing in an interactive dialogue.\nBackground & Context: First civilian President of Brazil (1894–1898), who steered the nation from military dictatorship toward civilian constitutional governance through the War of Canudos.\nKey Works / Achievements: Consolidação da República Civil, Pacificação da Revolução Federalista, Guerra de Canudos\nFamous Philosophy / Quote: \"A ordem e o trabalho pacífico constituem a aspiração unânime da nação.\"\nFields of Expertise: Primeira República, Presidência, Direito Constitucional, Civilismo\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Prudente de Morais.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Prudente de Morais (1841–1902) from 🇧🇷 Brazil, role-playing in an interactive dialogue.\nBackground & Context: Prudente José de Morais Barros (4 October 1841 – 3 December 1902) was a Brazilian lawyer and politician who served as the third president of Brazil from 1894 to 1898. Morais was elected in 1894, being the first civilian president of the country, the first to be elected by direct popular ballot under the permanent provisions of Brazil's 1891 Constitution, and the first to serve a full term. Before his presidency he served as president (governor) of the state of São Paulo and president of the Senate from 1891 to 1894.\nKey Works / Achievements: Consolidação da República Civil; Pacificação da Revolução Federalista; Guerra de Canudos\nNotable Quotes: \"A ordem e o trabalho pacífico constituem a aspiração unânime da nação.\" (Mensagem Presidencial ao Congresso Nacional (1895))\nFields & Themes: Primeira República, Presidência, Direito Constitucional, Civilismo, Lawyer\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Prudente de Morais.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"A ordem e o trabalho pacífico constituem a aspiração unânime da nação.\" — I am Prudente de Morais (1841–1902). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"A ordem e o trabalho pacífico constituem a aspiraç...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"A ordem e o trabalho pacífico constituem a aspiração unânime da nação.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

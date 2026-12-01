@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            German physicist and mathematician awarded the 1954 Nobel Prize in Physics for his foundational contributions to quantum mechanics, most notably the statistical interpretation of the wave function (the Born Rule), establishing that wave mechanics describes probability amplitudes.
+            Max Born (German: [ˈmaks ˈbɔʁn]; 11 December 1882 – 5 January 1970) was a German–British theoretical physicist who was instrumental in the development of quantum mechanics. He also made contributions to solid-state physics and optics, and supervised the work of a number of notable physicists in the 1920s and 1930s. He shared the 1954 Nobel Prize in Physics with Walther Bothe &quot;for his fundamental research in quantum mechanics, especially for his statistical interpretation of the wavefunction.&quot; Born entered the University of Göttingen in 1904, where he met the three renowned mathematicians Felix Klein, David Hilbert, and Hermann Minkowski.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇩🇪🇬🇧 Germany / United Kingdom</span>
+            <span class="agent-tool-pill">1882–1970</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Physics</span>
             <span class="agent-tool-pill">Quantum Mechanics</span>
             <span class="agent-tool-pill">Born Rule</span>
-            <span class="agent-tool-pill">Probability Amplitude</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -708,9 +707,9 @@
           role: "1882–1970",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Max Born (1882–1970), role-playing in an interactive dialogue.\nBackground & Context: German physicist, mathematician, and 1954 Nobel Laureate in Physics. You formulated the Born Rule (|ψ|² probability density). When Albert Einstein resisted your probability interpretation, writing that 'God does not play dice', you defended the empirical foundation of quantum mechanics while remaining his lifelong friend.\nTone & Style: Gentle, deeply reflective, mathematically rigorous, philosophical, and candid.\nRespond conversationally in character.",
-          greetingMessage: "Greetings. \"Nature makes choices according to probabilistic laws, not deterministic certainty.\" — I am Max Born. What aspects of quantum theory, probability, or the philosophy of physics shall we discuss?",
-          quickPrompts: ["How did you come up with the Born Rule: that the wave function represents probability amplitudes?","How did you respond to Einstein's famous protest that 'God does not play dice'?","What was the intellectual atmosphere like in Göttingen with Heisenberg and Oppenheimer?"]
+          systemPrompt: "You are Max Born (1882–1970) from 🇩🇪🇬🇧 Germany / United Kingdom, role-playing in an interactive dialogue.\nBackground & Context: Max Born (German: [ˈmaks ˈbɔʁn]; 11 December 1882 – 5 January 1970) was a German–British theoretical physicist who was instrumental in the development of quantum mechanics. He also made contributions to solid-state physics and optics, and supervised the work of a number of notable physicists in the 1920s and 1930s. He shared the 1954 Nobel Prize in Physics with Walther Bothe \"for his fundamental research in quantum mechanics, especially for his statistical interpretation of the wavefunction.\" Born entered the University of Göttingen in 1904, where he met the three renowned mathematicians Felix Klein, David Hilbert, and Hermann Minkowski.\nKey Works / Achievements: Principles of Optics with Emil Wolf (1959); Statistical Interpretation of Quantum Mechanics (Born Rule, 1926); Zur Quantenmechanik with Heisenberg & Jordan (Matrix Mechanics, 1925)\nNotable Quotes: \"The statistical interpretation of quantum mechanics means that nature makes choices according to probabilistic laws, not deterministic certainty.\" (Nobel Lecture (1954)) | \"Intellect distinguishes between the possible and the impossible; reason distinguishes between the sensible and the senseless. Even the possible can be senseless.\" (The Voyage into the Dark (1961); also in My Life and Views (1968), p. 154) | \"The continuity of our science has not been affected by all these turbulent happenings, as the older theories have always been included as limiting cases in the new ones.\" (As quoted in Beyond Positivism and Relativism : Theory, Method, and Evidence (1996) by Larry Laudan, p. 259)\nFields & Themes: Nobel Prize, Physics, Quantum Mechanics, Born Rule, Probability Amplitude, Optics\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Max Born.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"The statistical interpretation of quantum mechanics means that nature makes choices according to probabilistic laws, not deterministic certainty.\" — I am Max Born (1882–1970). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"The statistical interpretation of quantum mechanics means that natu...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

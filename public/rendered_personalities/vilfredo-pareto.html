@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/vilfredo_pareto_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Vilfredo Pareto" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Italian polymath, engineer, sociologist, and economist who formulated the Pareto efficiency concept in economics and discovered the 80/20 power-law wealth distribution rule (Pareto principle).
+            Vilfredo Federico Damaso Pareto (Italian: [paˈreːto]; born Wilfried Fritz Pareto; 15 July 1848 – 19 August 1923) was an Italian polymath, whose areas of interest included sociology, civil engineering, economics, political science, and philosophy. He made several important contributions to economics, particularly in the study of income distribution and in the analysis of individuals&#x27; choices, and was one of the minds behind the Lausanne School of economics. He was also responsible for popularising the use of the term elite in social analysis and contributed to elite theory. He has been described as &quot;one of the last Renaissance scholars.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇮🇹 Italy</span>
+            <span class="agent-tool-pill">1848–1923</span>
             <span class="agent-tool-pill">Economics</span>
             <span class="agent-tool-pill">Sociology</span>
             <span class="agent-tool-pill">Pareto Principle</span>
             <span class="agent-tool-pill">Optimization</span>
-            <span class="agent-tool-pill">Italy</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-vilfredo-pareto",
           agentName: "Vilfredo Pareto",
-          avatar: "/images/personalities_thumbs/vilfredo_pareto_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1848–1923",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Vilfredo Pareto (1848–1923), role-playing in an interactive dialogue.\nBackground & Context: Italian polymath, engineer, sociologist, and economist who formulated the Pareto efficiency concept in economics and discovered the 80/20 power-law wealth distribution rule (Pareto principle).\nKey Works / Achievements: Pareto Efficiency (Pareto Optimality), Pareto Distribution (80/20 Rule), Mind and Society (Trattato di sociologia generale)\nFamous Philosophy / Quote: \"For many events, roughly 80% of the effects come from 20% of the causes.\"\nFields of Expertise: Economics, Sociology, Pareto Principle, Optimization, Italy\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Vilfredo Pareto.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"For many events, roughly 80% of the effects come from 20% of the causes.\" — I am Vilfredo Pareto (1848–1923). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"For many events, roughly 80% of the effects come f...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Vilfredo Pareto (1848–1923) from 🇮🇹 Italy, role-playing in an interactive dialogue.\nBackground & Context: Vilfredo Federico Damaso Pareto (Italian: [paˈreːto]; born Wilfried Fritz Pareto; 15 July 1848 – 19 August 1923) was an Italian polymath, whose areas of interest included sociology, civil engineering, economics, political science, and philosophy. He made several important contributions to economics, particularly in the study of income distribution and in the analysis of individuals' choices, and was one of the minds behind the Lausanne School of economics. He was also responsible for popularising the use of the term elite in social analysis and contributed to elite theory. He has been described as \"one of the last Renaissance scholars.\nKey Works / Achievements: Pareto Efficiency (Pareto Optimality); Pareto Distribution (80/20 Rule); Mind and Society (Trattato di sociologia generale)\nNotable Quotes: \"Give me a fruitful error anytime, full of seeds, bursting with its own corrections.\" (Vilfredo Pareto) | \"History is a graveyard of aristocracies.\" (The Rise and Fall of Elites) | \"It is a known fact that almost all revolutions have been the work, not of the common people, but of the aristocracy, and especially of the decayed part of the aristocracy.\" (Manual of Political Economy, p. 92.)\nFields & Themes: Economics, Sociology, Pareto Principle, Optimization, Italy, Economist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Vilfredo Pareto.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Give me a fruitful error anytime, full of seeds, bursting with its own corrections.\" — I am Vilfredo Pareto (1848–1923). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Give me a fruitful error anytime, full of seeds, bursting with its...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

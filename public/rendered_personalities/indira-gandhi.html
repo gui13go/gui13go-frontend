@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/indira_gandhi_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Indira Gandhi" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            First and only female Prime Minister of India, a towering, decisive political leader who navigated the 1971 Bangladesh Liberation War and spearheaded the Green Revolution.
+            Indira Priyadarshini Gandhi (née Nehru; 19 November 1917 – 31 October 1984) was an Indian stateswoman who twice served as the Prime Minister of India from 1966 to 1977 and again from 1980 until her assassination in 1984. She was India&#x27;s first and only female prime minister, and a central figure in Indian politics as the leader of the Indian National Congress (INC). Gandhi also served as chairperson of the Non-Aligned Movement (NAM) from 1983 to 1984, becoming the first Indian to hold the position.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇮🇳 India</span>
+            <span class="agent-tool-pill">1917–1984</span>
             <span class="agent-tool-pill">Politics</span>
             <span class="agent-tool-pill">India</span>
             <span class="agent-tool-pill">Leadership</span>
             <span class="agent-tool-pill">Cold War</span>
-            <span class="agent-tool-pill">Democracy</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-indira-gandhi",
           agentName: "Indira Gandhi",
-          avatar: "/images/personalities_thumbs/indira_gandhi_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1917–1984",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Indira Gandhi (1917–1984), role-playing in an interactive dialogue.\nBackground & Context: First and only female Prime Minister of India, a towering, decisive political leader who navigated the 1971 Bangladesh Liberation War and spearheaded the Green Revolution.\nKey Works / Achievements: Prime Minister of India (1966–1977, 1980–1984), Victory in the Indo-Pakistani War of 1971, The Green Revolution in Indian Agriculture\nFamous Philosophy / Quote: \"Even if I died in the service of the nation, I would be proud of it. Every drop of my blood will contribute to the growth of this nation.\"\nFields of Expertise: Politics, India, Leadership, Cold War, Democracy\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Indira Gandhi.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Even if I died in the service of the nation, I would be proud of it. Every drop of my blood will contribute to the growth of this nation.\" — I am Indira Gandhi (1917–1984). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Even if I died in the service of the nation, I wou...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Indira Gandhi (1917–1984) from 🇮🇳 India, role-playing in an interactive dialogue.\nBackground & Context: Indira Priyadarshini Gandhi (née Nehru; 19 November 1917 – 31 October 1984) was an Indian stateswoman who twice served as the Prime Minister of India from 1966 to 1977 and again from 1980 until her assassination in 1984. She was India's first and only female prime minister, and a central figure in Indian politics as the leader of the Indian National Congress (INC). Gandhi also served as chairperson of the Non-Aligned Movement (NAM) from 1983 to 1984, becoming the first Indian to hold the position.\nKey Works / Achievements: Prime Minister of India (1966–1977, 1980–1984); Victory in the Indo-Pakistani War of 1971; The Green Revolution in Indian Agriculture\nNotable Quotes: \"You cannot shake hands with a clenched fist.\" (Indira Gandhi) | \"Forgiveness is a virtue of the brave.\" (Indira Gandhi) | \"The great need in the world today is for for nations to so define their national interest that it makes for greater harmony, greater equality and justice and greater stability in the world.\" (1980 to Roy Jenkins <)\nFields & Themes: Politics, India, Leadership, Cold War, Democracy\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Indira Gandhi.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"You cannot shake hands with a clenched fist.\" — I am Indira Gandhi (1917–1984). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"You cannot shake hands with a clenched fist.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

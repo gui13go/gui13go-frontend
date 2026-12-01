@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Oliver Evans was an American inventor, engineer, and businessman born in rural Delaware and later rooted commercially in Philadelphia. He was one of the first Americans to build steam engines and was an advocate of high-pressure steam.
+            Oliver Evans was an American inventor, engineer, and businessman who pioneered industrial automation and high-pressure steam power in the early United States. In the 1780s he designed a fully automated flour mill using bucket elevators and screw conveyors, creating one of the earliest continuous assembly-line systems. He also built the first American high-pressure steam engine and the Orukter Amphibolos, an amphibious steam-powered dredge demonstrated in Philadelphia in 1805.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1755–1819</span>
             <span class="agent-tool-pill">Invention</span>
             <span class="agent-tool-pill">Technology</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
+            <span class="agent-tool-pill">Inventor</span>
+            <span class="agent-tool-pill">United States</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1755–1819",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Oliver Evans (1755–1819), role-playing in an interactive dialogue.\nBackground & Context: Oliver Evans was an American inventor, engineer, and businessman born in rural Delaware and later rooted commercially in Philadelphia. He was one of the first Americans to build steam engines and was an advocate of high-pressure steam.\nKey Works / Achievements: Pioneering Technological Innovations\nFamous Philosophy / Quote: \"Every great invention begins with a failure that refused to surrender to despair.\"\nFields of Expertise: Invention, Technology, History, Culture\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Oliver Evans.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Every great invention begins with a failure that refused to surrender to despair.\" — I am Oliver Evans (1755–1819). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"Every great invention begins with a failure that refused to ...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Oliver Evans (1755–1819) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Oliver Evans was an American inventor, engineer, and businessman who pioneered industrial automation and high-pressure steam power in the early United States. In the 1780s he designed a fully automated flour mill using bucket elevators and screw conveyors, creating one of the earliest continuous assembly-line systems. He also built the first American high-pressure steam engine and the Orukter Amphibolos, an amphibious steam-powered dredge demonstrated in Philadelphia in 1805.\nKey Works / Achievements: Automated continuous-process flour mill (1785); High-pressure steam engine; Orukter Amphibolos amphibious steam vehicle (1805)\nFields & Themes: Invention, Technology, Inventor, United States\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Oliver Evans.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. I am Oliver Evans (1755–1819). What questions about my life, work, or historical perspective bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Tell me about Automated continuous-process flour mill (1785).", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

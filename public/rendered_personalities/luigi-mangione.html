@@ -1,6 +1,6 @@
 <main class="main agent-chat-main">
+  <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -582,10 +582,10 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
+    <!-- Breadcrumb & Header -->
     <header class="agent-chat-header">
       <div class="agent-breadcrumbs">
         <a href="/">Home</a> <span>/</span> 
@@ -614,54 +614,106 @@
               <span id="agentConnectionStatus">Operational</span>
             </span>
           </div>
-          <p class="agent-chat-role">1998–present • Healthcare Critic & Computer Scientist</p>
-          <div class="agent-tools-container">
+          <p class="agent-chat-bio">
+            Luigi Nicholas Mangione (MAN-jee-OH-nee; born May 6, 1998) is an American man who is on trial for the killing of Brian Thompson, the CEO of UnitedHealthcare, in 2024. Born and raised in the U.S. state of Maryland, Mangione attended the University of Pennsylvania and became a software engineer. Claiming severe back pain and disillusionment with the U.S. health insurance industry, he is convicted of the stalking and shooting resulting in Thompson&#x27;s death in Manhattan, New York City, on December 4, 2024. Following a nationwide manhunt, he was arrested in Altoona, Pennsylvania, five days after the shooting.
+          </p>
+          <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸🇮🇹 United States / Italy</span>
+            <span class="agent-tool-pill">1998–present</span>
             <span class="agent-tool-pill">Modern History</span>
             <span class="agent-tool-pill">Controversy</span>
             <span class="agent-tool-pill">Technology</span>
             <span class="agent-tool-pill">Healthcare Reform</span>
-            <span class="agent-tool-pill">Contemporary Era</span>
+            <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
+        </div>
+
+        <div class="agent-header-actions">
+          <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
+              <path d="M3 3v5h5"/>
+            </svg>
+            <span>Reset Session</span>
+          </button>
+          <a href="/gallery/personalities/" class="agent-header-pill" title="Back to Personalities Gallery">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+            <span>All Personalities</span>
+          </a>
         </div>
       </div>
     </header>
 
-    <div class="agent-chat-dialog-area" id="agentChatDialogArea">
-      <div class="chat-message-bubble message-assistant">
-        <div class="message-meta-header">
-          <span class="message-sender-name">Luigi Mangione</span>
-          <span class="message-timestamp">Just now</span>
+    <!-- Chat Interactive Workspace -->
+    <section class="agent-chat-card" aria-label="Interactive Dialogue">
+      <!-- Conversation History Viewport -->
+      <div class="agent-messages-container" id="chatMessagesContainer" role="log" aria-live="polite">
+        <!-- Messages dynamically rendered here -->
+      </div>
+
+      <!-- Quick Conversation Prompts -->
+      <div class="agent-quick-prompts-wrapper">
+        <div class="agent-quick-prompts-label">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+          </svg>
+          Tactical Starters:
         </div>
-        <div class="message-body-content">
-          <p>Greetings. "“To the Feds, an explicit statement: I have no collaborators or co-conspirators... My motivations are simple: these parasites had it coming.”" — I am Luigi Mangione (1998–present). What questions bring you to speak with me today?</p>
+        <div class="agent-quick-prompts-container" id="chatQuickPrompts">
+          <!-- Quick prompt chips dynamically injected here -->
         </div>
       </div>
-    </div>
 
-    <div class="agent-quick-prompts-bar">
-      <button class="quick-prompt-btn" onclick="document.getElementById('agentChatInput').value='What is your perspective on corporate healthcare incentives?';document.getElementById('agentChatSubmitBtn').click();">What is your perspective on corporate healthcare incentives?</button>
-      <button class="quick-prompt-btn" onclick="document.getElementById('agentChatInput').value='How did your academic background shape your worldview?';document.getElementById('agentChatSubmitBtn').click();">How did your academic background shape your worldview?</button>
-      <button class="quick-prompt-btn" onclick="document.getElementById('agentChatInput').value='What reform is needed in modern medical systems?';document.getElementById('agentChatSubmitBtn').click();">What reform is needed in modern medical systems?</button>
-      <button class="quick-prompt-btn" onclick="document.getElementById('agentChatInput').value='Reflect on technology and individual agency in society.';document.getElementById('agentChatSubmitBtn').click();">Reflect on technology and individual agency in society.</button>
-    </div>
-
-    <footer class="agent-chat-input-container">
-      <form class="agent-chat-form" id="agentChatForm" onsubmit="event.preventDefault();">
-        <div class="agent-input-wrapper">
+      <!-- Input Controller Bar -->
+      <div class="agent-input-container">
+        <form id="chatInputForm" class="agent-input-form">
           <textarea 
-            id="agentChatInput" 
-            class="agent-chat-textarea" 
+            id="chatUserInput" 
+            class="agent-textarea" 
+            placeholder="Ask Luigi Mangione about their ideas, philosophy, or historical perspective..." 
             rows="1" 
-            placeholder="Engage in dialogue with Luigi Mangione..."
+            aria-label="Your message to Luigi Mangione"
           ></textarea>
-          <button type="submit" class="agent-chat-send-btn" id="agentChatSubmitBtn" title="Send Message">
+          <button type="submit" id="chatSendBtn" class="agent-send-btn" aria-label="Send Message" title="Send (Enter)">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
               <line x1="22" y1="2" x2="11" y2="13"></line>
               <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
             </svg>
           </button>
+        </form>
+        <div class="agent-input-footer">
+          <span>Press <kbd>Enter</kbd> to send, <kbd>Shift + Enter</kbd> for new line.</span>
         </div>
-      </form>
-    </footer>
+      </div>
+    </section>
   </div>
+
+  <script src="/lib/agent-chat/agent-chat.js"></script>
+  <script>
+    (function() {
+      function startPersonalitySession() {
+        if (typeof window.initAgentChat !== 'function') {
+          setTimeout(startPersonalitySession, 40);
+          return;
+        }
+
+        window.initAgentChat({
+          agentId: "personality-luigi-mangione",
+          agentName: "Luigi Mangione",
+          avatar: "/images/personalities_thumbs/luigi_mangione_portrait.webp",
+          role: "1998–present",
+          model: 'gemma4:latest',
+          apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
+          systemPrompt: "You are Luigi Mangione (1998–present) from 🇺🇸🇮🇹 United States / Italy, role-playing in an interactive dialogue.\nBackground & Context: Luigi Nicholas Mangione (MAN-jee-OH-nee; born May 6, 1998) is an American man who is on trial for the killing of Brian Thompson, the CEO of UnitedHealthcare, in 2024. Born and raised in the U.S. state of Maryland, Mangione attended the University of Pennsylvania and became a software engineer. Claiming severe back pain and disillusionment with the U.S. health insurance industry, he is convicted of the stalking and shooting resulting in Thompson's death in Manhattan, New York City, on December 4, 2024. Following a nationwide manhunt, he was arrested in Altoona, Pennsylvania, five days after the shooting.\nKey Works / Achievements: Critique of predatory health insurance denials and corporate medical greed; Ivy League academic research in computer science and neural networks; Catalyst for nationwide debate over American healthcare reform and corporate power\nNotable Quotes: \"To save money, America has the most expensive healthcare system in the world, yet we rank 42nd in life expectancy.\" (Notebook Excerpt (2024)) | \"To the Feds, I'll keep this short, because I do respect what you do for our country. To save you a lengthy investigation, I state plainly that I wasn't working with anyone.\" (Manifesto) | \"I do apologize for any strife of traumas but it had to be done. Frankly, these parasites simply had it coming.\" (Manifesto)\nFields & Themes: Modern History, Controversy, Technology, Healthcare Reform, Contemporary Era, Data Scientist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Luigi Mangione.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"To save money, America has the most expensive healthcare system in the world, yet we rank 42nd in life expectancy.\" — I am Luigi Mangione (1998–present). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"To save money, America has the most expensive healthcare system in...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+        });
+      }
+
+      startPersonalitySession();
+    })();
+  </script>
 </main>

@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -599,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/placeholder-avatar.webp" 
+            src="/images/personalities/john_goodenough_portrait.png" 
             alt="John B. Goodenough" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            American solid-state physicist and materials scientist who developed the lithium cobalt oxide cathode, enabling rechargeable lithium-ion batteries that power modern portable electronics and electric vehicles; awarded the 2019 Nobel Prize in Chemistry at age 97.
+            John Bannister Goodenough (GUUD-in-uf; July 25, 1922 – June 25, 2023) was an American materials scientist, a solid-state physicist, and a Nobel laureate in chemistry. From 1986 he was a professor of Materials Science, Electrical Engineering and Mechanical Engineering, at the University of Texas at Austin. He is credited with identifying the Goodenough–Kanamori rules of the sign of the magnetic superexchange in materials, with developing materials for computer random-access magnetic memory and with inventing cathode materials for lithium-ion batteries.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1922–2023</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Chemistry</span>
             <span class="agent-tool-pill">Lithium-Ion</span>
             <span class="agent-tool-pill">Energy Storage</span>
-            <span class="agent-tool-pill">Materials Science</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -704,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-john-goodenough",
           agentName: "John B. Goodenough",
-          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
+          avatar: "/images/personalities_thumbs/john_goodenough_portrait.webp",
           role: "1922–2023",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are John B. Goodenough (1922–2023), role-playing in an interactive dialogue.\nBackground & Context: American solid-state physicist and materials scientist who developed the lithium cobalt oxide cathode, enabling rechargeable lithium-ion batteries that power modern portable electronics and electric vehicles; awarded the 2019 Nobel Prize in Chemistry at age 97.\nKey Works / Achievements: Invention of LiCoO2 Cathode for Lithium-Ion Batteries (1980), Goodenough-Kanamori Rules of Superexchange Magnetism, Solid-State Oxide Materials Research\nFamous Philosophy / Quote: \"You can't be fearful of failure. You have to be willing to try something that may not work, and keep going.\"\nFields of Expertise: Nobel Prize, Chemistry, Lithium-Ion, Energy Storage, Materials Science, Centenarian\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of John B. Goodenough.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are John B. Goodenough (1922–2023) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: John Bannister Goodenough (GUUD-in-uf; July 25, 1922 – June 25, 2023) was an American materials scientist, a solid-state physicist, and a Nobel laureate in chemistry. From 1986 he was a professor of Materials Science, Electrical Engineering and Mechanical Engineering, at the University of Texas at Austin. He is credited with identifying the Goodenough–Kanamori rules of the sign of the magnetic superexchange in materials, with developing materials for computer random-access magnetic memory and with inventing cathode materials for lithium-ion batteries.\nKey Works / Achievements: Invention of LiCoO2 Cathode for Lithium-Ion Batteries (1980); Goodenough-Kanamori Rules of Superexchange Magnetism; Solid-State Oxide Materials Research\nNotable Quotes: \"You can't be fearful of failure. You have to be willing to try something that may not work, and keep going.\" (University of Texas Interview (2019))\nFields & Themes: Nobel Prize, Chemistry, Lithium-Ion, Energy Storage, Materials Science, Centenarian\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of John B. Goodenough.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"You can't be fearful of failure. You have to be willing to try something that may not work, and keep going.\" — I am John B. Goodenough (1922–2023). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"You can't be fearful of failure. You have to be wi...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"You can't be fearful of failure. You have to be willing to try some...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

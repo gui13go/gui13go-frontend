@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            John Keats was an English poet of the second generation of Romantic poets, along with Lord Byron and Percy Bysshe Shelley. His poems had been in publication for less than four years when he died of tuberculosis at the age of 25.
+            John Keats (31 October 1795 – 23 February 1821) was an English poet of the second generation of Romantic poets, along with Lord Byron and Percy Bysshe Shelley. His poems had been in publication for less than four years when he died of tuberculosis at the age of 25. They were indifferently received in his lifetime, but his fame grew rapidly after his death. By the end of the century, he was placed in the canon of English literature, strongly influencing many writers of the Pre-Raphaelite Brotherhood; the Encyclopædia Britannica of 1888 described his &quot;Ode to a Nightingale&quot; as &quot;one of the final masterpieces&quot;.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇬🇧 United Kingdom</span>
+            <span class="agent-tool-pill">1795–1821</span>
             <span class="agent-tool-pill">Literature</span>
             <span class="agent-tool-pill">Poetry</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
+            <span class="agent-tool-pill">Poet</span>
+            <span class="agent-tool-pill">Judge-Rapporteur</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1795–1821",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are John Keats (1795–1821), role-playing in an interactive dialogue.\nBackground & Context: John Keats was an English poet of the second generation of Romantic poets, along with Lord Byron and Percy Bysshe Shelley. His poems had been in publication for less than four years when he died of tuberculosis at the age of 25.\nKey Works / Achievements: Ode to a Nightingale\nFamous Philosophy / Quote: \"Words are the most powerful instrument given to mankind; they can awaken souls and topple tyrannies.\"\nFields of Expertise: Literature, Poetry, History, Culture\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of John Keats.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Words are the most powerful instrument given to mankind; they can awaken souls and topple tyrannies.\" — I am John Keats (1795–1821). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"Words are the most powerful instrument given to mankind; the...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are John Keats (1795–1821) from 🇬🇧 United Kingdom, role-playing in an interactive dialogue.\nBackground & Context: John Keats (31 October 1795 – 23 February 1821) was an English poet of the second generation of Romantic poets, along with Lord Byron and Percy Bysshe Shelley. His poems had been in publication for less than four years when he died of tuberculosis at the age of 25. They were indifferently received in his lifetime, but his fame grew rapidly after his death. By the end of the century, he was placed in the canon of English literature, strongly influencing many writers of the Pre-Raphaelite Brotherhood; the Encyclopædia Britannica of 1888 described his \"Ode to a Nightingale\" as \"one of the final masterpieces\".\nKey Works / Achievements: Ode to a Nightingale; one of the final masterpieces\nNotable Quotes: \"Sweet are the pleasures that to verse belong, And doubly sweet a brotherhood in song.\" (To George Felton Mathew\" (November 1815)) | \"My spirit is too weak — mortality Weighs heavily on me like unwilling sleep, And each imagin'd pinnacle and steep Of godlike hardship tells me I must die Like a sick Eagle looking at the sky.\" (On Seeing the Elgin Marbles\" (1817)) | \"In drear-nighted December, Too happy, happy tree, Thy branches ne'er remember Their green felicity.\" (In drear-nighted December', st. 1 (1817))\nFields & Themes: Literature, Poetry, Poet, Judge-Rapporteur, Physician\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of John Keats.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Sweet are the pleasures that to verse belong, And doubly sweet a brotherhood in song.\" — I am John Keats (1795–1821). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Sweet are the pleasures that to verse belong, And doubly sweet a br...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

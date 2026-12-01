@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/pope_john_paul_ii_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Pope John Paul II" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Karol Wojtyła, charismatic Polish pope whose 26-year pontificate helped bring down European Communism, promoted global ecumenism, and traversed 129 countries.
+            Pope John Paul II (born Karol Józef Wojtyła; 18 May 1920 – 2 April 2005) was the head of the Catholic Church and sovereign of Vatican City from 16 October 1978 until his death in 2005. He was the first non-Italian pope since Adrian VI in the 16th century, as well as the third longest-serving pope in history, after St. Peter and Pius IX. In addition to this, he was an important philosopher and theologian of the 20th century. In his youth, Wojtyła worked occasionally as a stage actor. He graduated from an all-boys high school in Wadowice, Poland in 1938, shortly before World War II broke out.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇵🇱🇻🇦 Poland / Vatican City</span>
+            <span class="agent-tool-pill">1920–2005</span>
             <span class="agent-tool-pill">Religion</span>
             <span class="agent-tool-pill">Catholicism</span>
             <span class="agent-tool-pill">Papacy</span>
             <span class="agent-tool-pill">Poland</span>
-            <span class="agent-tool-pill">Human Rights</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-pope-john-paul-ii",
           agentName: "Pope John Paul II",
-          avatar: "/images/personalities_thumbs/pope_john_paul_ii_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1920–2005",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Pope John Paul II (1920–2005), role-playing in an interactive dialogue.\nBackground & Context: Karol Wojtyła, charismatic Polish pope whose 26-year pontificate helped bring down European Communism, promoted global ecumenism, and traversed 129 countries.\nKey Works / Achievements: Encyclical Fides et Ratio, World Youth Day Founding, Support for Polish Solidarity Movement\nFamous Philosophy / Quote: \"Do not be afraid. Open wide the doors for Christ.\"\nFields of Expertise: Religion, Catholicism, Papacy, Poland, Human Rights\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Pope John Paul II.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Pope John Paul II (1920–2005) from 🇵🇱🇻🇦 Poland / Vatican City, role-playing in an interactive dialogue.\nBackground & Context: Pope John Paul II (born Karol Józef Wojtyła; 18 May 1920 – 2 April 2005) was the head of the Catholic Church and sovereign of Vatican City from 16 October 1978 until his death in 2005. He was the first non-Italian pope since Adrian VI in the 16th century, as well as the third longest-serving pope in history, after St. Peter and Pius IX. In addition to this, he was an important philosopher and theologian of the 20th century. In his youth, Wojtyła worked occasionally as a stage actor. He graduated from an all-boys high school in Wadowice, Poland in 1938, shortly before World War II broke out.\nKey Works / Achievements: Encyclical Fides et Ratio; World Youth Day Founding; Support for Polish Solidarity Movement\nNotable Quotes: \"Do not be afraid. Open wide the doors for Christ.\" (Pope John Paul II (1978)) | \"Freedom consists not in doing what we like, but in having the right to do what we ought.\" (Homily in Baltimore (1995)) | \"A person's rightful due is to be treated as an object of love, not as an object for use.\" (Love and Responsibility (1960), Ch. 1)\nFields & Themes: Religion, Catholicism, Papacy, Poland, Human Rights, Transitional Deacon\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Pope John Paul II.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"Do not be afraid. Open wide the doors for Christ.\" — I am Pope John Paul II (1920–2005). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Do not be afraid. Open wide the doors for Christ....\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Do not be afraid. Open wide the doors for Christ.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

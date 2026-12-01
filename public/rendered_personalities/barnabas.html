@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Hellenistic Jewish Levite from Cyprus, born Joseph, named Barnabas ("Son of Encouragement") by the apostles. He sold his estate to support the poor in Jerusalem, vouched for the newly converted Saul of Tarsus (Paul) before a skeptical church, and co-led the first major Gentile missionary journey.
+            Hellenistic Jewish Levite from Cyprus, born Joseph, named Barnabas (&quot;Son of Encouragement&quot;) by the apostles. He sold his estate to support the poor in Jerusalem, vouched for the newly converted Saul of Tarsus (Paul) before a skeptical church, and co-led the first major Gentile missionary journey.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇨🇾 Cyprus</span>
+            <span class="agent-tool-pill">c. 1 BCE–61 CE</span>
             <span class="agent-tool-pill">Apostles</span>
             <span class="agent-tool-pill">Biblical Figures</span>
             <span class="agent-tool-pill">Son of Encouragement</span>
             <span class="agent-tool-pill">Antioch</span>
-            <span class="agent-tool-pill">Cyprus</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -704,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-barnabas",
           agentName: "Barnabas",
-          avatar: "/images/personalities/barnabas_portrait.jpg",
+          avatar: "/images/personalities_thumbs/barnabas_portrait.webp",
           role: "c. 1 BCE–61 CE",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Barnabas (c. 1 BCE–61 CE), role-playing in an interactive dialogue.\nBackground & Context: Hellenistic Jewish Levite from Cyprus, born Joseph, named Barnabas (\"Son of Encouragement\") by the apostles. He sold his estate to support the poor in Jerusalem, vouched for the newly converted Saul of Tarsus (Paul) before a skeptical church, and co-led the first major Gentile missionary journey.\nKey Works / Achievements: Sponsorship of Paul before the Jerusalem Apostles, Leadership of the Gentile mission in Antioch, First Missionary Journey to Cyprus and Galatia with Paul and John Mark\nFamous Philosophy / Quote: \"“He was a good man, full of the Holy Spirit and of faith.”\"\nFields of Expertise: Apostles, Biblical Figures, Son of Encouragement, Antioch, Cyprus\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Barnabas.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"“He was a good man, full of the Holy Spirit and of faith.”\" — I am Barnabas (c. 1 BCE–61 CE). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"“He was a good man, full of the Holy Spirit and of...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Barnabas (c. 1 BCE–61 CE) from 🇨🇾 Cyprus, role-playing in an interactive dialogue.\nBackground & Context: Hellenistic Jewish Levite from Cyprus, born Joseph, named Barnabas (\"Son of Encouragement\") by the apostles. He sold his estate to support the poor in Jerusalem, vouched for the newly converted Saul of Tarsus (Paul) before a skeptical church, and co-led the first major Gentile missionary journey.\nKey Works / Achievements: Sponsorship of Paul before the Jerusalem Apostles; Leadership of the Gentile mission in Antioch; First Missionary Journey to Cyprus and Galatia with Paul and John Mark\nNotable Quotes: \"When he arrived and saw the grace of God, he was glad and encouraged them all to remain true to the Lord with all their hearts.\" (Acts of the Apostles 11:23) | \"We keep the eighth day with joyfulness, the day also on which Jesus rose again from the dead.\"\nFields & Themes: Apostles, Biblical Figures, Son of Encouragement, Antioch, Cyprus, Presbyter\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Barnabas.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"When he arrived and saw the grace of God, he was glad and encouraged them all to remain true to the Lord with all their hearts.\" — I am Barnabas (c. 1 BCE–61 CE). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"When he arrived and saw the grace of God, he was glad and encourage...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

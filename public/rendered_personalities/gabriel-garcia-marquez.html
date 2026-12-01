@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities/gabriel_garcia_marquez_portrait_1769849809008.avif" 
+            src="/images/personalities/gabriel_garcia_marquez_portrait_1769849809008.png" 
             alt="Gabriel García Márquez" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Colombian writer. Pioneer of Magical Realism and a Nobel laureate.
+            Gabriel José García Márquez (Latin American Spanish: [ɡaˈβɾjel ɣaɾˈsi.a ˈmaɾ.kes]; 6 March 1928 – 17 April 2014) was a Colombian writer and journalist, known affectionately as Gabo ([ˈɡaβo]) or Gabito ([ɡaˈβito]) throughout Latin America. Considered one of the most significant authors of the 20th century, particularly in the Spanish language, he was awarded the 1972 Neustadt International Prize for Literature and the 1982 Nobel Prize in Literature. He pursued a self-directed education that resulted in leaving law school for a career in journalism. From early on he showed no inhibitions in his criticism of Colombian and foreign politics.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇨🇴 Colombia</span>
+            <span class="agent-tool-pill">1927-2014</span>
             <span class="agent-tool-pill">Magical Realism</span>
             <span class="agent-tool-pill">Literature</span>
             <span class="agent-tool-pill">Macondo</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1927-2014",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Gabriel García Márquez (1927-2014), role-playing in an interactive dialogue.\nBackground & Context: Colombian writer. Pioneer of Magical Realism and a Nobel laureate.\nKey Works / Achievements: One Hundred Years of Solitude (1967), Love in the Time of Cholera (1985)\nFamous Philosophy / Quote: \"“What matters in life is not what happens to you but what you remember and how you remember it.”\"\nFields of Expertise: Magical Realism, Literature, Macondo, Nobel Prize\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Gabriel García Márquez.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"“What matters in life is not what happens to you but what you remember and how you remember it.”\" — I am Gabriel García Márquez (1927-2014). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"“What matters in life is not what happens to you b...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Gabriel García Márquez (1927-2014) from 🇨🇴 Colombia, role-playing in an interactive dialogue.\nBackground & Context: Gabriel José García Márquez (Latin American Spanish: [ɡaˈβɾjel ɣaɾˈsi.a ˈmaɾ.kes]; 6 March 1928 – 17 April 2014) was a Colombian writer and journalist, known affectionately as Gabo ([ˈɡaβo]) or Gabito ([ɡaˈβito]) throughout Latin America. Considered one of the most significant authors of the 20th century, particularly in the Spanish language, he was awarded the 1972 Neustadt International Prize for Literature and the 1982 Nobel Prize in Literature. He pursued a self-directed education that resulted in leaving law school for a career in journalism. From early on he showed no inhibitions in his criticism of Colombian and foreign politics.\nKey Works / Achievements: One Hundred Years of Solitude (1967); Love in the Time of Cholera (1985)\nNotable Quotes: \"What matters in life is not what happens to you but what you remember and how you remember it.\" (Vivir para contarla (2002)) | \"It is not true that people stop pursuing dreams because they grow old, they grow old because they stop pursuing dreams.\" (Attributed) | \"Santiago Nasar had often told me that the smell of closed-in flowers had an immediate relation to death for him.\" (Chronicle of a Death Foretold (1981), trans. Gregory Rabassa [Ballantine, 1984, ], p. 47)\nFields & Themes: Magical Realism, Literature, Macondo, Nobel Prize, Novelist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Gabriel García Márquez.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"What matters in life is not what happens to you but what you remember and how you remember it.\" — I am Gabriel García Márquez (1927-2014). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"What matters in life is not what happens to you but what you rememb...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

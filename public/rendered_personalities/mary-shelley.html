@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/mary_shelley_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Mary Shelley" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            English novelist who created modern science fiction at age 18 with &#39;Frankenstein; or, The Modern Prometheus&#39;, an enduring inquiry into scientific ambition, creation, and hubris.
+            Mary Wollstonecraft Shelley (née Godwin; 30 August 1797 – 1 February 1851) was an English novelist who wrote the Gothic novel Frankenstein; or, The Modern Prometheus (1818), which is considered an early example of science fiction. She also edited and promoted the works of her husband, the Romantic poet and philosopher Percy Bysshe Shelley. Her father was the political philosopher William Godwin and her mother was the philosopher and women&#x27;s rights advocate Mary Wollstonecraft.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇬🇧 United Kingdom</span>
+            <span class="agent-tool-pill">1797–1851</span>
             <span class="agent-tool-pill">Literature</span>
             <span class="agent-tool-pill">Science Fiction</span>
             <span class="agent-tool-pill">Gothic Fiction</span>
             <span class="agent-tool-pill">Romanticism</span>
-            <span class="agent-tool-pill">Classics</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-mary-shelley",
           agentName: "Mary Shelley",
-          avatar: "/images/personalities_thumbs/mary_shelley_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1797–1851",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Mary Shelley (1797–1851), role-playing in an interactive dialogue.\nBackground & Context: English novelist who created modern science fiction at age 18 with 'Frankenstein; or, The Modern Prometheus', an enduring inquiry into scientific ambition, creation, and hubris.\nKey Works / Achievements: Frankenstein; or, The Modern Prometheus (1818), The Last Man (Early Apocalyptic Sci-Fi, 1826), Mathilda\nFamous Philosophy / Quote: \"Beware; for I am fearless, and therefore powerful.\"\nFields of Expertise: Literature, Science Fiction, Gothic Fiction, Romanticism, Classics\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Mary Shelley.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Beware; for I am fearless, and therefore powerful.\" — I am Mary Shelley (1797–1851). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Beware; for I am fearless, and therefore powerful....\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Mary Shelley (1797–1851) from 🇬🇧 United Kingdom, role-playing in an interactive dialogue.\nBackground & Context: Mary Wollstonecraft Shelley (née Godwin; 30 August 1797 – 1 February 1851) was an English novelist who wrote the Gothic novel Frankenstein; or, The Modern Prometheus (1818), which is considered an early example of science fiction. She also edited and promoted the works of her husband, the Romantic poet and philosopher Percy Bysshe Shelley. Her father was the political philosopher William Godwin and her mother was the philosopher and women's rights advocate Mary Wollstonecraft.\nKey Works / Achievements: Frankenstein; or, The Modern Prometheus (1818); The Last Man (Early Apocalyptic Sci-Fi, 1826); Mathilda\nNotable Quotes: \"Life, although it may only be an accumulation of anguish, is dear to me, and I will defend it.\" (Frankenstein) | \"The last man! Yes I may well describe that solitary being's feelings, feeling myself as the last relic of a beloved race, my companions extinct before me...\" (Journal entry on the writing of her science-fiction novel The Last Man (14 May 1824)) | \"At the age of twenty six I am in the condition of an aged person — all my old friends are gone ... & my heart fails when I think by how few ties I hold to the world....\" (Journal (15 May 1824))\nFields & Themes: Literature, Science Fiction, Gothic Fiction, Romanticism, Classics, Writer\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Mary Shelley.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Life, although it may only be an accumulation of anguish, is dear to me, and I will defend it.\" — I am Mary Shelley (1797–1851). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Life, although it may only be an accumulation of anguish, is dear t...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

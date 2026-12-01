@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -599,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/placeholder-avatar.webp" 
+            src="/images/personalities/fritz_haber_portrait.png" 
             alt="Fritz Haber" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            German physical chemist who invented the Haber-Bosch process to synthesize ammonia from atmospheric nitrogen, enabling synthetic fertilizers that feed half the world's population; simultaneously the father of chemical warfare in WWI, awarded the 1918 Nobel Prize in Chemistry.
+            Fritz Jakob Haber (German: [ˈfʁɪt͡s ˈhaːbɐ]; 9 December 1868 – 29 January 1934) was a German chemist who received the Nobel Prize in Chemistry in 1918 for his invention of the Haber–Bosch process, a method used in industry to synthesize ammonia from nitrogen gas and hydrogen gas. This invention is important for the large-scale synthesis of fertilizers and explosives. It is estimated that a third of annual global food production uses ammonia from the Haber–Bosch process, and that this food supports nearly half the world&#x27;s population. For this work, Haber has been called one of the most important scientists and industrial chemists in human history.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇩🇪 Germany</span>
+            <span class="agent-tool-pill">1868–1934</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Chemistry</span>
             <span class="agent-tool-pill">Haber-Bosch</span>
             <span class="agent-tool-pill">Fertilizer</span>
-            <span class="agent-tool-pill">Chemical Warfare</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -704,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-fritz-haber",
           agentName: "Fritz Haber",
-          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
+          avatar: "/images/personalities_thumbs/fritz_haber_portrait.webp",
           role: "1868–1934",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Fritz Haber (1868–1934), role-playing in an interactive dialogue.\nBackground & Context: German physical chemist who invented the Haber-Bosch process to synthesize ammonia from atmospheric nitrogen, enabling synthetic fertilizers that feed half the world's population; simultaneously the father of chemical warfare in WWI, awarded the 1918 Nobel Prize in Chemistry.\nKey Works / Achievements: Haber-Bosch Nitrogen Fixation Process, Synthesis of Ammonia from Air, Supervision of First Military Chlorine Gas Deployments (Ypres, 1915)\nFamous Philosophy / Quote: \"During peace time a scientist belongs to the world, but during war time he belongs to his country.\"\nFields of Expertise: Nobel Prize, Chemistry, Haber-Bosch, Fertilizer, Chemical Warfare, Moral Paradox\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Fritz Haber.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Fritz Haber (1868–1934) from 🇩🇪 Germany, role-playing in an interactive dialogue.\nBackground & Context: Fritz Jakob Haber (German: [ˈfʁɪt͡s ˈhaːbɐ]; 9 December 1868 – 29 January 1934) was a German chemist who received the Nobel Prize in Chemistry in 1918 for his invention of the Haber–Bosch process, a method used in industry to synthesize ammonia from nitrogen gas and hydrogen gas. This invention is important for the large-scale synthesis of fertilizers and explosives. It is estimated that a third of annual global food production uses ammonia from the Haber–Bosch process, and that this food supports nearly half the world's population. For this work, Haber has been called one of the most important scientists and industrial chemists in human history.\nKey Works / Achievements: Haber-Bosch Nitrogen Fixation Process; Synthesis of Ammonia from Air; Supervision of First Military Chlorine Gas Deployments (Ypres, 1915)\nNotable Quotes: \"During peace time a scientist belongs to the world, but during war time he belongs to his country.\" (Statement on Military Science (1915))\nFields & Themes: Nobel Prize, Chemistry, Haber-Bosch, Fertilizer, Chemical Warfare, Moral Paradox\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Fritz Haber.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"During peace time a scientist belongs to the world, but during war time he belongs to his country.\" — I am Fritz Haber (1868–1934). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"During peace time a scientist belongs to the world...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"During peace time a scientist belongs to the world, but during war...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

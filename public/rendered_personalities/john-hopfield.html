@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -599,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/placeholder-avatar.webp" 
+            src="/images/personalities/john_hopfield_portrait.png" 
             alt="John J. Hopfield" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            American theoretical physicist and molecular biologist who pioneered associative neural networks using spin-glass physical dynamics (Hopfield Networks); co-recipient of the 2024 Nobel Prize in Physics.
+            John Joseph Hopfield (born July 15, 1933) is an American physicist and emeritus professor of Princeton University, most widely known for his study of associative neural networks in 1982. He is known for the development of the Hopfield network.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1933–Present</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Physics</span>
             <span class="agent-tool-pill">Artificial Intelligence</span>
             <span class="agent-tool-pill">Neural Networks</span>
-            <span class="agent-tool-pill">Biophysics</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -704,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-john-hopfield",
           agentName: "John J. Hopfield",
-          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
+          avatar: "/images/personalities_thumbs/john_hopfield_portrait.webp",
           role: "1933–Present",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are John J. Hopfield (1933–Present), role-playing in an interactive dialogue.\nBackground & Context: American theoretical physicist and molecular biologist who pioneered associative neural networks using spin-glass physical dynamics (Hopfield Networks); co-recipient of the 2024 Nobel Prize in Physics.\nKey Works / Achievements: Hopfield Networks (Associative Memory via Energy Functions, 1982), Foundations of Physics-Based Machine Learning, Bridging Statistical Mechanics and Cognitive Neuroscience\nFamous Philosophy / Quote: \"I was trained as a theoretical physicist, so I think about the world in terms of emergent collective behaviors where simple microscopic interactions produce macroscopic memory.\"\nFields of Expertise: Nobel Prize, Physics, Artificial Intelligence, Neural Networks, Biophysics, Princeton\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of John J. Hopfield.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are John J. Hopfield (1933–Present) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: John Joseph Hopfield (born July 15, 1933) is an American physicist and emeritus professor of Princeton University, most widely known for his study of associative neural networks in 1982. He is known for the development of the Hopfield network.\nKey Works / Achievements: Hopfield Networks (Associative Memory via Energy Functions, 1982); Foundations of Physics-Based Machine Learning; Bridging Statistical Mechanics and Cognitive Neuroscience\nNotable Quotes: \"I was trained as a theoretical physicist, so I think about the world in terms of emergent collective behaviors where simple microscopic interactions produce macroscopic memory.\" (Nobel Banquet Speech (2024)) | \"You have to build up from the bottom. If you were doing weather, you would say, well, I want to understand what storms are without going back to interacting air nitrogen molecules.\" (John Hopfield on the 2024 Noble Prize in Physics for Machine Learning and Artificial Intelligence) | \"I don’t think there’s another physicist in the town of Selborne, so that things slowly leak out over the news. But there’s no marching in the street here.\"\nFields & Themes: Nobel Prize, Physics, Artificial Intelligence, Neural Networks, Biophysics, Princeton\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of John J. Hopfield.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"I was trained as a theoretical physicist, so I think about the world in terms of emergent collective behaviors where simple microscopic interactions produce macroscopic memory.\" — I am John J. Hopfield (1933–Present). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"I was trained as a theoretical physicist, so I thi...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"I was trained as a theoretical physicist, so I think about the worl...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

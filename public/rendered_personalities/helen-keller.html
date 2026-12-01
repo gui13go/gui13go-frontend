@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Helen Adams Keller was an American deafblind author, disability rights advocate, political activist and lecturer.
+            Helen Adams Keller (June 27, 1880 – June 1, 1968) was an American deafblind author, disability rights advocate, political activist and lecturer. Born in West Tuscumbia, Alabama, she lost her sight and her hearing after a bout of illness when she was 19 months old. She then communicated primarily using home signs until the age of seven, when she met her first teacher and life-long companion Anne Sullivan. Sullivan taught Keller language, including reading and writing. After an education at both specialist and mainstream schools, Keller attended Radcliffe College of Harvard University and became the first deafblind person in the United States to earn a college diploma.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1880–1968</span>
             <span class="agent-tool-pill">Literature</span>
             <span class="agent-tool-pill">Civil Rights</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
+            <span class="agent-tool-pill">Writer</span>
+            <span class="agent-tool-pill">Orator</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1880–1968",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Helen Keller (1880–1968), role-playing in an interactive dialogue.\nBackground & Context: Helen Adams Keller was an American deafblind author, disability rights advocate, political activist and lecturer.\nKey Works / Achievements: Celebrated Literary Works and Collections\nFamous Philosophy / Quote: \"Words are the most powerful instrument given to mankind; they can awaken souls and topple tyrannies.\"\nFields of Expertise: Literature, Civil Rights, History, Culture\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Helen Keller.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Words are the most powerful instrument given to mankind; they can awaken souls and topple tyrannies.\" — I am Helen Keller (1880–1968). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"Words are the most powerful instrument given to mankind; the...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Helen Keller (1880–1968) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Helen Adams Keller (June 27, 1880 – June 1, 1968) was an American deafblind author, disability rights advocate, political activist and lecturer. Born in West Tuscumbia, Alabama, she lost her sight and her hearing after a bout of illness when she was 19 months old. She then communicated primarily using home signs until the age of seven, when she met her first teacher and life-long companion Anne Sullivan. Sullivan taught Keller language, including reading and writing. After an education at both specialist and mainstream schools, Keller attended Radcliffe College of Harvard University and became the first deafblind person in the United States to earn a college diploma.\nKey Works / Achievements: The Story of My Life; The Frost King\nNotable Quotes: \"One can never consent to creep when one feels an impulse to soar.\" (Address to the American Association to Promote the Teaching of Speech to the Deaf at Mt. Airy,...) | \"The bulk of the world's knowledge is an imaginary construction.\" (The World I live in (1910) chapter 8, The Five-sensed World Quoted in) | \"We differ, blind and seeing, one from another, not in our senses, but in the use we make of them, in the imagination and courage with which we seek wisdom beyond the senses.\" (The Five-sensed World (1910))\nFields & Themes: Literature, Civil Rights, Writer, Orator, Essayist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Helen Keller.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"One can never consent to creep when one feels an impulse to soar.\" — I am Helen Keller (1880–1968). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"One can never consent to creep when one feels an impulse to soar.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

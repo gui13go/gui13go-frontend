@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/sergei_korolev_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Sergei Korolev" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            The anonymous &#39;Chief Designer&#39; and mastermind of the Soviet space program who launched Sputnik 1, sent Yuri Gagarin into orbit, and inaugurated the human Space Age.
+            Sergei Pavlovich Korolev (12 January 1907 [O.S. 30 December 1906] – 14 January 1966) was a Soviet rocket engineer and spacecraft designer who led the development of the Soviet space program during the early years of the Space Race. Korolev directed development of the R-7 rocket, the world&#x27;s first intercontinental ballistic missile (ICBM) and was a leader in the Soviet space programme which used modified versions of the R-7 for several notable achievements.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇦🇷🇺 Soviet Union / Ukraine</span>
+            <span class="agent-tool-pill">1907–1966</span>
             <span class="agent-tool-pill">Space Exploration</span>
             <span class="agent-tool-pill">Rocketry</span>
             <span class="agent-tool-pill">Sputnik</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-sergei-korolev",
           agentName: "Sergei Korolev",
-          avatar: "/images/personalities_thumbs/sergei_korolev_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1907–1966",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Sergei Korolev (1907–1966), role-playing in an interactive dialogue.\nBackground & Context: The anonymous 'Chief Designer' and mastermind of the Soviet space program who launched Sputnik 1, sent Yuri Gagarin into orbit, and inaugurated the human Space Age.\nKey Works / Achievements: R-7 Semyorka Intercontinental Rocket, Sputnik 1 (First Artificial Satellite), Vostok 1 (First Human in Space)\nFamous Philosophy / Quote: \"The way to the stars is open.\"\nFields of Expertise: Space Exploration, Rocketry, Sputnik, Space Age\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Sergei Korolev.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Sergei Korolev (1907–1966) from 🇺🇦🇷🇺 Soviet Union / Ukraine, role-playing in an interactive dialogue.\nBackground & Context: Sergei Pavlovich Korolev (12 January 1907 [O.S. 30 December 1906] – 14 January 1966) was a Soviet rocket engineer and spacecraft designer who led the development of the Soviet space program during the early years of the Space Race. Korolev directed development of the R-7 rocket, the world's first intercontinental ballistic missile (ICBM) and was a leader in the Soviet space programme which used modified versions of the R-7 for several notable achievements.\nKey Works / Achievements: R-7 Semyorka Intercontinental Rocket; Sputnik 1 (First Artificial Satellite); Vostok 1 (First Human in Space)\nNotable Quotes: \"The way to the stars is open.\" (On the launch of Yuri Gagarin (Vostok 1, 1961)) | \"Why congratulate me? We are miners, no one knows our names, we work underground.\" (Response when congratulated with the fifth anniversary of Yuri Gagarin's flight) | \"Today the dreams of the best sons of mankind have come true. The assault on space has begun.\" (As quoted in 1957, Red Star in Orbit by James Oberg (1981))\nFields & Themes: Space Exploration, Rocketry, Sputnik, Space Age, Technology, Military Flight Engineer\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Sergei Korolev.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"The way to the stars is open.\" — I am Sergei Korolev (1907–1966). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"The way to the stars is open....\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"The way to the stars is open.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

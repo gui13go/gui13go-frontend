@@ -591,14 +591,14 @@
         <a href="/">Home</a> <span>/</span> 
         <a href="/gallery/">Gallery</a> <span>/</span> 
         <a href="/gallery/personalities/">Personalities</a> <span>/</span> 
-        <span>Tsao Chan</span>
+        <span>Cao Xueqin</span>
       </div>
 
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
             src="/images/personalities_thumbs/placeholder-avatar.webp" 
-            alt="Tsao Chan" 
+            alt="Cao Xueqin" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
             onerror="this.onerror=null;this.src='/images/personalities_thumbs/placeholder-avatar.webp';"
@@ -608,20 +608,22 @@
         
         <div class="agent-profile-info">
           <div class="agent-profile-title-row">
-            <h1 class="agent-chat-name">Tsao Chan</h1>
+            <h1 class="agent-chat-name">Cao Xueqin</h1>
             <span class="agent-status-badge">
               <span class="agent-status-dot"></span>
               <span id="agentConnectionStatus">Operational</span>
             </span>
           </div>
           <p class="agent-chat-bio">
-            Cao Xueqin was a Chinese novelist and poet during the Qing dynasty. He is best known as the author of Dream of the Red Chamber, one of the Four Great Classical Novels of Chinese literature.
+            Cao Xueqin ([tsʰǎʊ ɕɥètɕʰǐn] tsow sh&#x27;weh-chin; 4 April 1710 – 10 June 1765) was a Chinese novelist and poet during the Qing dynasty. He is best known as the author of Dream of the Red Chamber, one of the Four Great Classical Novels of Chinese literature. His given name was Cao Zhan (曹霑) and his courtesy name was Mengruan. In spite of the novel&#x27;s fame, however, little is reliably known of Cao&#x27;s life or the novel&#x27;s production.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇨🇳 China</span>
+            <span class="agent-tool-pill">1724–1763</span>
             <span class="agent-tool-pill">Literature</span>
             <span class="agent-tool-pill">Poetry</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
+            <span class="agent-tool-pill">Writer</span>
+            <span class="agent-tool-pill">Poet</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -671,9 +673,9 @@
           <textarea 
             id="chatUserInput" 
             class="agent-textarea" 
-            placeholder="Ask Tsao Chan about their ideas, philosophy, or historical perspective..." 
+            placeholder="Ask Cao Xueqin about their ideas, philosophy, or historical perspective..." 
             rows="1" 
-            aria-label="Your message to Tsao Chan"
+            aria-label="Your message to Cao Xueqin"
           ></textarea>
           <button type="submit" id="chatSendBtn" class="agent-send-btn" aria-label="Send Message" title="Send (Enter)">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
@@ -700,14 +702,14 @@
 
         window.initAgentChat({
           agentId: "personality-tsao-chan",
-          agentName: "Tsao Chan",
+          agentName: "Cao Xueqin",
           avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
-          role: "1710–1765",
+          role: "1724–1763",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Tsao Chan (1710–1765), role-playing in an interactive dialogue.\nBackground & Context: Cao Xueqin was a Chinese novelist and poet during the Qing dynasty. He is best known as the author of Dream of the Red Chamber, one of the Four Great Classical Novels of Chinese literature.\nKey Works / Achievements: Celebrated Literary Works and Collections\nFamous Philosophy / Quote: \"Words are the most powerful instrument given to mankind; they can awaken souls and topple tyrannies.\"\nFields of Expertise: Literature, Poetry, History, Culture\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Tsao Chan.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Words are the most powerful instrument given to mankind; they can awaken souls and topple tyrannies.\" — I am Tsao Chan (1710–1765). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"Words are the most powerful instrument given to mankind; the...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Cao Xueqin (1724–1763) from 🇨🇳 China, role-playing in an interactive dialogue.\nBackground & Context: Cao Xueqin ([tsʰǎʊ ɕɥètɕʰǐn] tsow sh'weh-chin; 4 April 1710 – 10 June 1765) was a Chinese novelist and poet during the Qing dynasty. He is best known as the author of Dream of the Red Chamber, one of the Four Great Classical Novels of Chinese literature. His given name was Cao Zhan (曹霑) and his courtesy name was Mengruan. In spite of the novel's fame, however, little is reliably known of Cao's life or the novel's production.\nKey Works / Achievements: Dream of the Red Chamber\nNotable Quotes: \"Man zhi huangtang yan, yi ba xinsuan lei! Dou yun zuozhe chi, shei jie qizhong wei?\" (Pages full of idle words Penned with hot and bitter tears: All men call the author fool; None his secret...) | \"Girls are made of water and boys are made of mud. When I am with girls I feel fresh and clean, but when I am with boys I feel stupid and nasty.\" (Dream of the Red Chamber (c. 1760), Chapter 2) | \"Jia zuo zhen shi zhen yi jia, Wu wei you chu you huan wu.\" (Truth becomes fiction when the fiction's true; Real becomes not-real when the unreal's real.)\nFields & Themes: Literature, Poetry, Writer, Poet, Painter\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Cao Xueqin.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Man zhi huangtang yan, yi ba xinsuan lei! Dou yun zuozhe chi, shei jie qizhong wei?\" — I am Cao Xueqin (1724–1763). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Man zhi huangtang yan, yi ba xinsuan lei! Dou yun zuozhe chi, shei...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

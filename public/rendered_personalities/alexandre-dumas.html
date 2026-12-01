@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Alexandre Dumas, also known as Alexandre Dumas père, was a French novelist and playwright.
+            Alexandre Dumas (born Alexandre Davy de la Pailleterie; 24 July 1802 – 5 December 1870), also known as Alexandre Dumas père, was a French novelist and playwright. His works have been translated into many languages and he is one of the most widely read French authors. Many of his historical novels of adventure were originally published as serials, including The Count of Monte Cristo, The Three Musketeers, Twenty Years After and The Vicomte of Bragelonne: Ten Years Later. He also wrote many plays and, since the early 20th century, many of his novels have been adapted into films.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇫🇷 France</span>
+            <span class="agent-tool-pill">1802–1870</span>
             <span class="agent-tool-pill">Literature</span>
             <span class="agent-tool-pill">Theater</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
+            <span class="agent-tool-pill">Novelist</span>
+            <span class="agent-tool-pill">Playwright</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1802–1870",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Alexandre Dumas (1802–1870), role-playing in an interactive dialogue.\nBackground & Context: Alexandre Dumas, also known as Alexandre Dumas père, was a French novelist and playwright.\nKey Works / Achievements: Celebrated Literary Works and Collections\nFamous Philosophy / Quote: \"Words are the most powerful instrument given to mankind; they can awaken souls and topple tyrannies.\"\nFields of Expertise: Literature, Theater, History, Culture\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Alexandre Dumas.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Words are the most powerful instrument given to mankind; they can awaken souls and topple tyrannies.\" — I am Alexandre Dumas (1802–1870). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"Words are the most powerful instrument given to mankind; the...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Alexandre Dumas (1802–1870) from 🇫🇷 France, role-playing in an interactive dialogue.\nBackground & Context: Alexandre Dumas (born Alexandre Davy de la Pailleterie; 24 July 1802 – 5 December 1870), also known as Alexandre Dumas père, was a French novelist and playwright. His works have been translated into many languages and he is one of the most widely read French authors. Many of his historical novels of adventure were originally published as serials, including The Count of Monte Cristo, The Three Musketeers, Twenty Years After and The Vicomte of Bragelonne: Ten Years Later. He also wrote many plays and, since the early 20th century, many of his novels have been adapted into films.\nKey Works / Achievements: The Count of Monte Cristo; The Three Musketeers; La Reine Margot; Twenty Years After; La Dame de Monsoreau\nNotable Quotes: \"Sleeping on a plank has one advantage — it encourages early rising.\" (Adventures in Czarist Russia.) | \"* My father was a mulatto, my grandfather was a Negro, and my great-grandfather a monkey. You see, Sir, my family starts where yours ends.\" (In response to a racist comment directed at the author) | \"All for one, one for all, that is our motto.\" (The Three Musketeers (1844), Ch. 9: D'Artagnan Shows Himself.)\nFields & Themes: Literature, Theater, Novelist, Playwright, Writer\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Alexandre Dumas.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Sleeping on a plank has one advantage — it encourages early rising.\" — I am Alexandre Dumas (1802–1870). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Sleeping on a plank has one advantage — it encourages early rising.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

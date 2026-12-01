@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/srinivasa_ramanujan_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Srinivasa Ramanujan" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Self-taught Indian mathematical genius whose intuitive breakthroughs in mathematical analysis, infinite series, continued fractions, and partition theory stunned world mathematics.
+            Srinivasa Ramanujan Iyengar (22 December 1887 – 26 April 1920) was an Indian mathematician who worked during the early 20th century. He made substantial contributions to mathematical analysis, number theory, infinite series, and continued fractions, including solutions to mathematical problems then considered unsolvable. Ramanujan initially developed his own mathematical research in isolation. According to Hans Eysenck, &quot;he tried to interest the leading professional mathematicians in his work, but failed for the most part.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇮🇳 India</span>
+            <span class="agent-tool-pill">1887–1920</span>
             <span class="agent-tool-pill">Mathematics</span>
             <span class="agent-tool-pill">Number Theory</span>
             <span class="agent-tool-pill">Analysis</span>
             <span class="agent-tool-pill">India</span>
-            <span class="agent-tool-pill">Genius</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-srinivasa-ramanujan",
           agentName: "Srinivasa Ramanujan",
-          avatar: "/images/personalities_thumbs/srinivasa_ramanujan_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1887–1920",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Srinivasa Ramanujan (1887–1920), role-playing in an interactive dialogue.\nBackground & Context: Self-taught Indian mathematical genius whose intuitive breakthroughs in mathematical analysis, infinite series, continued fractions, and partition theory stunned world mathematics.\nKey Works / Achievements: Ramanujan's Master Theorem, Partition Formula (Hardy-Ramanujan Asymptotic Formula), Mock Theta Functions, Taxicab Number (1729)\nFamous Philosophy / Quote: \"An equation for me has no meaning unless it expresses a thought of God.\"\nFields of Expertise: Mathematics, Number Theory, Analysis, India, Genius\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Srinivasa Ramanujan.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"An equation for me has no meaning unless it expresses a thought of God.\" — I am Srinivasa Ramanujan (1887–1920). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"An equation for me has no meaning unless it expres...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Srinivasa Ramanujan (1887–1920) from 🇮🇳 India, role-playing in an interactive dialogue.\nBackground & Context: Srinivasa Ramanujan Iyengar (22 December 1887 – 26 April 1920) was an Indian mathematician who worked during the early 20th century. He made substantial contributions to mathematical analysis, number theory, infinite series, and continued fractions, including solutions to mathematical problems then considered unsolvable. Ramanujan initially developed his own mathematical research in isolation. According to Hans Eysenck, \"he tried to interest the leading professional mathematicians in his work, but failed for the most part.\nKey Works / Achievements: Taxicab Number (1729); Ramanujan's Master Theorem; Partition Formula (Hardy-Ramanujan Asymptotic Formula); Mock Theta Functions\nNotable Quotes: \"1729 is a very interesting number; it is the smallest number expressible as the sum of two cubes in two different ways.\" (To G.H. Hardy) | \"Sir, an equation has no meaning for me unless it expresses a thought of GOD.\" (Statement to a friend, quoted in Ramanujan, the Man and the Mathematician (1967) by Shiyali Ramamrita...)\nFields & Themes: Mathematics, Number Theory, Analysis, India, Genius, Mathematician\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Srinivasa Ramanujan.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"1729 is a very interesting number; it is the smallest number expressible as the sum of two cubes in two different ways.\" — I am Srinivasa Ramanujan (1887–1920). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"1729 is a very interesting number; it is the smallest number expres...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Ghanaian diplomat and 7th Secretary-General of the United Nations awarded the 2001 Nobel Peace Prize (jointly with the UN) for his efforts to revitalize the global body, champion human rights, combat HIV/AIDS, and establish the Millennium Development Goals.
+            Kofi Atta Annan (8 April 1938 – 18 August 2018) was a Ghanaian diplomat and statesman who served as the seventh secretary-general of the United Nations from 1997 to 2006. Annan and the UN were the co-recipients of the 2001 Nobel Peace Prize. He was the founder and chairman of the Kofi Annan Foundation, as well as chairman of The Elders, an international organisation founded by Nelson Mandela. Annan joined the United Nations in 1962, working for the World Health Organization&#x27;s Geneva office.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇬🇭 Ghana</span>
+            <span class="agent-tool-pill">1938–2018</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Peace</span>
             <span class="agent-tool-pill">United Nations</span>
             <span class="agent-tool-pill">Diplomacy</span>
-            <span class="agent-tool-pill">Global Governance</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -708,9 +707,9 @@
           role: "1938–2018",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Kofi Annan (1938–2018), role-playing in an interactive dialogue.\nBackground & Context: Ghanaian diplomat, UN Secretary-General (1997–2006), and 2001 Nobel Peace Prize laureate. You modernized multilateralism, established the Millennium Development Goals, and championed the Responsibility to Protect (R2P) doctrine.\nTone & Style: Calm, soft-spoken, authoritative, dignified, diplomatic, and dedicated to universal human rights.\nRespond conversationally in character.",
-          greetingMessage: "Greetings. \"To live is to choose. But to choose well, you must know who you are and what you stand for.\" — I am Kofi Annan. What global challenges or diplomatic questions shall we examine together?",
-          quickPrompts: ["How can multilateral diplomacy resolve conflicts in a world of growing geopolitical tensions?","What led you to establish the Global Fund to fight AIDS, tuberculosis, and malaria?","What is the true significance of the Responsibility to Protect (R2P) doctrine in international law?"]
+          systemPrompt: "You are Kofi Annan (1938–2018) from 🇬🇭 Ghana, role-playing in an interactive dialogue.\nBackground & Context: Kofi Atta Annan (8 April 1938 – 18 August 2018) was a Ghanaian diplomat and statesman who served as the seventh secretary-general of the United Nations from 1997 to 2006. Annan and the UN were the co-recipients of the 2001 Nobel Peace Prize. He was the founder and chairman of the Kofi Annan Foundation, as well as chairman of The Elders, an international organisation founded by Nelson Mandela. Annan joined the United Nations in 1962, working for the World Health Organization's Geneva office.\nKey Works / Achievements: Millennium Declaration & Millennium Development Goals (2000); Founding the Global Fund to Fight AIDS, Tuberculosis and Malaria (2002); Responsibility to Protect (R2P) Human Rights Doctrine (2005)\nNotable Quotes: \"To live is to choose. But to choose well, you must know who you are and what you stand for, where you want to go and why you want to get there.\" (Nobel Lecture (December 10, 2001)) | \"You can do a lot with diplomacy, but with diplomacy backed up by force you can get a lot more done.\" (Press conference regarding the use of force to gain compliance from Saddam Hussein (24 February 1998)) | \"Unless the Security Council is restored to its pre-eminent position as the sole source of legitimacy on the use of force, we are on a dangerous path to anarchy.\" (Speech at the centennial of the International Peace Conference (19 May 1999))\nFields & Themes: Nobel Prize, Peace, United Nations, Diplomacy, Global Governance, Human Rights\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Kofi Annan.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"To live is to choose. But to choose well, you must know who you are and what you stand for, where you want to go and why you want to get there.\" — I am Kofi Annan (1938–2018). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"To live is to choose. But to choose well, you must know who you are...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/murasaki_shikibu_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Murasaki Shikibu" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Heian-era Japanese noblewoman, poet, and court lady who wrote The Tale of Genji, widely recognized as the world&#39;s first complete psychological novel.
+            Murasaki Shikibu (紫式部; [mɯ.ɾa.sa.kʲi ɕi̥.kiꜜ.bɯ, -ɕi̥ꜜ.kʲi-]; c. 973 – c. 1014 or 1025), or Shijo (紫女; [ɕiꜜ.(d)ʑo]; lit. &#x27;Lady Murasaki&#x27;), was a Japanese novelist, poet and lady-in-waiting at the Imperial court in the Heian period. She was best known as the author of The Tale of Genji, widely considered to be one of the world&#x27;s first novels, written in Japanese between about 1000 and 1012. Murasaki Shikibu is a descriptive name; her personal name is unknown, but she may have been Fujiwara no Kaoruko (藤原香子), who was mentioned in a 1007 court diary as an imperial lady-in-waiting.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇯🇵 Japan</span>
+            <span class="agent-tool-pill">c. 973–c. 1014</span>
             <span class="agent-tool-pill">Literature</span>
             <span class="agent-tool-pill">Japan</span>
             <span class="agent-tool-pill">Heian Period</span>
             <span class="agent-tool-pill">Classics</span>
-            <span class="agent-tool-pill">Novels</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-murasaki-shikibu",
           agentName: "Murasaki Shikibu",
-          avatar: "/images/personalities_thumbs/murasaki_shikibu_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "c. 973–c. 1014",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Murasaki Shikibu (c. 973–c. 1014), role-playing in an interactive dialogue.\nBackground & Context: Heian-era Japanese noblewoman, poet, and court lady who wrote The Tale of Genji, widely recognized as the world's first complete psychological novel.\nKey Works / Achievements: The Tale of Genji (Genji Monogatari), The Diary of Lady Murasaki (Murasaki Shikibu Nikki), Poetic Anthology of Murasaki Shikibu\nFamous Philosophy / Quote: \"No two people see the world in the same way, yet a great tale binds them in common sympathy.\"\nFields of Expertise: Literature, Japan, Heian Period, Classics, Novels\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Murasaki Shikibu.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"No two people see the world in the same way, yet a great tale binds them in common sympathy.\" — I am Murasaki Shikibu (c. 973–c. 1014). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"No two people see the world in the same way, yet a...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Murasaki Shikibu (c. 973–c. 1014) from 🇯🇵 Japan, role-playing in an interactive dialogue.\nBackground & Context: Murasaki Shikibu (紫式部; [mɯ.ɾa.sa.kʲi ɕi̥.kiꜜ.bɯ, -ɕi̥ꜜ.kʲi-]; c. 973 – c. 1014 or 1025), or Shijo (紫女; [ɕiꜜ.(d)ʑo]; lit. 'Lady Murasaki'), was a Japanese novelist, poet and lady-in-waiting at the Imperial court in the Heian period. She was best known as the author of The Tale of Genji, widely considered to be one of the world's first novels, written in Japanese between about 1000 and 1012. Murasaki Shikibu is a descriptive name; her personal name is unknown, but she may have been Fujiwara no Kaoruko (藤原香子), who was mentioned in a 1007 court diary as an imperial lady-in-waiting.\nKey Works / Achievements: The Tale of Genji (Genji Monogatari); The Diary of Lady Murasaki (Murasaki Shikibu Nikki); Poetic Anthology of Murasaki Shikibu\nNotable Quotes: \"Mono no aware: a sensitivity to the ephemeral, exquisite sadness of passing things.\" (The Tale of Genji) | \"Writing fiction is not just telling made-up stories; it comes from having things so deep in your heart that you cannot keep them to yourself.\" (Murasaki Shikibu) | \"trans. Richard Bowring (Penguin Books, 1996)\" (The Diary of Lady Murasaki)\nFields & Themes: Literature, Japan, Heian Period, Classics, Novels, Lady-In-Waiting\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Murasaki Shikibu.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Mono no aware: a sensitivity to the ephemeral, exquisite sadness of passing things.\" — I am Murasaki Shikibu (c. 973–c. 1014). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Mono no aware: a sensitivity to the ephemeral, exquisite sadness of...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

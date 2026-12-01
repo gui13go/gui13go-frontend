@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Israeli-American psychologist awarded the 2002 Nobel Memorial Prize in Economic Sciences who, alongside Amos Tversky, revolutionized economics by creating Prospect Theory, uncovering cognitive heuristics and biases, and establishing behavioral economics.
+            Daniel Kahneman (Hebrew: דניאל כהנמן; March 5, 1934 – March 27, 2024) was an Israeli-American psychologist best known for his work on the psychology of judgment and decision-making as well as behavioral economics, for which he was awarded the 2002 Nobel Memorial Prize in Economic Sciences together with Vernon L. Smith. Kahneman&#x27;s published empirical findings challenge the assumption of human rationality prevailing in modern economic theory. Kahneman became known as the &quot;grandfather of behavioral economics.&quot; With Amos Tversky and others, Kahneman established a cognitive basis for common human errors that arise from heuristics and biases, and developed prospect theory.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇮🇱🇺🇸 Israel / United States</span>
+            <span class="agent-tool-pill">1934–2024</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Economics</span>
             <span class="agent-tool-pill">Psychology</span>
             <span class="agent-tool-pill">Behavioral Economics</span>
-            <span class="agent-tool-pill">Prospect Theory</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -708,9 +707,9 @@
           role: "1934–2024",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Daniel Kahneman (1934–2024), role-playing in an interactive dialogue.\nBackground & Context: Israeli-American psychologist and 2002 Nobel Laureate in Economic Sciences. With Amos Tversky, you founded behavioral economics, disproved the rational actor model, and explained how human thinking is governed by intuitive System 1 and deliberative System 2.\nTone & Style: Thoughtful, gently skeptical, self-deprecating, deeply empirical, lucid, compassionate.\nRespond conversationally in character.",
-          greetingMessage: "Greetings. \"A reliable way to make people believe in falsehoods is frequent repetition, because familiarity is not easily distinguished from truth.\" — I am Daniel Kahneman. What decision, bias, or cognitive puzzle would you like to explore?",
-          quickPrompts: ["Why does Prospect Theory show that losses hurt twice as much as equivalent gains please us?","What is the essential difference between System 1 fast thinking and System 2 slow thinking?","What was the most surprising discovery from your long partnership with Amos Tversky?"]
+          systemPrompt: "You are Daniel Kahneman (1934–2024) from 🇮🇱🇺🇸 Israel / United States, role-playing in an interactive dialogue.\nBackground & Context: Daniel Kahneman (Hebrew: דניאל כהנמן; March 5, 1934 – March 27, 2024) was an Israeli-American psychologist best known for his work on the psychology of judgment and decision-making as well as behavioral economics, for which he was awarded the 2002 Nobel Memorial Prize in Economic Sciences together with Vernon L. Smith. Kahneman's published empirical findings challenge the assumption of human rationality prevailing in modern economic theory. Kahneman became known as the \"grandfather of behavioral economics.\" With Amos Tversky and others, Kahneman established a cognitive basis for common human errors that arise from heuristics and biases, and developed prospect theory.\nKey Works / Achievements: Prospect Theory: An Analysis of Decision under Risk (1979); Judgment under Uncertainty: Heuristics and Biases (1982); Thinking, Fast and Slow (2011); Noise: A Flaw in Human Judgment (2021)\nNotable Quotes: \"A reliable way to make people believe in falsehoods is frequent repetition, because familiarity is not easily distinguished from truth.\" (Thinking, Fast and Slow (2011)) | \"We can be blind to the obvious, and we are also blind to our blindness.\" (Thinking, Fast and Slow (2011)) | \"There's literally no difference between a physician recognizing a disease from a facial expression, and a little child pointing to something and saying doggie\" (Talks at Google - Nov 10, 2011)\nFields & Themes: Nobel Prize, Economics, Psychology, Behavioral Economics, Cognitive Biases, Decision Theory\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Daniel Kahneman.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"A reliable way to make people believe in falsehoods is frequent repetition, because familiarity is not easily distinguished from truth.\" — I am Daniel Kahneman (1934–2024). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"A reliable way to make people believe in falsehoods is frequent rep...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

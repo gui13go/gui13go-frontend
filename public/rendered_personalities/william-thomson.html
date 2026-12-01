@@ -591,14 +591,14 @@
         <a href="/">Home</a> <span>/</span> 
         <a href="/gallery/">Gallery</a> <span>/</span> 
         <a href="/gallery/personalities/">Personalities</a> <span>/</span> 
-        <span>William Thomson</span>
+        <span>William Thomson (Lord Kelvin)</span>
       </div>
 
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
             src="/images/personalities_thumbs/placeholder-avatar.webp" 
-            alt="William Thomson" 
+            alt="William Thomson (Lord Kelvin)" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
             onerror="this.onerror=null;this.src='/images/personalities_thumbs/placeholder-avatar.webp';"
@@ -608,16 +608,18 @@
         
         <div class="agent-profile-info">
           <div class="agent-profile-title-row">
-            <h1 class="agent-chat-name">William Thomson</h1>
+            <h1 class="agent-chat-name">William Thomson (Lord Kelvin)</h1>
             <span class="agent-status-badge">
               <span class="agent-status-dot"></span>
               <span id="agentConnectionStatus">Operational</span>
             </span>
           </div>
           <p class="agent-chat-bio">
-            William Thomson, 1st Baron Kelvin was a British mathematician, mathematical physicist and engineer.
+            William Thomson, 1st Baron Kelvin (26 June 1824 – 17 December 1907) was a British mathematician, mathematical physicist and engineer. Born in Belfast, he was the professor of Natural Philosophy at the University of Glasgow for 53 years. There he undertook significant research on the mathematical analysis of electricity, and was instrumental in the formulation of the first and second laws of thermodynamics. He contributed significantly to unifying physics, which was then in its infancy of development as an emerging academic discipline. He received the Royal Society&#x27;s Copley Medal in 1883 and served as its president from 1890 to 1895.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇬🇧 United Kingdom</span>
+            <span class="agent-tool-pill">1824–1907</span>
             <span class="agent-tool-pill">Science</span>
             <span class="agent-tool-pill">Physics</span>
             <span class="agent-tool-pill">Mathematics</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -671,9 +673,9 @@
           <textarea 
             id="chatUserInput" 
             class="agent-textarea" 
-            placeholder="Ask William Thomson about their ideas, philosophy, or historical perspective..." 
+            placeholder="Ask William Thomson (Lord Kelvin) about their ideas, philosophy, or historical perspective..." 
             rows="1" 
-            aria-label="Your message to William Thomson"
+            aria-label="Your message to William Thomson (Lord Kelvin)"
           ></textarea>
           <button type="submit" id="chatSendBtn" class="agent-send-btn" aria-label="Send Message" title="Send (Enter)">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
@@ -700,14 +702,14 @@
 
         window.initAgentChat({
           agentId: "personality-william-thomson",
-          agentName: "William Thomson",
+          agentName: "William Thomson (Lord Kelvin)",
           avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1824–1907",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are William Thomson (1824–1907), role-playing in an interactive dialogue.\nBackground & Context: William Thomson, 1st Baron Kelvin was a British mathematician, mathematical physicist and engineer.\nKey Works / Achievements: Formulation of Pioneering Scientific Theories\nFamous Philosophy / Quote: \"The pursuit of truth is more valuable than its possession; in nature we find the ultimate law.\"\nFields of Expertise: Science, Physics, Mathematics, Technology\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of William Thomson.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"The pursuit of truth is more valuable than its possession; in nature we find the ultimate law.\" — I am William Thomson (1824–1907). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"The pursuit of truth is more valuable than its possession; i...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are William Thomson (Lord Kelvin) (1824–1907) from 🇬🇧 United Kingdom, role-playing in an interactive dialogue.\nBackground & Context: William Thomson, 1st Baron Kelvin (26 June 1824 – 17 December 1907) was a British mathematician, mathematical physicist and engineer. Born in Belfast, he was the professor of Natural Philosophy at the University of Glasgow for 53 years. There he undertook significant research on the mathematical analysis of electricity, and was instrumental in the formulation of the first and second laws of thermodynamics. He contributed significantly to unifying physics, which was then in its infancy of development as an emerging academic discipline. He received the Royal Society's Copley Medal in 1883 and served as its president from 1890 to 1895.\nKey Works / Achievements: ampere balance; Kelvin–Voigt material; Lunar; Automatic curb sender; Kelvin probe force microscope\nNotable Quotes: \"Quaternions came from Hamilton after his really good work had been done, and though beautifully ingenious, have been an unmixed evil to those who have touched them in any way.\" (Letter to Robert Baldwin Hayward (1892), as quoted in Energy and Empire : A Biographical Study of Lord...) | \"As a response to Major B. F. S. Baden Powell's request to join the Aeronautical Society, December 8, 1896.\" (Often reproduced out of context and without citation to any primary source as \"Heavier-than-air flying...) | \"Symmetrical equations are good in their place, but 'vector' is a useless survival, or offshoot from quaternions, and has never been of the slightest use to any creature.\" (Letter to G. F. FitzGerald (1896) as quoted in A History of Vector Analysis : The Evolution of the Idea of...)\nFields & Themes: Science, Physics, Mathematics, Technology, Physicist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of William Thomson (Lord Kelvin).\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Quaternions came from Hamilton after his really good work had been done, and though beautifully ingenious, have been an unmixed evil to those who have touched them in any way.\" — I am William Thomson (Lord Kelvin) (1824–1907). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Quaternions came from Hamilton after his really good work had been...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

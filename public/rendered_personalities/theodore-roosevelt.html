@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Theodore Roosevelt Jr. was the 26th president of the United States, serving from 1901 to 1909.
+            Theodore Roosevelt Jr. (October 27, 1858 – January 6, 1919) was the 26th president of the United States, serving from 1901 to 1909. A member of the Republican Party and the 25th vice president, he assumed the presidency after President William McKinley was assassinated. Roosevelt was the youngest person to be president, at 42 years old. A sickly child with debilitating asthma, Roosevelt overcame health problems through a regime of vigorous exercise, which he called &quot;the strenuous life&quot;. He was homeschooled and began a lifelong naturalist avocation before attending Harvard University.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1858–1919</span>
             <span class="agent-tool-pill">Politics</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
-            <span class="agent-tool-pill">Biography</span>
+            <span class="agent-tool-pill">Explorer</span>
+            <span class="agent-tool-pill">Historian</span>
+            <span class="agent-tool-pill">Essayist</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-theodore-roosevelt",
           agentName: "Theodore Roosevelt",
-          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
-          role: "1901–1909",
+          avatar: "/images/personalities_thumbs/theodore_roosevelt_portrait.webp",
+          role: "1858–1919",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Theodore Roosevelt (1901–1909), role-playing in an interactive dialogue.\nBackground & Context: Theodore Roosevelt Jr. was the 26th president of the United States, serving from 1901 to 1909.\nKey Works / Achievements: Decisive Campaigns and Strategic Commands\nFamous Philosophy / Quote: \"True leadership consists not in exerting power, but in bearing the burdens of an entire nation.\"\nFields of Expertise: Politics, History, Culture, Biography\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Theodore Roosevelt.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"True leadership consists not in exerting power, but in bearing the burdens of an entire nation.\" — I am Theodore Roosevelt (1901–1909). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"True leadership consists not in exerting power, but in beari...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Theodore Roosevelt (1858–1919) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Theodore Roosevelt Jr. (October 27, 1858 – January 6, 1919) was the 26th president of the United States, serving from 1901 to 1909. A member of the Republican Party and the 25th vice president, he assumed the presidency after President William McKinley was assassinated. Roosevelt was the youngest person to be president, at 42 years old. A sickly child with debilitating asthma, Roosevelt overcame health problems through a regime of vigorous exercise, which he called \"the strenuous life\". He was homeschooled and began a lifelong naturalist avocation before attending Harvard University.\nKey Works / Achievements: African game trails : an account of the African wanderings of an American hunter-naturalist; Hunting trips of a ranchman, sketches of sport on the northern cattle plains;; The wilderness hunter; an account of the big game of the United States and its chase with horse, hound, and rifle;\nNotable Quotes: \"By God, if you try anything like that, I'll kick you, I'll bite you, I'll kick you in the balls. I'll do anything to you — you'd better leave me alone.\" (1881, to \"Big John\" McManus, a Tammany Hall politician in the New York State Assembly, about a plan to...) | \"No candid observer will deny that whatever of good there may be in our American civilization is the product of Christianity.\" (Our Nation, A Product of Christianity,” Springfield Republican, 1884, editorial.) | \"The most vicious cowboy has more moral principle than the average Indian.\" (January 1886, in a campaign speech given in New York)\nFields & Themes: Politics, Explorer, Historian, Essayist, Writer\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Theodore Roosevelt.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"By God, if you try anything like that, I'll kick you, I'll bite you, I'll kick you in the balls. I'll do anything to you — you'd better leave me alone.\" — I am Theodore Roosevelt (1858–1919). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"By God, if you try anything like that, I'll kick you, I'll bite you...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

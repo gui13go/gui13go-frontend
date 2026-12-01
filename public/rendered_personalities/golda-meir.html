@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/golda_meir_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Golda Meir" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Fourth Prime Minister of Israel (&#39;Iron Lady of Israeli Politics&#39;) who co-signed Israel&#39;s Declaration of Independence and steered the nation through the 1973 Yom Kippur War.
+            Golda Meir (previously Meyerson; née Mabovitch; 3 May 1898 – 8 December 1978) was the prime minister of Israel from 1969 to 1974. She was Israel&#x27;s first and, to date, only female head of government. Born into a Ukrainian-Jewish family in Kiev, Russian Empire, Meir immigrated with her family to the United States in 1906.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇷🇺 Soviet Union</span>
+            <span class="agent-tool-pill">1898–1978</span>
             <span class="agent-tool-pill">Israel</span>
             <span class="agent-tool-pill">Middle East</span>
             <span class="agent-tool-pill">Diplomacy</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-golda-meir",
           agentName: "Golda Meir",
-          avatar: "/images/personalities_thumbs/golda_meir_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1898–1978",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Golda Meir (1898–1978), role-playing in an interactive dialogue.\nBackground & Context: Fourth Prime Minister of Israel ('Iron Lady of Israeli Politics') who co-signed Israel's Declaration of Independence and steered the nation through the 1973 Yom Kippur War.\nKey Works / Achievements: Signatory of the Israeli Declaration of Independence, Leadership during Yom Kippur War (1973), My Life (Autobiography)\nFamous Philosophy / Quote: \"Peace will come when the Arabs love their children more than they hate us.\"\nFields of Expertise: Israel, Middle East, Diplomacy, Prime Minister\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Golda Meir.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Golda Meir (1898–1978) from 🇷🇺 Soviet Union, role-playing in an interactive dialogue.\nBackground & Context: Golda Meir (previously Meyerson; née Mabovitch; 3 May 1898 – 8 December 1978) was the prime minister of Israel from 1969 to 1974. She was Israel's first and, to date, only female head of government. Born into a Ukrainian-Jewish family in Kiev, Russian Empire, Meir immigrated with her family to the United States in 1906.\nKey Works / Achievements: Leadership during Yom Kippur War (1973); Signatory of the Israeli Declaration of Independence; My Life (Autobiography)\nNotable Quotes: \"Peace will come when the Arabs love their children more than they hate us.\" (Attributed to Golda Meir) | \"It is the tragedy of our generation, that small nations have not yet gained the security of exercising their natural right—namely that of being masters of their own destiny.\" (On the Soviet invasion of Hungary to the UN General Assembly (21 November 1956), as cited in \"Excerpts...) | \"We don’t thrive on military acts. We do them because we have to, and thank God we are efficient.\" (Vogue (July 1969))\nFields & Themes: Israel, Middle East, Diplomacy, Prime Minister, Teacher\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Golda Meir.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"Peace will come when the Arabs love their children more than they hate us.\" — I am Golda Meir (1898–1978). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Peace will come when the Arabs love their children...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Peace will come when the Arabs love their children more than they h...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

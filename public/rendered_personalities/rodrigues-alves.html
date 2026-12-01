@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/rodrigues_alves_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Rodrigues Alves" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Fifth President of Brazil, celebrated for modernizing Rio de Janeiro, expanding port infrastructure, and backing Oswaldo Cruz in eradicating yellow fever and smallpox.
+            Francisco de Paula Rodrigues Alves (Brazilian Portuguese pronunciation: [fɾɐ̃ˈsisku dʒi ˈpawlɐ ʁoˈdɾiɡiz ˈawvis]. 7 July 1848 – 16 January 1919) was a Brazilian politician and statesman who served as the fifth president of Brazil, from 1902 to 1906. Alves was elected in 1902, becoming the third consecutive São Paulo native to hold the presidency. Before his presidency, he served as president of the province of São Paulo during the Empire of Brazil (1887) and as finance minister under Floriano Peixoto and Prudente de Morais in the 1890s.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇧🇷 Brazil</span>
+            <span class="agent-tool-pill">1848–1919</span>
             <span class="agent-tool-pill">Primeira República</span>
             <span class="agent-tool-pill">Urbanismo</span>
             <span class="agent-tool-pill">Saúde Pública</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-rodrigues-alves",
           agentName: "Rodrigues Alves",
-          avatar: "/images/personalities_thumbs/rodrigues_alves_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1848–1919",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Rodrigues Alves (1848–1919), role-playing in an interactive dialogue.\nBackground & Context: Fifth President of Brazil, celebrated for modernizing Rio de Janeiro, expanding port infrastructure, and backing Oswaldo Cruz in eradicating yellow fever and smallpox.\nKey Works / Achievements: Reforma Urbana Pereira Passos, Reforma Sanitária de Oswaldo Cruz, Revolva da Vacina\nFamous Philosophy / Quote: \"A regeneração higiênica e material da capital é a condição primeira para o progresso do Brasil.\"\nFields of Expertise: Primeira República, Urbanismo, Saúde Pública, Modernização\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Rodrigues Alves.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Rodrigues Alves (1848–1919) from 🇧🇷 Brazil, role-playing in an interactive dialogue.\nBackground & Context: Francisco de Paula Rodrigues Alves (Brazilian Portuguese pronunciation: [fɾɐ̃ˈsisku dʒi ˈpawlɐ ʁoˈdɾiɡiz ˈawvis]. 7 July 1848 – 16 January 1919) was a Brazilian politician and statesman who served as the fifth president of Brazil, from 1902 to 1906. Alves was elected in 1902, becoming the third consecutive São Paulo native to hold the presidency. Before his presidency, he served as president of the province of São Paulo during the Empire of Brazil (1887) and as finance minister under Floriano Peixoto and Prudente de Morais in the 1890s.\nKey Works / Achievements: Reforma Urbana Pereira Passos; Reforma Sanitária de Oswaldo Cruz; Revolva da Vacina\nNotable Quotes: \"A regeneração higiênica e material da capital é a condição primeira para o progresso do Brasil.\" (Diretrizes Presidenciais (1902))\nFields & Themes: Primeira República, Urbanismo, Saúde Pública, Modernização, Politics\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Rodrigues Alves.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"A regeneração higiênica e material da capital é a condição primeira para o progresso do Brasil.\" — I am Rodrigues Alves (1848–1919). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"A regeneração higiênica e material da capital é a ...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"A regeneração higiênica e material da capital é a condição primeira...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

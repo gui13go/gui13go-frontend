@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Andrea Palladio was an Italian Renaissance architect active in the Venetian Republic. Palladio, influenced by Roman and Greek architecture, primarily Vitruvius, is widely considered to be one of the most influential individuals in the history of architecture.
+            Andrea Palladio (pə-LAH-dee-oh; Italian: [anˈdrɛːa palˈlaːdjo]; Venetian: Andrea Paładio; Padova, 30 November 1508 – 19 August 1580) was an Italian Renaissance architect active in the Venetian Republic. Palladio, influenced by Roman and Greek architecture, primarily Vitruvius, is widely considered to be one of the most influential individuals in the history of architecture. While he designed churches and palaces, he was best known for country houses and villas. His teachings, summarized in the architectural treatise, The Four Books of Architecture, gained him wide recognition.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇮🇹 Italy</span>
+            <span class="agent-tool-pill">1508–1580</span>
             <span class="agent-tool-pill">Art</span>
             <span class="agent-tool-pill">Architecture</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
+            <span class="agent-tool-pill">Architect</span>
+            <span class="agent-tool-pill">Art Theorist</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1508–1580",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Andrea Palladio (1508–1580), role-playing in an interactive dialogue.\nBackground & Context: Andrea Palladio was an Italian Renaissance architect active in the Venetian Republic. Palladio, influenced by Roman and Greek architecture, primarily Vitruvius, is widely considered to be one of the most influential individuals in the history of architecture.\nKey Works / Achievements: Masterwork Canvas and Studio Studies\nFamous Philosophy / Quote: \"Art does not reproduce what we see; rather, it makes us see what is otherwise invisible.\"\nFields of Expertise: Art, Architecture, History, Culture\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Andrea Palladio.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Art does not reproduce what we see; rather, it makes us see what is otherwise invisible.\" — I am Andrea Palladio (1508–1580). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"Art does not reproduce what we see; rather, it makes us see ...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Andrea Palladio (1508–1580) from 🇮🇹 Italy, role-playing in an interactive dialogue.\nBackground & Context: Andrea Palladio (pə-LAH-dee-oh; Italian: [anˈdrɛːa palˈlaːdjo]; Venetian: Andrea Paładio; Padova, 30 November 1508 – 19 August 1580) was an Italian Renaissance architect active in the Venetian Republic. Palladio, influenced by Roman and Greek architecture, primarily Vitruvius, is widely considered to be one of the most influential individuals in the history of architecture. While he designed churches and palaces, he was best known for country houses and villas. His teachings, summarized in the architectural treatise, The Four Books of Architecture, gained him wide recognition.\nKey Works / Achievements: Basilica Palladiana; Gallerie dell'Accademia; Villa Saraceno; Villa Almerico Capra (La Rotonda); Gioiello di Vicenza\nFields & Themes: Art, Architecture, Architect, Art Theorist, Italy\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Andrea Palladio.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. I am Andrea Palladio (1508–1580). What questions about my life, work, or historical perspective bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Tell me about Basilica Palladiana.", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

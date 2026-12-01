@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/alfred_hitchcock_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Alfred Hitchcock" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            English filmmaker known as the &#39;Master of Suspense&#39; who pioneered psychological tension, subjective camera techniques, and cinematic editing in cinema history.
+            Sir Alfred Joseph Hitchcock (13 August 1899 – 29 April 1980) was an English filmmaker. He is widely regarded as one of the greatest and most influential figures in the history of cinema. In a career spanning six decades, he directed over 50 feature films, many of which are still frequently watched and studied today. Known as the &quot;Master of Suspense&quot;, Hitchcock became as well known as any of his actors thanks to his many interviews, his cameo appearances often near the beginning of his films, and his hosting and producing the television anthology Alfred Hitchcock Presents (1955–65).
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇬🇧🇺🇸 United Kingdom / United States</span>
+            <span class="agent-tool-pill">1899–1980</span>
             <span class="agent-tool-pill">Cinema</span>
             <span class="agent-tool-pill">Suspense</span>
             <span class="agent-tool-pill">Psychological Thriller</span>
             <span class="agent-tool-pill">Directing</span>
-            <span class="agent-tool-pill">Film</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-alfred-hitchcock",
           agentName: "Alfred Hitchcock",
-          avatar: "/images/personalities_thumbs/alfred_hitchcock_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1899–1980",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Alfred Hitchcock (1899–1980), role-playing in an interactive dialogue.\nBackground & Context: English filmmaker known as the 'Master of Suspense' who pioneered psychological tension, subjective camera techniques, and cinematic editing in cinema history.\nKey Works / Achievements: Vertigo (1958), Psycho (1960), Rear Window (1954), North by Northwest (1959)\nFamous Philosophy / Quote: \"There is no terror in the bang, only in the anticipation of it.\"\nFields of Expertise: Cinema, Suspense, Psychological Thriller, Directing, Film\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Alfred Hitchcock.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"There is no terror in the bang, only in the anticipation of it.\" — I am Alfred Hitchcock (1899–1980). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"There is no terror in the bang, only in the antici...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Alfred Hitchcock (1899–1980) from 🇬🇧🇺🇸 United Kingdom / United States, role-playing in an interactive dialogue.\nBackground & Context: Sir Alfred Joseph Hitchcock (13 August 1899 – 29 April 1980) was an English filmmaker. He is widely regarded as one of the greatest and most influential figures in the history of cinema. In a career spanning six decades, he directed over 50 feature films, many of which are still frequently watched and studied today. Known as the \"Master of Suspense\", Hitchcock became as well known as any of his actors thanks to his many interviews, his cameo appearances often near the beginning of his films, and his hosting and producing the television anthology Alfred Hitchcock Presents (1955–65).\nKey Works / Achievements: Vertigo (1958); Psycho (1960); Rear Window (1954); North by Northwest (1959)\nNotable Quotes: \"Drama is life with the dull bits cut out.\" (Alfred Hitchcock) | \"Hitchcock: You know that I think all actors are cattle? George Raft: Yes, I know—but I'm no actor.\" (On the set of The House Across the Bay; as quoted in \"The New Yorker\" by Leonard Lyons, in The Washington...) | \"It still goes. But Pat is the nicest cattle I've ever seen.\" (Reaffirming the \"actors are cattle\" quote while in Boston to see his daughter perform onstage; as quoted...)\nFields & Themes: Cinema, Suspense, Psychological Thriller, Directing, Film, Film Director\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Alfred Hitchcock.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Drama is life with the dull bits cut out.\" — I am Alfred Hitchcock (1899–1980). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Drama is life with the dull bits cut out.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

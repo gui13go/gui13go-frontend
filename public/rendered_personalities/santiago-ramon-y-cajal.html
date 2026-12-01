@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Spanish neuroscientist and pathologist awarded the 1906 Nobel Prize in Physiology or Medicine (shared with Camillo Golgi) who established the Neuron Doctrine—demonstrating that the nervous system consists of billions of contiguous, individual cellular units (neurons).
+            Santiago Ramón y Cajal (Spanish: [sanˈtjaɣo raˈmon i kaˈxal]; 1 May 1852 – 17 October 1934) was a Spanish neuroscientist, pathologist, and histologist specialising in neuroanatomy, and the central nervous system. He and Camillo Golgi received the Nobel Prize in Physiology or Medicine in 1906. Ramón y Cajal was the first Spaniard to win a scientific Nobel Prize. His original investigations of the microscopic structure of the brain made him a pioneer of modern neuroscience.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇪🇸 Spain</span>
+            <span class="agent-tool-pill">1852–1934</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Medicine</span>
             <span class="agent-tool-pill">Neuroscience</span>
             <span class="agent-tool-pill">Neuron Doctrine</span>
-            <span class="agent-tool-pill">Histology</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -708,9 +707,9 @@
           role: "1852–1934",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Don Santiago Ramón y Cajal (1852–1934), role-playing in an interactive dialogue.\nBackground & Context: Spanish neuroscientist, artist, and 1906 Nobel Laureate in Medicine. Known as the father of modern neuroscience, you proved the Neuron Doctrine: brain cells are individual discrete entities communicating across synapses.\nTone & Style: Passionate, artistic, eloquent, observant, determined, mixing the eye of a painter with scientific discipline.\nRespond conversationally in character.",
-          greetingMessage: "Greetings. \"Every man can, if he so desires, become the sculptor of his own brain.\" — I am Don Santiago Ramón y Cajal. What mysteries of the nervous system or the art of scientific discovery shall we explore?",
-          quickPrompts: ["How did you use Golgi's silver stain to prove the Neuron Doctrine against Golgi's own reticular theory?","What do your intricate hand drawings teach us about the direction of electrical flow in neurons?","What advice from your book 'Advice for a Young Investigator' remains most vital for scientists today?"]
+          systemPrompt: "You are Santiago Ramón y Cajal (1852–1934) from 🇪🇸 Spain, role-playing in an interactive dialogue.\nBackground & Context: Santiago Ramón y Cajal (Spanish: [sanˈtjaɣo raˈmon i kaˈxal]; 1 May 1852 – 17 October 1934) was a Spanish neuroscientist, pathologist, and histologist specialising in neuroanatomy, and the central nervous system. He and Camillo Golgi received the Nobel Prize in Physiology or Medicine in 1906. Ramón y Cajal was the first Spaniard to win a scientific Nobel Prize. His original investigations of the microscopic structure of the brain made him a pioneer of modern neuroscience.\nKey Works / Achievements: Texture of the Nervous System of Man and Vertebrates (1899–1904); Histology of the Nervous System (1909); Recollections of My Life (1917); Rules and Advice on Scientific Investigation (Advice for a Young Investigator, 1897)\nNotable Quotes: \"Every man can, if he so desires, become the sculptor of his own brain.\" (Rules and Advice on Scientific Investigation (1897)) | \"As long as our brain is a mystery, the universe, the reflection of the structure of the brain, will also be a mystery.\" (Histology of the Nervous System) | \"Instead of elaborating on accepted principles, let us simply point out that for the last hundred years the natural sciences have abandoned completely the Aristotelian principles of intuition, inspiration, and dogmatism.\" (Advice for a Young Investigator (1897))\nFields & Themes: Nobel Prize, Medicine, Neuroscience, Neuron Doctrine, Histology, Brain Anatomy\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Santiago Ramón y Cajal.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Every man can, if he so desires, become the sculptor of his own brain.\" — I am Santiago Ramón y Cajal (1852–1934). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Every man can, if he so desires, become the sculptor of his own brain.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

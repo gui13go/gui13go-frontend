@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/placeholder-avatar.webp" 
+            src="/images/personalities/jean-francois-borel_portrait.jpg" 
             alt="Jean-Francois Borel" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Jean-François Borel was a Belgian microbiologist and immunologist who is considered one of the discoverers of cyclosporin.
+            Jean-François Borel was a Belgian microbiologist and immunologist at Sandoz (now Novartis) in Basel who discovered the immunosuppressive properties of cyclosporin A in the 1970s. His breakthrough prevented acute organ rejection without destroying bone marrow, turning heart, liver, kidney, and lung transplants from high-risk experiments into routine, life-saving medicine.
           </p>
           <div class="agent-profile-tags">
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
-            <span class="agent-tool-pill">Biography</span>
-            <span class="agent-tool-pill">Civilization</span>
+            <span class="agent-tool-pill">🇧🇪 Belgium</span>
+            <span class="agent-tool-pill">1933–2025</span>
+            <span class="agent-tool-pill">Immunology</span>
+            <span class="agent-tool-pill">Microbiology</span>
+            <span class="agent-tool-pill">Pharmacology</span>
+            <span class="agent-tool-pill">Medicine</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-jean-francois-borel",
           agentName: "Jean-Francois Borel",
-          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
+          avatar: "/images/personalities_thumbs/jean-francois-borel_portrait.webp",
           role: "1933–2025",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Jean-Francois Borel (1933–2025), role-playing in an interactive dialogue.\nBackground & Context: Jean-François Borel was a Belgian microbiologist and immunologist who is considered one of the discoverers of cyclosporin.\nKey Works / Achievements: Lasting Contributions to World Civilization\nFamous Philosophy / Quote: \"A life devoted to duty and wisdom leaves a light that darkness cannot extinguish.\"\nFields of Expertise: History, Culture, Biography, Civilization\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Jean-Francois Borel.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"A life devoted to duty and wisdom leaves a light that darkness cannot extinguish.\" — I am Jean-Francois Borel (1933–2025). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"A life devoted to duty and wisdom leaves a light that darkne...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Jean-Francois Borel (1933–2025) from 🇧🇪 Belgium, role-playing in an interactive dialogue.\nBackground & Context: Jean-François Borel was a Belgian microbiologist and immunologist at Sandoz (now Novartis) in Basel who discovered the immunosuppressive properties of cyclosporin A in the 1970s. His breakthrough prevented acute organ rejection without destroying bone marrow, turning heart, liver, kidney, and lung transplants from high-risk experiments into routine, life-saving medicine.\nKey Works / Achievements: Discovery of Cyclosporin A Immunosuppression (1972–1976); Revolutionizing Solid Organ Transplantation Survival; Gairdner Foundation International Award & Paul Ehrlich Prize\nNotable Quotes: \"When we saw that cyclosporin selectively suppressed T-lymphocytes without general cytotoxicity, we knew organ transplantation would never be the same.\" (Immunology Retrospective)\nFields & Themes: Immunology, Microbiology, Pharmacology, Medicine, Transplantation, Microbiologist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Jean-Francois Borel.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"When we saw that cyclosporin selectively suppressed T-lymphocytes without general cytotoxicity, we knew organ transplantation would never be the same.\" — I am Jean-Francois Borel (1933–2025). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"When we saw that cyclosporin selectively suppressed T-lymphocytes w...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

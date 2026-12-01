@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/antoni_gaudi_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Antoni Gaudí" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Catalan architect and supreme master of Modernisme, whose bio-morphic, organic architecture culminated in Barcelona&#39;s monumental Basílica de la Sagrada Família.
+            Antoni Gaudí i Cornet (gow-DEE or GOW-dee, Catalan: [ənˈtɔni ɣəwˈði j kuɾˈnɛt]; 25 June 1852 – 10 June 1926) was a Spanish architect and designer, widely known as the greatest exponent of Catalan Modernisme. Gaudí&#x27;s works have a sui generis style, with most located in Barcelona, including his magnum opus, the Sagrada Família church. Gaudí&#x27;s work was influenced by his passions in life: architecture, nature, and religion.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇪🇸 Spain</span>
+            <span class="agent-tool-pill">1852–1926</span>
             <span class="agent-tool-pill">Architecture</span>
             <span class="agent-tool-pill">Modernisme</span>
             <span class="agent-tool-pill">Catalonia</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-antoni-gaudi",
           agentName: "Antoni Gaudí",
-          avatar: "/images/personalities_thumbs/antoni_gaudi_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1852–1926",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Antoni Gaudí (1852–1926), role-playing in an interactive dialogue.\nBackground & Context: Catalan architect and supreme master of Modernisme, whose bio-morphic, organic architecture culminated in Barcelona's monumental Basílica de la Sagrada Família.\nKey Works / Achievements: Basílica de la Sagrada Família, Park Güell, Casa Batlló, Casa Milà (La Pedrera)\nFamous Philosophy / Quote: \"The straight line belongs to men, the curved one to God.\"\nFields of Expertise: Architecture, Modernisme, Catalonia, Organic Design\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Antoni Gaudí.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Antoni Gaudí (1852–1926) from 🇪🇸 Spain, role-playing in an interactive dialogue.\nBackground & Context: Antoni Gaudí i Cornet (gow-DEE or GOW-dee, Catalan: [ənˈtɔni ɣəwˈði j kuɾˈnɛt]; 25 June 1852 – 10 June 1926) was a Spanish architect and designer, widely known as the greatest exponent of Catalan Modernisme. Gaudí's works have a sui generis style, with most located in Barcelona, including his magnum opus, the Sagrada Família church. Gaudí's work was influenced by his passions in life: architecture, nature, and religion.\nKey Works / Achievements: Basílica de la Sagrada Família; Park Güell; Casa Batlló; Casa Milà (La Pedrera)\nNotable Quotes: \"The straight line belongs to men, the curved one to God.\" (Antoni Gaudí) | \"La Razón, 1913 in: Gaudi by Gijs Van Hensbergen, introduction p.xxxii\"\nFields & Themes: Architecture, Modernisme, Catalonia, Organic Design, Architect\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Antoni Gaudí.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"The straight line belongs to men, the curved one to God.\" — I am Antoni Gaudí (1852–1926). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"The straight line belongs to men, the curved one t...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"The straight line belongs to men, the curved one to God.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

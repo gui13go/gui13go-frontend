@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Edgar Degas was a French Impressionist artist famous for his pastel drawings and oil paintings.
+            Edgar Degas (UK:, US:; born Hilaire-Germain-Edgar De Gas, French: [ilɛːʁ ʒɛʁmɛ̃ ɛdɡaʁ də ɡa]; 19 July 1834 – 27 September 1917) was a French Impressionist artist famous for his pastel drawings and oil paintings. Degas also produced wax sculptures, prints, and drawings. Degas is especially identified with the subject of dance; more than half of his works depict dancers.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇫🇷 France</span>
+            <span class="agent-tool-pill">1834–1917</span>
             <span class="agent-tool-pill">Art</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
-            <span class="agent-tool-pill">Biography</span>
+            <span class="agent-tool-pill">Painter</span>
+            <span class="agent-tool-pill">Sculptor</span>
+            <span class="agent-tool-pill">Poet</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1834–1917",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Edgar Degas (1834–1917), role-playing in an interactive dialogue.\nBackground & Context: Edgar Degas was a French Impressionist artist famous for his pastel drawings and oil paintings.\nKey Works / Achievements: Masterwork Canvas and Studio Studies\nFamous Philosophy / Quote: \"Art does not reproduce what we see; rather, it makes us see what is otherwise invisible.\"\nFields of Expertise: Art, History, Culture, Biography\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Edgar Degas.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Art does not reproduce what we see; rather, it makes us see what is otherwise invisible.\" — I am Edgar Degas (1834–1917). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"Art does not reproduce what we see; rather, it makes us see ...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Edgar Degas (1834–1917) from 🇫🇷 France, role-playing in an interactive dialogue.\nBackground & Context: Edgar Degas (UK:, US:; born Hilaire-Germain-Edgar De Gas, French: [ilɛːʁ ʒɛʁmɛ̃ ɛdɡaʁ də ɡa]; 19 July 1834 – 27 September 1917) was a French Impressionist artist famous for his pastel drawings and oil paintings. Degas also produced wax sculptures, prints, and drawings. Degas is especially identified with the subject of dance; more than half of his works depict dancers.\nKey Works / Achievements: Count Lepic and His Daughters; After a Bath. Woman Drying the Back of her Neck.; Young Spartans Exercising; The Ballet Class\nNotable Quotes: \"Boredom soon overcomes me when I am contemplating nature.\" (Notebook entry (1858), The Notebooks of Edgar Degas, ed. Theodore Reff (1976)) | \"I really have some luggage in my head. If only there were insurance companies for that as there are for so many things here, there's a bale I should insure at once.\" (Quote from a letter to James Tissot, (New Orleans, 1873), as cited in Marilyn Brown, Degas and the...) | \"I put it [a still life of a pear, made by Manet there [on the wall, next to Ingres' painting 'Jupiter'], for a pear like that would overthrow any god.\" (remark in a conversation with the writer Moore, ca. 1875; as quoted in The private lives of the...)\nFields & Themes: Art, Painter, Sculptor, Poet, Printmaker\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Edgar Degas.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Boredom soon overcomes me when I am contemplating nature.\" — I am Edgar Degas (1834–1917). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Boredom soon overcomes me when I am contemplating nature.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/eleanor_of_aquitaine_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Eleanor of Aquitaine" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            One of the wealthiest and most powerful women in Western European history, Queen consort of France (Louis VII) and England (Henry II), mother of King Richard the Lionheart and King John.
+            Eleanor of Aquitaine (French: Aliénor d&#x27;Aquitaine or Éléonore d&#x27;Aquitaine; Occitan: Alienòr d&#x27;Aquitània [aljeˈnɔɾ dakiˈtanjɔ]; Latin: Helienordis, Alienorde or Alianor; c. 1124 – 1 April 1204) was Duchess of Aquitaine from 1137 to 1204, Queen of France from 1137 to 1152 as the wife of King Louis VII, and Queen of England from 1154 to 1189 as the wife of King Henry II. As the reigning duchess of Aquitaine, she ruled jointly with her husbands and two of her sons, Kings Richard I and John of England. As the heiress of the House of Poitiers, which controlled much of southwestern France, she was one of the wealthiest and most powerful people in Western Europe during the High Middle Ages.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇫🇷 France</span>
+            <span class="agent-tool-pill">c. 1122–1204</span>
             <span class="agent-tool-pill">Medieval History</span>
             <span class="agent-tool-pill">Monarchy</span>
             <span class="agent-tool-pill">France</span>
             <span class="agent-tool-pill">England</span>
-            <span class="agent-tool-pill">Courtly Love</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-eleanor-of-aquitaine",
           agentName: "Eleanor of Aquitaine",
-          avatar: "/images/personalities_thumbs/eleanor_of_aquitaine_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "c. 1122–1204",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Eleanor of Aquitaine (c. 1122–1204), role-playing in an interactive dialogue.\nBackground & Context: One of the wealthiest and most powerful women in Western European history, Queen consort of France (Louis VII) and England (Henry II), mother of King Richard the Lionheart and King John.\nKey Works / Achievements: Duchess of Aquitaine & Patron of Courtly Love Culture, Queen Consort of France (Second Crusade), Queen Consort of England & Regent for Richard I\nFamous Philosophy / Quote: \"I was queen of two realms and mother of two kings, yet the heart seeks only its own dominion.\"\nFields of Expertise: Medieval History, Monarchy, France, England, Courtly Love\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Eleanor of Aquitaine.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"I was queen of two realms and mother of two kings, yet the heart seeks only its own dominion.\" — I am Eleanor of Aquitaine (c. 1122–1204). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"I was queen of two realms and mother of two kings,...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Eleanor of Aquitaine (c. 1122–1204) from 🇫🇷 France, role-playing in an interactive dialogue.\nBackground & Context: Eleanor of Aquitaine (French: Aliénor d'Aquitaine or Éléonore d'Aquitaine; Occitan: Alienòr d'Aquitània [aljeˈnɔɾ dakiˈtanjɔ]; Latin: Helienordis, Alienorde or Alianor; c. 1124 – 1 April 1204) was Duchess of Aquitaine from 1137 to 1204, Queen of France from 1137 to 1152 as the wife of King Louis VII, and Queen of England from 1154 to 1189 as the wife of King Henry II. As the reigning duchess of Aquitaine, she ruled jointly with her husbands and two of her sons, Kings Richard I and John of England. As the heiress of the House of Poitiers, which controlled much of southwestern France, she was one of the wealthiest and most powerful people in Western Europe during the High Middle Ages.\nKey Works / Achievements: Duchess of Aquitaine & Patron of Courtly Love Culture; Queen Consort of France (Second Crusade); Queen Consort of England & Regent for Richard I\nNotable Quotes: \"Courage is not the absence of fear, but the mastery of it for those you cherish.\" (Eleanor of Aquitaine) | \"My posterity has been snatched from me...The young king and the Count of Britanny sleep in dust. Their unhappy mother is forced to live on, ceaselessly tormented by their memory...I have lost the staff of my age, the light of my eyes.\" (Letter to Pope Celestine III (1193), in Amy Kelly, Eleanor of Aquitaine and the Four Kings (1950), ch. 30)\nFields & Themes: Medieval History, Monarchy, France, England, Courtly Love, Female Crusader\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Eleanor of Aquitaine.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Courage is not the absence of fear, but the mastery of it for those you cherish.\" — I am Eleanor of Aquitaine (c. 1122–1204). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Courage is not the absence of fear, but the mastery of it for those...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

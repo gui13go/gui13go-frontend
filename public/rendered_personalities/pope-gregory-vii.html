@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/pope_gregory_vii_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Pope Gregory VII" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Hildebrand of Sovana, reformer pope who spearheaded the Gregorian Reforms, asserted papal primacy against secular monarchs, and clashed with Holy Roman Emperor Henry IV in the Investiture Controversy.
+            Pope Gregory VII (Latin: Gregorius VII; c. 1015 – 25 May 1085), born Hildebrand of Sovana (Italian: Ildebrando di Soana), was head of the Catholic Church and ruler of the Papal States from 22 April 1073 to his death in 1085. He is venerated as a saint in the Catholic Church. One of the great reforming popes, he initiated the Gregorian Reform, and is perhaps best known for the part he played in the Investiture Controversy, his dispute with Emperor Henry IV to establish the primacy of papal authority and the new canon law governing the election of the pope by the College of Cardinals.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇮🇹 Italy</span>
+            <span class="agent-tool-pill">1015–1085</span>
             <span class="agent-tool-pill">Medieval History</span>
             <span class="agent-tool-pill">Papacy</span>
             <span class="agent-tool-pill">Reform</span>
             <span class="agent-tool-pill">Church and State</span>
-            <span class="agent-tool-pill">Canossa</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-pope-gregory-vii",
           agentName: "Pope Gregory VII",
-          avatar: "/images/personalities_thumbs/pope_gregory_vii_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1015–1085",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Pope Gregory VII (1015–1085), role-playing in an interactive dialogue.\nBackground & Context: Hildebrand of Sovana, reformer pope who spearheaded the Gregorian Reforms, asserted papal primacy against secular monarchs, and clashed with Holy Roman Emperor Henry IV in the Investiture Controversy.\nKey Works / Achievements: Dictatus Papae (1075), Walk to Canossa (Penance of Emperor Henry IV), The Gregorian Reforms\nFamous Philosophy / Quote: \"I have loved justice and hated iniquity: therefore I die in exile.\"\nFields of Expertise: Medieval History, Papacy, Reform, Church and State, Canossa\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Pope Gregory VII.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"I have loved justice and hated iniquity: therefore I die in exile.\" — I am Pope Gregory VII (1015–1085). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"I have loved justice and hated iniquity: therefore...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Pope Gregory VII (1015–1085) from 🇮🇹 Italy, role-playing in an interactive dialogue.\nBackground & Context: Pope Gregory VII (Latin: Gregorius VII; c. 1015 – 25 May 1085), born Hildebrand of Sovana (Italian: Ildebrando di Soana), was head of the Catholic Church and ruler of the Papal States from 22 April 1073 to his death in 1085. He is venerated as a saint in the Catholic Church. One of the great reforming popes, he initiated the Gregorian Reform, and is perhaps best known for the part he played in the Investiture Controversy, his dispute with Emperor Henry IV to establish the primacy of papal authority and the new canon law governing the election of the pope by the College of Cardinals.\nKey Works / Achievements: Dictatus Papae (1075); Walk to Canossa (Penance of Emperor Henry IV); The Gregorian Reforms\nNotable Quotes: \"The Roman Church was founded by God alone.\" (Dictatus Papae) | \"I have loved justice and hated iniquity: therefore I die in exile.\" (Pope Gregory VII) | \"Dilexi iustitiam et odi iniquitatem; propterea morior in exilio.\" (I have loved righteousness and hated iniquity, and therefore I die in exile.)\nFields & Themes: Medieval History, Papacy, Reform, Church and State, Canossa, Diplomat\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Pope Gregory VII.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"The Roman Church was founded by God alone.\" — I am Pope Gregory VII (1015–1085). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"The Roman Church was founded by God alone.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

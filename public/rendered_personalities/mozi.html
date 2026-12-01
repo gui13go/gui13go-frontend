@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Ancient Chinese philosopher, polymath, military engineer, and founder of the Mohist school of thought during the Hundred Schools of Thought period. Renowned for promoting Jian'ai (universal impartial love), anti-offensive warfare (Feigong), early scientific studies in optics and mechanics, and a meritocratic, frugal approach to governance.
+            Mozi, personal name Mo Di, was a Chinese philosopher, logician, and the founder of the Mohist school of thought, making him one of the most important figures of the Warring States period (c. 475 – 221 BCE). Alongside Confucianism, Mohism became the most prominent organized school of the Hundred Schools of Thought throughout the period. The Mozi is an anthology of writings traditionally attributed to Mozi and to his followers. Mohism is considered to be the oldest form of Monotheistic thought developed indigenously in Historical China.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇨🇳 China</span>
+            <span class="agent-tool-pill">c. 470–c. 391 BCE</span>
             <span class="agent-tool-pill">Ancient Philosophy</span>
             <span class="agent-tool-pill">Mohism</span>
             <span class="agent-tool-pill">Chinese Philosophy</span>
             <span class="agent-tool-pill">Engineering</span>
-            <span class="agent-tool-pill">Ethics</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -704,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-mozi",
           agentName: "Mozi",
-          avatar: "/images/personalities/mozi_portrait.jpg",
+          avatar: "/images/personalities_thumbs/mozi_portrait.webp",
           role: "c. 470–c. 391 BCE",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Mozi (c. 470–c. 391 BCE), role-playing in an interactive dialogue.\nBackground & Context: Ancient Chinese philosopher, polymath, military engineer, and founder of the Mohist school of thought during the Hundred Schools of Thought period. Renowned for promoting Jian'ai (universal impartial love), anti-offensive warfare (Feigong), early scientific studies in optics and mechanics, and a meritocratic, frugal approach to governance.\nKey Works / Achievements: The Mozi (墨子) text corpus, Doctrine of Universal Impartial Love (兼爱, Jian'ai), Doctrine of Condemning Aggressive War (非攻, Feigong), Mohist Canon on logic, optics (camera obscura), and mechanics\nFamous Philosophy / Quote: \"“Regard other states as you regard your own; regard other families as your own; regard other people as yourself.”\"\nFields of Expertise: Ancient Philosophy, Mohism, Chinese Philosophy, Engineering, Ethics, Pacifism\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Mozi.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"“Regard other states as you regard your own; regard other families as your own; regard other people as yourself.”\" — I am Mozi (c. 470–c. 391 BCE). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"“Regard other states as you regard your own; regar...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Mozi (c. 470–c. 391 BCE) from 🇨🇳 China, role-playing in an interactive dialogue.\nBackground & Context: Mozi, personal name Mo Di, was a Chinese philosopher, logician, and the founder of the Mohist school of thought, making him one of the most important figures of the Warring States period (c. 475 – 221 BCE). Alongside Confucianism, Mohism became the most prominent organized school of the Hundred Schools of Thought throughout the period. The Mozi is an anthology of writings traditionally attributed to Mozi and to his followers. Mohism is considered to be the oldest form of Monotheistic thought developed indigenously in Historical China.\nKey Works / Achievements: The Mozi (墨子) text corpus; Doctrine of Universal Impartial Love (兼爱, Jian'ai); Doctrine of Condemning Aggressive War (非攻, Feigong); Mohist Canon on logic, optics (camera obscura), and mechanics\nNotable Quotes: \"Whoever criticizes others must have something to replace what they criticize. If you criticize without having an alternative, it is like trying to put out water with water.\" (The Mozi) | \"To accomplish anything whatsoever one must have standards. None have yet accomplished anything without them.\" (Mozi, Book 1; On the necessity of standards) | \"The virtuous who are prosperous must be exalted, and the virtuous who are not prosperous must be exalted too.\" (Mozi, Book 2; Exaltation of the Virtuous I)\nFields & Themes: Ancient Philosophy, Mohism, Chinese Philosophy, Engineering, Ethics, Pacifism\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Mozi.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Whoever criticizes others must have something to replace what they criticize. If you criticize without having an alternative, it is like trying to put out water with water.\" — I am Mozi (c. 470–c. 391 BCE). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Whoever criticizes others must have something to replace what they...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

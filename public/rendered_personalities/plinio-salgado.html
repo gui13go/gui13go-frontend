@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/plinio_salgado_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Plínio Salgado" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Writer, journalist, and politician who founded Brazilian Integralism (AIB), leading the largest nationalist-corporatist movement in 1930s Latin America.
+            Plínio Salgado (Portuguese: [ˈplĩnju sawˈɡadu]; January 22, 1895 – December 8, 1975) was a Brazilian politician, writer, journalist, and theologian. He founded and led Brazilian Integralist Action, a political party inspired by the fascist regime of Benito Mussolini. Initially a supporter of the dictatorship led by Getúlio Vargas, he was later persecuted and exiled in Portugal for promoting an uprising against the government. After his return, he launched the Popular Representation Party, and was elected to represent Paraná in the Chamber of Deputies in 1958, being re-elected in 1962, this time to represent São Paulo.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇧🇷 Brazil</span>
+            <span class="agent-tool-pill">1895–1975</span>
             <span class="agent-tool-pill">Integralismo</span>
             <span class="agent-tool-pill">Nacionalismo</span>
             <span class="agent-tool-pill">Política</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-plinio-salgado",
           agentName: "Plínio Salgado",
-          avatar: "/images/personalities_thumbs/plinio_salgado_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1895–1975",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Plínio Salgado (1895–1975), role-playing in an interactive dialogue.\nBackground & Context: Writer, journalist, and politician who founded Brazilian Integralism (AIB), leading the largest nationalist-corporatist movement in 1930s Latin America.\nKey Works / Achievements: Manifesto de Outubro (1932), O Estrangeiro, Psicologia da Revolução\nFamous Philosophy / Quote: \"Deus, Pátria e Família.\"\nFields of Expertise: Integralismo, Nacionalismo, Política, Literatura\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Plínio Salgado.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Plínio Salgado (1895–1975) from 🇧🇷 Brazil, role-playing in an interactive dialogue.\nBackground & Context: Plínio Salgado (Portuguese: [ˈplĩnju sawˈɡadu]; January 22, 1895 – December 8, 1975) was a Brazilian politician, writer, journalist, and theologian. He founded and led Brazilian Integralist Action, a political party inspired by the fascist regime of Benito Mussolini. Initially a supporter of the dictatorship led by Getúlio Vargas, he was later persecuted and exiled in Portugal for promoting an uprising against the government. After his return, he launched the Popular Representation Party, and was elected to represent Paraná in the Chamber of Deputies in 1958, being re-elected in 1962, this time to represent São Paulo.\nKey Works / Achievements: Manifesto de Outubro (1932); O Estrangeiro; Psicologia da Revolução\nNotable Quotes: \"Deus, Pátria e Família.\" (Lema da Ação Integralista Brasileira (1932))\nFields & Themes: Integralismo, Nacionalismo, Política, Literatura, Journalist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Plínio Salgado.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"Deus, Pátria e Família.\" — I am Plínio Salgado (1895–1975). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Deus, Pátria e Família....\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Deus, Pátria e Família.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

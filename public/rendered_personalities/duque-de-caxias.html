@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/duque_de_caxias_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Duque de Caxias" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Luís Alves de Lima e Silva, Patron of the Brazilian Army, military strategist, and Prime Minister who stabilized the Empire and commanded allied forces in the Paraguayan War.
+            Luís Alves de Lima e Silva, Duke of Caxias (pronounced [kaˈʃi.ɐs]; 25 August 1803 – 7 May 1880), nicknamed &quot;o Pacificador&quot; (&quot;the Peacemaker&quot;) and &quot;o Duque de Ferro&quot; (&quot;the Iron Duke&quot;), was an army officer, politician and monarchist of the Empire of Brazil. Like his father and uncles, Caxias pursued a military career. In 1823 he fought as a young officer in the Brazilian War of Independence against Portugal, then spent three years in Brazil&#x27;s southernmost province, Cisplatina, as the government unsuccessfully resisted that province&#x27;s secession in the Cisplatine War. Though his own father and uncles renounced Emperor Dom Pedro I during the protests of 1831, Caxias remained loyal.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇧🇷 Brazil</span>
+            <span class="agent-tool-pill">1803–1880</span>
             <span class="agent-tool-pill">Exército Brasileiro</span>
             <span class="agent-tool-pill">Guerra do Paraguai</span>
             <span class="agent-tool-pill">Império</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-duque-de-caxias",
           agentName: "Duque de Caxias",
-          avatar: "/images/personalities_thumbs/duque_de_caxias_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1803–1880",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Duque de Caxias (1803–1880), role-playing in an interactive dialogue.\nBackground & Context: Luís Alves de Lima e Silva, Patron of the Brazilian Army, military strategist, and Prime Minister who stabilized the Empire and commanded allied forces in the Paraguayan War.\nKey Works / Achievements: Comando da Guerra do Paraguai, Pacificação da Balaiada e Farroupilha, Presidência do Conselho de Ministros\nFamous Philosophy / Quote: \"Sigam-me os que forem brasileiros!\"\nFields of Expertise: Exército Brasileiro, Guerra do Paraguai, Império, Militar\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Duque de Caxias.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Duque de Caxias (1803–1880) from 🇧🇷 Brazil, role-playing in an interactive dialogue.\nBackground & Context: Luís Alves de Lima e Silva, Duke of Caxias (pronounced [kaˈʃi.ɐs]; 25 August 1803 – 7 May 1880), nicknamed \"o Pacificador\" (\"the Peacemaker\") and \"o Duque de Ferro\" (\"the Iron Duke\"), was an army officer, politician and monarchist of the Empire of Brazil. Like his father and uncles, Caxias pursued a military career. In 1823 he fought as a young officer in the Brazilian War of Independence against Portugal, then spent three years in Brazil's southernmost province, Cisplatina, as the government unsuccessfully resisted that province's secession in the Cisplatine War. Though his own father and uncles renounced Emperor Dom Pedro I during the protests of 1831, Caxias remained loyal.\nKey Works / Achievements: Comando da Guerra do Paraguai; Pacificação da Balaiada e Farroupilha; Presidência do Conselho de Ministros\nNotable Quotes: \"Sigam-me os que forem brasileiros!\" (Batalha de Itororó (1868))\nFields & Themes: Exército Brasileiro, Guerra do Paraguai, Império, Militar, Politics\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Duque de Caxias.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"Sigam-me os que forem brasileiros!\" — I am Duque de Caxias (1803–1880). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Sigam-me os que forem brasileiros!...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Sigam-me os que forem brasileiros!\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

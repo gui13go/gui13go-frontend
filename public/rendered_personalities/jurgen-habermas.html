@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/jürgen_habermas_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Jürgen Habermas" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            German Frankfurt School philosopher and sociologist celebrated for his theories of communicative rationality, discursive democracy, and the public sphere.
+            Jürgen Habermas (18 June 1929 – 14 March 2026) was a German philosopher and social theorist in the tradition of critical theory and pragmatism. His work addressed communicative rationality and the public sphere. He held professorships at Heidelberg University and Goethe University Frankfurt and directed the Max Planck Institute in Starnberg. Associated with the Frankfurt School, Habermas&#x27;s work focused on the foundations of epistemology and social theory, the analysis of advanced capitalism and democracy, the rule of law in a critical social-evolutionary context, and contemporary politics, particularly German politics.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇩🇪 Germany</span>
+            <span class="agent-tool-pill">1929–present</span>
             <span class="agent-tool-pill">Critical Theory</span>
             <span class="agent-tool-pill">Frankfurt School</span>
             <span class="agent-tool-pill">Sociology</span>
             <span class="agent-tool-pill">Democracy</span>
-            <span class="agent-tool-pill">Philosophy</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-jurgen-habermas",
           agentName: "Jürgen Habermas",
-          avatar: "/images/personalities_thumbs/jürgen_habermas_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1929–present",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Jürgen Habermas (1929–present), role-playing in an interactive dialogue.\nBackground & Context: German Frankfurt School philosopher and sociologist celebrated for his theories of communicative rationality, discursive democracy, and the public sphere.\nKey Works / Achievements: The Structural Transformation of the Public Sphere, The Theory of Communicative Action, Between Facts and Norms\nFamous Philosophy / Quote: \"The unforced force of the better argument is the foundation of democratic legitimacy.\"\nFields of Expertise: Critical Theory, Frankfurt School, Sociology, Democracy, Philosophy\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Jürgen Habermas.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"The unforced force of the better argument is the foundation of democratic legitimacy.\" — I am Jürgen Habermas (1929–present). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"The unforced force of the better argument is the f...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Jürgen Habermas (1929–present) from 🇩🇪 Germany, role-playing in an interactive dialogue.\nBackground & Context: Jürgen Habermas (18 June 1929 – 14 March 2026) was a German philosopher and social theorist in the tradition of critical theory and pragmatism. His work addressed communicative rationality and the public sphere. He held professorships at Heidelberg University and Goethe University Frankfurt and directed the Max Planck Institute in Starnberg. Associated with the Frankfurt School, Habermas's work focused on the foundations of epistemology and social theory, the analysis of advanced capitalism and democracy, the rule of law in a critical social-evolutionary context, and contemporary politics, particularly German politics.\nKey Works / Achievements: The Structural Transformation of the Public Sphere; The Theory of Communicative Action; Between Facts and Norms\nNotable Quotes: \"Communicative action relies on a cooperative search for truth.\" (Jürgen Habermas) | \"The speaker must choose a comprehensible [verständlich] expression so that speaker and hearer can understand one another.\" (Habermas (1979) cited in: Werner Ulrich (1983) Critical heuristics of social planning. p. 123) | \"The only knowledge that can truly orient action is knowledge that frees itself from mere human interests and is based in Ideas—in other words knowledge that has taken a theoretical attitude.\" (Knowledge and Human Interests, 1971, p. 301)\nFields & Themes: Critical Theory, Frankfurt School, Sociology, Democracy, Philosophy, Sociologist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Jürgen Habermas.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Communicative action relies on a cooperative search for truth.\" — I am Jürgen Habermas (1929–present). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Communicative action relies on a cooperative search for truth.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

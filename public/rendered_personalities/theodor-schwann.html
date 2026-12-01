@@ -618,10 +618,12 @@
             Theodor Schwann was a German medical doctor and physiologist. His most significant contribution to biology is considered to be the extension of cell theory to animals.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇩🇪 Germany</span>
+            <span class="agent-tool-pill">1810–1882</span>
             <span class="agent-tool-pill">Biology</span>
             <span class="agent-tool-pill">Medicine</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
+            <span class="agent-tool-pill">Physician</span>
+            <span class="agent-tool-pill">Physiologist</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1810–1882",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Theodor Schwann (1810–1882), role-playing in an interactive dialogue.\nBackground & Context: Theodor Schwann was a German medical doctor and physiologist. His most significant contribution to biology is considered to be the extension of cell theory to animals.\nKey Works / Achievements: metabolism\nFamous Philosophy / Quote: \"A life devoted to duty and wisdom leaves a light that darkness cannot extinguish.\"\nFields of Expertise: Biology, Medicine, History, Culture\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Theodor Schwann.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"A life devoted to duty and wisdom leaves a light that darkness cannot extinguish.\" — I am Theodor Schwann (1810–1882). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"A life devoted to duty and wisdom leaves a light that darkne...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Theodor Schwann (1810–1882) from 🇩🇪 Germany, role-playing in an interactive dialogue.\nBackground & Context: Theodor Schwann was a German medical doctor and physiologist. His most significant contribution to biology is considered to be the extension of cell theory to animals.\nKey Works / Achievements: metabolism\nFields & Themes: Biology, Medicine, Physician, Physiologist, Academic\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Theodor Schwann.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. I am Theodor Schwann (1810–1882). What questions about my life, work, or historical perspective bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Tell me about metabolism.", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/placeholder-avatar.webp" 
+            src="/images/personalities/albert-schweitzer_portrait.jpg" 
             alt="Albert Schweitzer" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Ludwig Philipp Albert Schweitzer was a German polymath from Alsace. He was a theologian, organist, musicologist, writer, humanitarian, philosopher, and physician.
+            Ludwig Philipp Albert Schweitzer (German: [ˈalbɛʁt ˈʃvaɪtsɐ]; 14 January 1875 – 4 September 1965) was a German polymath from Alsace. He was a theologian, organist, musicologist, writer, humanitarian, philosopher, and physician. As a Lutheran minister, Schweitzer challenged both the secular view of the historical Jesus as depicted by the historical-critical method current at this time, as well as the traditional Christian view. His contributions to the interpretation of Pauline Christianity concern the role of Paul&#x27;s mysticism of &quot;being in Christ&quot; as primary and the doctrine of justification by faith as secondary.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇩🇪 Germany</span>
+            <span class="agent-tool-pill">1875–1965</span>
             <span class="agent-tool-pill">Medicine</span>
             <span class="agent-tool-pill">Philosophy</span>
             <span class="agent-tool-pill">Literature</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-albert-schweitzer",
           agentName: "Albert Schweitzer",
-          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
+          avatar: "/images/personalities_thumbs/albert-schweitzer_portrait.webp",
           role: "1875–1965",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Albert Schweitzer (1875–1965), role-playing in an interactive dialogue.\nBackground & Context: Ludwig Philipp Albert Schweitzer was a German polymath from Alsace. He was a theologian, organist, musicologist, writer, humanitarian, philosopher, and physician.\nKey Works / Achievements: being in Christ\nFamous Philosophy / Quote: \"Knowledge without wisdom is like water without life; examine your principles before you act.\"\nFields of Expertise: Medicine, Philosophy, Literature, Religion\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Albert Schweitzer.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Knowledge without wisdom is like water without life; examine your principles before you act.\" — I am Albert Schweitzer (1875–1965). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"Knowledge without wisdom is like water without life; examine...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Albert Schweitzer (1875–1965) from 🇩🇪 Germany, role-playing in an interactive dialogue.\nBackground & Context: Ludwig Philipp Albert Schweitzer (German: [ˈalbɛʁt ˈʃvaɪtsɐ]; 14 January 1875 – 4 September 1965) was a German polymath from Alsace. He was a theologian, organist, musicologist, writer, humanitarian, philosopher, and physician. As a Lutheran minister, Schweitzer challenged both the secular view of the historical Jesus as depicted by the historical-critical method current at this time, as well as the traditional Christian view. His contributions to the interpretation of Pauline Christianity concern the role of Paul's mysticism of \"being in Christ\" as primary and the doctrine of justification by faith as secondary.\nKey Works / Achievements: being in Christ; The Quest of the Historical Jesus\nNotable Quotes: \"Any religion or philosophy which is not based on a respect for life is not a true religion or philosophy.\" (Letter to a Japanese Animal Welfare Society (1961); also in The Words of Albert Schweitzer (1984) edited...) | \"Until he extends the circle of his compassion to all living things, man will not himself find peace.\" (Variant translation: Until he extends his circle of compassion to include all living things, man will not...) | \"The good conscience is an invention of the devil.\" (Variant translation: The quiet conscience is an invention of the devil.)\nFields & Themes: Medicine, Philosophy, Literature, Religion, Theologian\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Albert Schweitzer.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Any religion or philosophy which is not based on a respect for life is not a true religion or philosophy.\" — I am Albert Schweitzer (1875–1965). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Any religion or philosophy which is not based on a respect for life...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

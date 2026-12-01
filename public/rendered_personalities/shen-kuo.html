@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/shen_kuo_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Shen Kuo" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Song Dynasty Chinese polymath, statesman, and scientist who first described the magnetic compass needle for navigation, movable type printing, and geological sedimentation.
+            Shen Kuo (Chinese: 沈括; 1031–1095) or Shen Gua, courtesy name Cunzhong (存中) and pseudonym Mengqi (now usually given as Mengxi) Weng (夢溪翁), was a Chinese polymath, scientist, and statesman of the Northern Song dynasty. Shen was a master in many fields of study including mathematics, optics, and horology.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇨🇳 China</span>
+            <span class="agent-tool-pill">1031–1095</span>
             <span class="agent-tool-pill">Science</span>
             <span class="agent-tool-pill">Invention</span>
             <span class="agent-tool-pill">Song Dynasty</span>
             <span class="agent-tool-pill">China</span>
-            <span class="agent-tool-pill">Compass</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-shen-kuo",
           agentName: "Shen Kuo",
-          avatar: "/images/personalities_thumbs/shen_kuo_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1031–1095",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Shen Kuo (1031–1095), role-playing in an interactive dialogue.\nBackground & Context: Song Dynasty Chinese polymath, statesman, and scientist who first described the magnetic compass needle for navigation, movable type printing, and geological sedimentation.\nKey Works / Achievements: Dream Pool Essays (Mengxi Bitan, 1088), First Description of Magnetic Declination & Compass Navigation, Geological Theory of Land Formation & Climate Change\nFamous Philosophy / Quote: \"When a needle is rubbed with a lodestone, it points south, yet always slightly east, not true south.\"\nFields of Expertise: Science, Invention, Song Dynasty, China, Compass\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Shen Kuo.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"When a needle is rubbed with a lodestone, it points south, yet always slightly east, not true south.\" — I am Shen Kuo (1031–1095). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"When a needle is rubbed with a lodestone, it point...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Shen Kuo (1031–1095) from 🇨🇳 China, role-playing in an interactive dialogue.\nBackground & Context: Shen Kuo (Chinese: 沈括; 1031–1095) or Shen Gua, courtesy name Cunzhong (存中) and pseudonym Mengqi (now usually given as Mengxi) Weng (夢溪翁), was a Chinese polymath, scientist, and statesman of the Northern Song dynasty. Shen was a master in many fields of study including mathematics, optics, and horology.\nKey Works / Achievements: Dream Pool Essays (Mengxi Bitan, 1088); First Description of Magnetic Declination & Compass Navigation; Geological Theory of Land Formation & Climate Change\nNotable Quotes: \"Observations recorded accurately are seeds of future understanding.\" (Shen Kuo)\nFields & Themes: Science, Invention, Song Dynasty, China, Compass, Physicist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Shen Kuo.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Observations recorded accurately are seeds of future understanding.\" — I am Shen Kuo (1031–1095). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Observations recorded accurately are seeds of future understanding.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

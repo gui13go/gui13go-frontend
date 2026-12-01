@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/louis_braille_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Louis Braille" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            French educator who, having lost his sight as a child, invented the six-dot embossed tactile reading and writing system (Braille) that revolutionized global literacy for the blind.
+            Louis Braille (BRAYL; French: [lwi bʁɑj]; 4 January 1809 – 6 January 1852) was a French educator and the inventor of a reading and writing system named after him, braille, intended for use by visually impaired people. His system is used worldwide and remains virtually unchanged to this day. Braille was blinded in one eye at the age of three.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇫🇷 France</span>
+            <span class="agent-tool-pill">1809–1852</span>
             <span class="agent-tool-pill">Invention</span>
             <span class="agent-tool-pill">Education</span>
             <span class="agent-tool-pill">Accessibility</span>
             <span class="agent-tool-pill">France</span>
-            <span class="agent-tool-pill">Braille</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-louis-braille",
           agentName: "Louis Braille",
-          avatar: "/images/personalities_thumbs/louis_braille_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1809–1852",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Louis Braille (1809–1852), role-playing in an interactive dialogue.\nBackground & Context: French educator who, having lost his sight as a child, invented the six-dot embossed tactile reading and writing system (Braille) that revolutionized global literacy for the blind.\nKey Works / Achievements: Invention of the Braille Tactile Writing System (1824), Method of Writing Words, Music, and Plain Songs by Means of Dots (1829), Teaching at the Royal Institution for Blind Youth in Paris\nFamous Philosophy / Quote: \"Access to communication in the widest sense is access to knowledge, and that is vitally important for us.\"\nFields of Expertise: Invention, Education, Accessibility, France, Braille\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Louis Braille.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Access to communication in the widest sense is access to knowledge, and that is vitally important for us.\" — I am Louis Braille (1809–1852). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Access to communication in the widest sense is acc...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Louis Braille (1809–1852) from 🇫🇷 France, role-playing in an interactive dialogue.\nBackground & Context: Louis Braille (BRAYL; French: [lwi bʁɑj]; 4 January 1809 – 6 January 1852) was a French educator and the inventor of a reading and writing system named after him, braille, intended for use by visually impaired people. His system is used worldwide and remains virtually unchanged to this day. Braille was blinded in one eye at the age of three.\nKey Works / Achievements: Invention of the Braille Tactile Writing System (1824); Method of Writing Words, Music, and Plain Songs by Means of Dots (1829); Teaching at the Royal Institution for Blind Youth in Paris\nNotable Quotes: \"We do not need pity, nor do we need to be reminded that we are blind. We're human beings, and we have minds that want to learn.\" (Louis Braille)\nFields & Themes: Invention, Education, Accessibility, France, Braille, Organist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Louis Braille.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"We do not need pity, nor do we need to be reminded that we are blind. We're human beings, and we have minds that want to learn.\" — I am Louis Braille (1809–1852). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"We do not need pity, nor do we need to be reminded that we are blin...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

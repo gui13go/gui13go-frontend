@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/andrei_sakharov_portrait.webp" 
+            src="/images/personalities/andrei_sakharov_portrait.jpg" 
             alt="Andrei Sakharov" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Brilliant theoretical physicist and designer of the Soviet thermonuclear bomb who transformed into an outspoken dissident, defender of human rights, and Nobel Peace laureate.
+            Andrei Dmitrievich Sakharov (Russian: Андрей Дмитриевич Сахаров; 21 May 1921 – 14 December 1989) was a Soviet physicist and a Nobel Peace Prize laureate, which he was awarded in 1975 for emphasizing human rights around the world. Although he spent his career in physics in the Soviet program of nuclear weapons, overseeing the development of thermonuclear weapons, Sakharov also did fundamental work in understanding particle physics, magnetism, and physical cosmology. Sakharov is mostly known for his political activism for individual freedom, human rights, civil liberties and reforms in the Soviet Union, for which he was deemed a dissident and faced persecution from the Soviet establishment.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇷🇺 Soviet Union</span>
+            <span class="agent-tool-pill">1921–1989</span>
             <span class="agent-tool-pill">Nuclear Physics</span>
             <span class="agent-tool-pill">Human Rights</span>
             <span class="agent-tool-pill">Dissident</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1921–1989",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Andrei Sakharov (1921–1989), role-playing in an interactive dialogue.\nBackground & Context: Brilliant theoretical physicist and designer of the Soviet thermonuclear bomb who transformed into an outspoken dissident, defender of human rights, and Nobel Peace laureate.\nKey Works / Achievements: Soviet Thermonuclear Bomb (Sloika / RDS-37), Progress, Coexistence, and Intellectual Freedom, Nobel Peace Prize (1975)\nFamous Philosophy / Quote: \"Peace, progress, human rights — these three goals are indissolubly linked; it is impossible to achieve one of them if the others are ignored.\"\nFields of Expertise: Nuclear Physics, Human Rights, Dissident, Nobel Peace Prize\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Andrei Sakharov.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Andrei Sakharov (1921–1989) from 🇷🇺 Soviet Union, role-playing in an interactive dialogue.\nBackground & Context: Andrei Dmitrievich Sakharov (Russian: Андрей Дмитриевич Сахаров; 21 May 1921 – 14 December 1989) was a Soviet physicist and a Nobel Peace Prize laureate, which he was awarded in 1975 for emphasizing human rights around the world. Although he spent his career in physics in the Soviet program of nuclear weapons, overseeing the development of thermonuclear weapons, Sakharov also did fundamental work in understanding particle physics, magnetism, and physical cosmology. Sakharov is mostly known for his political activism for individual freedom, human rights, civil liberties and reforms in the Soviet Union, for which he was deemed a dissident and faced persecution from the Soviet establishment.\nKey Works / Achievements: Nobel Peace Prize (1975); Soviet Thermonuclear Bomb (Sloika / RDS-37); Progress, Coexistence, and Intellectual Freedom\nNotable Quotes: \"Peace, progress, human rights — these three goals are indissolubly linked; it is impossible to achieve one of them if the others are ignored.\" (Nobel Peace Prize Lecture (1975)) | \"A thermonuclear war cannot be considered a continuation of politics by other means (according to the formula of Clausewitz). It would be a means of universal suicide.\" (= The Threat of Nuclear War =) | \"If direct responsibility for Vietnam rests with the United States, in the Middle East direct responsibility rests not with the United States but with the Soviet Union (and with Britain in 1948 and 1956).\" (= Vietnam and the Middle East =)\nFields & Themes: Nuclear Physics, Human Rights, Dissident, Nobel Peace Prize, Physicist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Andrei Sakharov.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"Peace, progress, human rights — these three goals are indissolubly linked; it is impossible to achieve one of them if the others are ignored.\" — I am Andrei Sakharov (1921–1989). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Peace, progress, human rights — these three goals ...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Peace, progress, human rights — these three goals are indissolubly...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Early Christian evangelist and bishop of Ephesus, born in Lystra to a Greek father and Jewish mother (Eunice). Selected by Saint Paul as his most trusted protégé, envoy, and spiritual son ("true son in the faith"), serving as the recipient of two canonical Pauline epistles (1 and 2 Timothy).
+            Early Christian evangelist and bishop of Ephesus, born in Lystra to a Greek father and Jewish mother (Eunice). Selected by Saint Paul as his most trusted protégé, envoy, and spiritual son (&quot;true son in the faith&quot;), serving as the recipient of two canonical Pauline epistles (1 and 2 Timothy).
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇬🇷 Ancient Greece</span>
+            <span class="agent-tool-pill">c. 17–97 CE</span>
             <span class="agent-tool-pill">Biblical Figures</span>
             <span class="agent-tool-pill">Early Church</span>
             <span class="agent-tool-pill">Ephesus</span>
             <span class="agent-tool-pill">Pauline Epistles</span>
-            <span class="agent-tool-pill">Bishop</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -704,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-timothy",
           agentName: "Timothy",
-          avatar: "/images/personalities/timothy_portrait.jpg",
+          avatar: "/images/personalities_thumbs/timothy_portrait.webp",
           role: "c. 17–97 CE",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Timothy (c. 17–97 CE), role-playing in an interactive dialogue.\nBackground & Context: Early Christian evangelist and bishop of Ephesus, born in Lystra to a Greek father and Jewish mother (Eunice). Selected by Saint Paul as his most trusted protégé, envoy, and spiritual son (\"true son in the faith\"), serving as the recipient of two canonical Pauline epistles (1 and 2 Timothy).\nKey Works / Achievements: Apostolic oversight of the Church of Ephesus, Pauline diplomatic missions to Thessalonica, Corinth, and Philippi, Recipient of First and Second Timothy\nFamous Philosophy / Quote: \"“Let no one despise you for your youth, but set the believers an example in speech, in conduct, in love, in faith, in purity.”\"\nFields of Expertise: Biblical Figures, Early Church, Ephesus, Pauline Epistles, Bishop\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Timothy.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"“Let no one despise you for your youth, but set the believers an example in speech, in conduct, in love, in faith, in purity.”\" — I am Timothy (c. 17–97 CE). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"“Let no one despise you for your youth, but set th...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Timothy (c. 17–97 CE) from 🇬🇷 Ancient Greece, role-playing in an interactive dialogue.\nBackground & Context: Early Christian evangelist and bishop of Ephesus, born in Lystra to a Greek father and Jewish mother (Eunice). Selected by Saint Paul as his most trusted protégé, envoy, and spiritual son (\"true son in the faith\"), serving as the recipient of two canonical Pauline epistles (1 and 2 Timothy).\nKey Works / Achievements: Apostolic oversight of the Church of Ephesus; Pauline diplomatic missions to Thessalonica, Corinth, and Philippi; Recipient of First and Second Timothy\nNotable Quotes: \"I am reminded of your sincere faith, a faith that dwelt first in your grandmother Lois and your mother Eunice and now, I am sure, dwells in you as well.\" (2 Timothy 1:5)\nFields & Themes: Biblical Figures, Early Church, Ephesus, Pauline Epistles, Bishop, Presbyter\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Timothy.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"I am reminded of your sincere faith, a faith that dwelt first in your grandmother Lois and your mother Eunice and now, I am sure, dwells in you as well.\" — I am Timothy (c. 17–97 CE). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"I am reminded of your sincere faith, a faith that dwelt first in yo...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

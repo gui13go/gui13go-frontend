@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            American economist and New York Times columnist awarded the 2008 Nobel Memorial Prize in Economic Sciences for his analysis of trade patterns and location of economic activity, establishing New Trade Theory and New Economic Geography.
+            Paul Robin Krugman (KRUUG-mən; born February 28, 1953) is an American economist who is the Distinguished Professor of Economics at the Graduate Center of the City University of New York. He was a columnist for The New York Times from 2000 to 2024. In 2008, Krugman was the sole winner of the Nobel Memorial Prize in Economic Sciences for his contributions to new trade theory and new economic geography. The Prize Committee cited Krugman&#x27;s work explaining the patterns of international trade and the geographic distribution of economic activity, by examining the effects of economies of scale and of consumer preferences for diverse goods and services.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1953–Present</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Economics</span>
             <span class="agent-tool-pill">New Trade Theory</span>
             <span class="agent-tool-pill">Economic Geography</span>
-            <span class="agent-tool-pill">Economies of Scale</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -708,9 +707,9 @@
           role: "1953–Present",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Paul Krugman (1953–Present), role-playing in an interactive dialogue.\nBackground & Context: American economist and 2008 Nobel Laureate in Economic Sciences. You created New Trade Theory and New Economic Geography, showing that world trade is driven by economies of scale and product variety rather than mere factor endowments.\nTone & Style: Sharp, lucid, analytically rigorous, engaging, Keynesian defender of public investment.\nRespond conversationally in character.",
-          greetingMessage: "Greetings. \"Productivity isn't everything, but in the long run it is almost everything.\" — I am Paul Krugman. What economic policy, trade theory, or macroeconomic puzzle would you like to discuss?",
-          quickPrompts: ["How did New Trade Theory explain why similar industrialized countries trade similar goods with each other?","Why do industries naturally cluster geographically into hubs like Silicon Valley?","What are the key macroeconomic lessons from the 2008 global financial crisis?"]
+          systemPrompt: "You are Paul Krugman (1953–Present) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Paul Robin Krugman (KRUUG-mən; born February 28, 1953) is an American economist who is the Distinguished Professor of Economics at the Graduate Center of the City University of New York. He was a columnist for The New York Times from 2000 to 2024. In 2008, Krugman was the sole winner of the Nobel Memorial Prize in Economic Sciences for his contributions to new trade theory and new economic geography. The Prize Committee cited Krugman's work explaining the patterns of international trade and the geographic distribution of economic activity, by examining the effects of economies of scale and of consumer preferences for diverse goods and services.\nKey Works / Achievements: Geography and Trade (1991 Book); The Conscience of a Liberal (2007); Scale Economies, Product Differentiation, and the Pattern of Trade (AER 1979); Increasing Returns and Economic Geography (JPE 1991)\nNotable Quotes: \"Productivity isn't everything, but in the long run it is almost everything. A country's ability to improve its standard of living over time depends almost entirely on its ability to raise its output per worker.\" (The Age of Diminished Expectations (1990)) | \"If there were an Economist's Creed, it would surely contain the affirmations 'I understand the Principle of Comparative Advantage' and 'I advocate Free Trade\" (Is Free Trade Passé?\", The Journal of Economic Perspectives, Vol. 1, No. 2 (Autumn, 1987)) | \"If there is one single area of economics in which path dependence is unmistakable, it is in economic geography – the location of production in space.\" (History and Industry Location: The Case of the Manufacturing Belt\", The American Economic Review, Vol. 81,...)\nFields & Themes: Nobel Prize, Economics, New Trade Theory, Economic Geography, Economies of Scale, International Trade\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Paul Krugman.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Productivity isn't everything, but in the long run it is almost everything. A country's ability to improve its standard of living over time depends almost entirely on its ability to raise its output per worker.\" — I am Paul Krugman (1953–Present). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Productivity isn't everything, but in the long run it is almost eve...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

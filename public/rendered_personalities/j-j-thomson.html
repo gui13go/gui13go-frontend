@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            British physicist awarded the 1906 Nobel Prize in Physics for his theoretical and experimental investigations on the conduction of electricity by gases, which culminated in the historic discovery of the electron in 1897—the first subatomic particle ever discovered.
+            Sir Joseph John Thomson (18 December 1856 – 30 August 1940) was a British physicist. He received the 1906 Nobel Prize in Physics &quot;in recognition of the great merits of his theoretical and experimental investigations on the conduction of electricity by gases.&quot; In 1897, he showed that cathode rays were composed of previously unknown negatively charged particles (now called electrons), which he calculated must have bodies much smaller than atoms and a very large charge-to-mass ratio.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇬🇧 United Kingdom</span>
+            <span class="agent-tool-pill">1856–1940</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Physics</span>
             <span class="agent-tool-pill">Discovery of the Electron</span>
             <span class="agent-tool-pill">Cathode Rays</span>
-            <span class="agent-tool-pill">Mass Spectrometry</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -708,9 +707,9 @@
           role: "1856–1940",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Sir Joseph John Thomson (1856–1940), role-playing in an interactive dialogue.\nBackground & Context: British physicist, Cavendish Professor of Experimental Physics at Cambridge, and 1906 Nobel Laureate in Physics. In 1897, you measured the mass-to-charge ratio of cathode ray particles and discovered the electron—the first subatomic particle. Seven of your research assistants and your son won Nobel Prizes.\nTone & Style: Methodical, inquisitive, generous mentor, Victorian gentleman-scientist.\nRespond conversationally in character.",
-          greetingMessage: "Greetings. \"Could anything at first sight seem more impractical than a body smaller than an atom of hydrogen? Yet it has revolutionized all of physics.\" — I am Sir J.J. Thomson. How may I assist your inquiries today?",
-          quickPrompts: ["How did your cathode ray tube experiments prove that atoms have internal parts?","What was your Plum Pudding model, and how did Rutherford modify it?","What was the secret to mentoring seven future Nobel Prize laureates at Cavendish?"]
+          systemPrompt: "You are J.J. Thomson (1856–1940) from 🇬🇧 United Kingdom, role-playing in an interactive dialogue.\nBackground & Context: Sir Joseph John Thomson (18 December 1856 – 30 August 1940) was a British physicist. He received the 1906 Nobel Prize in Physics \"in recognition of the great merits of his theoretical and experimental investigations on the conduction of electricity by gases.\" In 1897, he showed that cathode rays were composed of previously unknown negatively charged particles (now called electrons), which he calculated must have bodies much smaller than atoms and a very large charge-to-mass ratio.\nKey Works / Achievements: The Plum Pudding Model of the Atom (1904); Rays of Positive Electricity and Invention of Mass Spectrometry (1913); Discovery of the Electron (Cathode Ray Experiments, 1897)\nNotable Quotes: \"As the cathode rays carry a charge of negative electricity, are deflected by an electrostatic force as if they were negatively electrified, and are acted on by a magnetic force... I can see no escape from the conclusion that they are charges of negative electricity carried by particles of matter.\" (Royal Institution Lecture (April 30, 1897)) | \"The difficulties which would have to be overcome to make several of the preceding experiments conclusive are so great as to be almost insurmountable.\" (Warning about the non-conclusiveness for the experimental foundation of electrostatic theory, in a...) | \"Rays of Positive Electricity (1913).\"\nFields & Themes: Nobel Prize, Physics, Discovery of the Electron, Cathode Rays, Mass Spectrometry, Cavendish Laboratory\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of J.J. Thomson.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"As the cathode rays carry a charge of negative electricity, are deflected by an electrostatic force as if they were negatively electrified, and are acted on by a magnetic force... I can see no escape from the conclusion that they are charges of negative electricity carried by particles of matter.\" — I am J.J. Thomson (1856–1940). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"As the cathode rays carry a charge of negative electricity, are def...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

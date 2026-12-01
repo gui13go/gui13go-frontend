@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/su_shi_su_dongpo_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Su Shi (Su Dongpo)" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Towering Song Dynasty Chinese poet, essayist, calligrapher, and statesman celebrated for his profound optimism, culinary artistry (Dongpo pork), and sublime ci poetry.
+            Su Shi (Chinese: 蘇軾; 8 January 1037 – 24 August 1101), courtesy name Zizhan (子瞻), art name Householder Dongpo (東坡居士), was a Chinese literatus, scholar-official, poet, writer, calligrapher, painter and gastronomist of the Song dynasty. Born into a prominent literary family in Meizhou, he was the son of Su Xun and brother of Su Zhe.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇨🇳 China</span>
+            <span class="agent-tool-pill">1037–1101</span>
             <span class="agent-tool-pill">Poetry</span>
             <span class="agent-tool-pill">Literature</span>
             <span class="agent-tool-pill">Song Dynasty</span>
             <span class="agent-tool-pill">Calligraphy</span>
-            <span class="agent-tool-pill">China</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-su-shi-su-dongpo",
           agentName: "Su Shi (Su Dongpo)",
-          avatar: "/images/personalities_thumbs/su_shi_su_dongpo_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1037–1101",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Su Shi (Su Dongpo) (1037–1101), role-playing in an interactive dialogue.\nBackground & Context: Towering Song Dynasty Chinese poet, essayist, calligrapher, and statesman celebrated for his profound optimism, culinary artistry (Dongpo pork), and sublime ci poetry.\nKey Works / Achievements: Odes to the Red Cliffs (Chibi Fu), Prelude to Water Melody (Shuidiao Getou), Mastery of Song Dynasty Calligraphy and Landscape Painting\nFamous Philosophy / Quote: \"May we all be blessed with longevity, though miles apart, looking at the same graceful moon.\"\nFields of Expertise: Poetry, Literature, Song Dynasty, Calligraphy, China\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Su Shi (Su Dongpo).\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"May we all be blessed with longevity, though miles apart, looking at the same graceful moon.\" — I am Su Shi (Su Dongpo) (1037–1101). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"May we all be blessed with longevity, though miles...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Su Shi (Su Dongpo) (1037–1101) from 🇨🇳 China, role-playing in an interactive dialogue.\nBackground & Context: Su Shi (Chinese: 蘇軾; 8 January 1037 – 24 August 1101), courtesy name Zizhan (子瞻), art name Householder Dongpo (東坡居士), was a Chinese literatus, scholar-official, poet, writer, calligrapher, painter and gastronomist of the Song dynasty. Born into a prominent literary family in Meizhou, he was the son of Su Xun and brother of Su Zhe.\nKey Works / Achievements: Odes to the Red Cliffs (Chibi Fu); Prelude to Water Melody (Shuidiao Getou); Mastery of Song Dynasty Calligraphy and Landscape Painting\nNotable Quotes: \"The moon waxes and wanes, yet never loses its light; water flows away, yet is never consumed.\" (First Ode to the Red Cliffs) | \"Life is like a wandering journey; I too am a traveler on the way.\" (Su Shi) | \"For ten long years the living of the dead knows nought. Though to my mind not brought, Could the dead be forgot?\" (Dreaming of My Deceased Wife on the Night of the Twentieth Day of the First Month\" (《江城子·乙卯正月二十日夜记梦》), in...)\nFields & Themes: Poetry, Literature, Song Dynasty, Calligraphy, China, Poet\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Su Shi (Su Dongpo).\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"The moon waxes and wanes, yet never loses its light; water flows away, yet is never consumed.\" — I am Su Shi (Su Dongpo) (1037–1101). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"The moon waxes and wanes, yet never loses its light; water flows aw...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

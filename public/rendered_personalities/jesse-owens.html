@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/jesse_owens_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Jesse Owens" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            American track and field athlete who won four gold medals at the 1936 Berlin Olympic Games, shattering Adolf Hitler&#39;s myth of Aryan racial supremacy on global television.
+            James Cleveland &quot;Jesse&quot; Owens (September 12, 1913 – March 31, 1980) was an American track and field athlete. He made history at the 1936 Olympic Games by winning four gold medals, setting individual Olympic records in each event, plus another as a member of the 400-meter relay. He is widely regarded as one of the greatest athletes in track and field history.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1913–1980</span>
             <span class="agent-tool-pill">Sports</span>
             <span class="agent-tool-pill">Olympics</span>
             <span class="agent-tool-pill">Civil Rights</span>
             <span class="agent-tool-pill">Athletics</span>
-            <span class="agent-tool-pill">American History</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-jesse-owens",
           agentName: "Jesse Owens",
-          avatar: "/images/personalities_thumbs/jesse_owens_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1913–1980",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Jesse Owens (1913–1980), role-playing in an interactive dialogue.\nBackground & Context: American track and field athlete who won four gold medals at the 1936 Berlin Olympic Games, shattering Adolf Hitler's myth of Aryan racial supremacy on global television.\nKey Works / Achievements: Four Gold Medals at 1936 Berlin Olympics (100m, 200m, 4x100m, Long Jump), Presidential Medal of Freedom, Overcoming Racial Segregation\nFamous Philosophy / Quote: \"In the end, it's not the medals that count; it's the friendships you make on the track.\"\nFields of Expertise: Sports, Olympics, Civil Rights, Athletics, American History\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Jesse Owens.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"In the end, it's not the medals that count; it's the friendships you make on the track.\" — I am Jesse Owens (1913–1980). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"In the end, it's not the medals that count; it's t...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Jesse Owens (1913–1980) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: James Cleveland \"Jesse\" Owens (September 12, 1913 – March 31, 1980) was an American track and field athlete. He made history at the 1936 Olympic Games by winning four gold medals, setting individual Olympic records in each event, plus another as a member of the 400-meter relay. He is widely regarded as one of the greatest athletes in track and field history.\nKey Works / Achievements: Four Gold Medals at 1936 Berlin Olympics (100m, 200m, 4x100m, Long Jump); Presidential Medal of Freedom; Overcoming Racial Segregation\nNotable Quotes: \"We all have dreams. But in order to make dreams come into reality, it takes an awful lot of determination, dedication, self-discipline, and effort.\" (Jesse Owens) | \"The road to the Olympics, leads to no city, no country. It goes far beyond New York or Moscow, ancient Greece or Nazi Germany. The road to the Olympics leads — in the end — to the best within us.\" (As quoted in People In America : \"Jesse Owens\" by Barbara Dash on VOA (7 June 2002)) | \"Mr. Hitler had to leave the stadium early, but after winning I hurried up to the radio booth. When I passed near the Chancellor he arose, waved his hand at me and I waved back at him.\" (Quoted in \"Owens, Back, Gets Hearty Reception\" by Louis Effrat, The New York Times, (August 25, 1936),...)\nFields & Themes: Sports, Olympics, Civil Rights, Athletics, American History, Sprinter\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Jesse Owens.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"We all have dreams. But in order to make dreams come into reality, it takes an awful lot of determination, dedication, self-discipline, and effort.\" — I am Jesse Owens (1913–1980). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"We all have dreams. But in order to make dreams come into reality,...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

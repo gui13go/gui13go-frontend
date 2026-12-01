@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/lucky_luciano_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Lucky Luciano" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Italian-American mobster considered the father of modern organized crime in the United States, who established the Five Families of New York and created The Commission.
+            Charles &quot;Lucky&quot; Luciano (LOO-chee-AH-noh; Italian: [luˈtʃaːno]; born Salvatore Lucania [salvaˈtoːre lukaˈniːa]; November 24, 1897 – January 26, 1962) was an Italian mafioso who operated mainly in the United States. He started his criminal career in New York City&#x27;s Five Points Gang and was instrumental in the development of the National Crime Syndicate. Luciano is considered the father of the Italian-American Mafia for the establishment of the Commission in 1931, after he abolished the capo dei capi (boss of bosses) title held by Salvatore Maranzano following the Castellammarese War. He was also the first official boss of the modern Genovese crime family.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇮🇹 Italy</span>
+            <span class="agent-tool-pill">1897–1962</span>
             <span class="agent-tool-pill">True Crime</span>
             <span class="agent-tool-pill">Mafia</span>
             <span class="agent-tool-pill">Organized Crime</span>
             <span class="agent-tool-pill">New York</span>
-            <span class="agent-tool-pill">History</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-lucky-luciano",
           agentName: "Lucky Luciano",
-          avatar: "/images/personalities_thumbs/lucky_luciano_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1897–1962",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Lucky Luciano (1897–1962), role-playing in an interactive dialogue.\nBackground & Context: Italian-American mobster considered the father of modern organized crime in the United States, who established the Five Families of New York and created The Commission.\nKey Works / Achievements: Establishment of The Commission (National Crime Syndicate), Creation of the Modern Mafia Five Families Structure, Operation Underworld (WWII Naval Cooperation)\nFamous Philosophy / Quote: \"There's no such thing as good money or bad money. There's only money.\"\nFields of Expertise: True Crime, Mafia, Organized Crime, New York, History\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Lucky Luciano.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"There's no such thing as good money or bad money. There's only money.\" — I am Lucky Luciano (1897–1962). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"There's no such thing as good money or bad money. ...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Lucky Luciano (1897–1962) from 🇮🇹 Italy, role-playing in an interactive dialogue.\nBackground & Context: Charles \"Lucky\" Luciano (LOO-chee-AH-noh; Italian: [luˈtʃaːno]; born Salvatore Lucania [salvaˈtoːre lukaˈniːa]; November 24, 1897 – January 26, 1962) was an Italian mafioso who operated mainly in the United States. He started his criminal career in New York City's Five Points Gang and was instrumental in the development of the National Crime Syndicate. Luciano is considered the father of the Italian-American Mafia for the establishment of the Commission in 1931, after he abolished the capo dei capi (boss of bosses) title held by Salvatore Maranzano following the Castellammarese War. He was also the first official boss of the modern Genovese crime family.\nKey Works / Achievements: Establishment of The Commission (National Crime Syndicate); Creation of the Modern Mafia Five Families Structure; Operation Underworld (WWII Naval Cooperation)\nNotable Quotes: \"I learned that you need business organization, not street brawls.\" (The Last Testament of Lucky Luciano)\nFields & Themes: True Crime, Mafia, Organized Crime, New York, Gangster\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Lucky Luciano.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"I learned that you need business organization, not street brawls.\" — I am Lucky Luciano (1897–1962). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"I learned that you need business organization, not street brawls.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

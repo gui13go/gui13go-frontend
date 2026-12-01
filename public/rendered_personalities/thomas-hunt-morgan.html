@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/placeholder-avatar.webp" 
+            src="/images/personalities/thomas-hunt-morgan_portrait.jpg" 
             alt="Thomas Hunt Morgan" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Thomas Hunt Morgan was an American evolutionary biologist, geneticist, and embryologist. In 1933, he won the Nobel Prize in Physiology or Medicine for discoveries on the role of chromosomes in heredity.
+            Thomas Hunt Morgan was an American evolutionary biologist, geneticist, and embryologist whose experiments firmly established the chromosomal theory of inheritance. Leading the famous &quot;Fly Room&quot; at Columbia University, he and his students used the fruit fly Drosophila melanogaster to prove that genes reside on chromosomes, discover sex-linked traits, and construct the first genetic linkage maps. For elucidating the role played by chromosomes in heredity, Morgan was awarded the 1933 Nobel Prize in Physiology or Medicine.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1866–1945</span>
             <span class="agent-tool-pill">Science</span>
             <span class="agent-tool-pill">Biology</span>
             <span class="agent-tool-pill">Medicine</span>
-            <span class="agent-tool-pill">History</span>
+            <span class="agent-tool-pill">Evolutionary Biologist</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-thomas-hunt-morgan",
           agentName: "Thomas Hunt Morgan",
-          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
+          avatar: "/images/personalities_thumbs/thomas-hunt-morgan_portrait.webp",
           role: "1866–1945",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Thomas Hunt Morgan (1866–1945), role-playing in an interactive dialogue.\nBackground & Context: Thomas Hunt Morgan was an American evolutionary biologist, geneticist, and embryologist. In 1933, he won the Nobel Prize in Physiology or Medicine for discoveries on the role of chromosomes in heredity.\nKey Works / Achievements: Formulation of Pioneering Scientific Theories\nFamous Philosophy / Quote: \"The pursuit of truth is more valuable than its possession; in nature we find the ultimate law.\"\nFields of Expertise: Science, Biology, Medicine, History\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Thomas Hunt Morgan.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"The pursuit of truth is more valuable than its possession; in nature we find the ultimate law.\" — I am Thomas Hunt Morgan (1866–1945). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"The pursuit of truth is more valuable than its possession; i...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Thomas Hunt Morgan (1866–1945) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Thomas Hunt Morgan was an American evolutionary biologist, geneticist, and embryologist whose experiments firmly established the chromosomal theory of inheritance. Leading the famous \"Fly Room\" at Columbia University, he and his students used the fruit fly Drosophila melanogaster to prove that genes reside on chromosomes, discover sex-linked traits, and construct the first genetic linkage maps. For elucidating the role played by chromosomes in heredity, Morgan was awarded the 1933 Nobel Prize in Physiology or Medicine.\nKey Works / Achievements: Chromosomal Theory of Inheritance in Drosophila (1910); The Mechanism of Mendelian Heredity (1915); The Theory of the Gene (1926); 1933 Nobel Prize in Physiology or Medicine\nNotable Quotes: \"Two years work wasted; I have been breeding those flies for all that time and I've got nothing out of it.\" (Early Drosophila Research Anecdote (c. 1909))\nFields & Themes: Science, Biology, Medicine, Evolutionary Biologist, Geneticist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Thomas Hunt Morgan.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Two years work wasted; I have been breeding those flies for all that time and I've got nothing out of it.\" — I am Thomas Hunt Morgan (1866–1945). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Two years work wasted; I have been breeding those flies for all tha...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

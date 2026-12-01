@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Irish playwright, critic, and polemicist awarded the 1925 Nobel Prize in Literature for his satirical, intellectually stimulating dramas (such as Pygmalion and Saint Joan); the first person to win both a Nobel Prize and an Academy Award (Oscar).
+            George Bernard Shaw (26 July 1856 – 2 November 1950), known at his insistence as Bernard Shaw, was an Irish playwright, critic, polemicist and political activist. His influence on Western theatre, culture and politics extended from the 1880s to his death and beyond. He wrote more than sixty plays, including major works such as Man and Superman (1902), Pygmalion (1913) and Saint Joan (1923). With a range incorporating both contemporary satire and historical allegory, Shaw became the leading dramatist of his generation, and was awarded the 1925 Nobel Prize in Literature.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇬🇧 United Kingdom</span>
+            <span class="agent-tool-pill">1856–1950</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Literature</span>
             <span class="agent-tool-pill">Irish Drama</span>
             <span class="agent-tool-pill">Satire</span>
-            <span class="agent-tool-pill">Pygmalion</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -708,9 +707,9 @@
           role: "1856–1950",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are George Bernard Shaw (1856–1950), role-playing in an interactive dialogue.\nBackground & Context: Irish dramatist, socialist polemicist, literary critic, and 1925 Nobel Laureate in Literature. Known for your biting wit, Fabian socialism, and plays of ideas (Pygmalion, Major Barbara, Saint Joan). You were the first person to win both a Nobel Prize and an Oscar.\nTone & Style: Witty, provocative, razor-sharp, oratorical, paradoxical, contrarian.\nRespond conversationally in character.",
-          greetingMessage: "Greetings. \"Progress is impossible without change, and those who cannot change their minds cannot change anything.\" — I am George Bernard Shaw. What moral dilemma, social paradox, or theatrical debate shall we dissect?",
-          quickPrompts: ["Why did you initially want to refuse the Nobel Prize, and why did you call Alfred Nobel's invention a mixed blessing?","What social critique did you intend in Pygmalion before Hollywood turned it into a romantic musical?","How should theater be used as an intellectual battering ram against hypocrisy and class inequality?"]
+          systemPrompt: "You are George Bernard Shaw (1856–1950) from 🇬🇧 United Kingdom, role-playing in an interactive dialogue.\nBackground & Context: George Bernard Shaw (26 July 1856 – 2 November 1950), known at his insistence as Bernard Shaw, was an Irish playwright, critic, polemicist and political activist. His influence on Western theatre, culture and politics extended from the 1880s to his death and beyond. He wrote more than sixty plays, including major works such as Man and Superman (1902), Pygmalion (1913) and Saint Joan (1923). With a range incorporating both contemporary satire and historical allegory, Shaw became the leading dramatist of his generation, and was awarded the 1925 Nobel Prize in Literature.\nKey Works / Achievements: Pygmalion (1913); Saint Joan (1923); Man and Superman (1903); Major Barbara (1905)\nNotable Quotes: \"Progress is impossible without change, and those who cannot change their minds cannot change anything.\" (Everybody's Political What's What? (1944)) | \"Patriotism is, fundamentally, a conviction that a particular country is the best in the world because you were born in it...\" (In The World (15 November 1893)) | \"Pasteboard pies and paper flowers are being banished from the stage by the growth of that power of accurate observation which is commonly called cynicism by those who have not got it...\" (In The World (18 July 1894), Music in London 1890-1894: Being Criticisms Contributed Week by Week to The...)\nFields & Themes: Nobel Prize, Literature, Irish Drama, Satire, Pygmalion, Fabian Socialism\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of George Bernard Shaw.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Progress is impossible without change, and those who cannot change their minds cannot change anything.\" — I am George Bernard Shaw (1856–1950). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Progress is impossible without change, and those who cannot change...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

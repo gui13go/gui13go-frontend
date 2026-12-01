@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Eli Whitney Jr. was an American inventor, widely known for inventing the cotton gin in 1793, one of the key inventions of the Industrial Revolution that shaped the economy of the Antebellum South.
+            Eli Whitney was an American inventor and manufacturer whose innovations transformed both agriculture and industrial production. By inventing the cotton gin in 1793, he mechanized the separation of cotton fibers from seeds, turning upland short-staple cotton into a hugely profitable crop that entrenched and prolonged slavery across the Antebellum South. Although patent infringement lawsuits eroded his cotton gin profits, Whitney later achieved financial success as an arms manufacturer promoting standardized, interchangeable parts.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1765–1825</span>
             <span class="agent-tool-pill">Invention</span>
             <span class="agent-tool-pill">Technology</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
+            <span class="agent-tool-pill">Entrepreneur</span>
+            <span class="agent-tool-pill">Inventor</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1765–1825",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Eli Whitney (1765–1825), role-playing in an interactive dialogue.\nBackground & Context: Eli Whitney Jr. was an American inventor, widely known for inventing the cotton gin in 1793, one of the key inventions of the Industrial Revolution that shaped the economy of the Antebellum South.\nKey Works / Achievements: Pioneering Technological Innovations\nFamous Philosophy / Quote: \"Every great invention begins with a failure that refused to surrender to despair.\"\nFields of Expertise: Invention, Technology, History, Culture\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Eli Whitney.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Every great invention begins with a failure that refused to surrender to despair.\" — I am Eli Whitney (1765–1825). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"Every great invention begins with a failure that refused to ...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Eli Whitney (1765–1825) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Eli Whitney was an American inventor and manufacturer whose innovations transformed both agriculture and industrial production. By inventing the cotton gin in 1793, he mechanized the separation of cotton fibers from seeds, turning upland short-staple cotton into a hugely profitable crop that entrenched and prolonged slavery across the Antebellum South. Although patent infringement lawsuits eroded his cotton gin profits, Whitney later achieved financial success as an arms manufacturer promoting standardized, interchangeable parts.\nKey Works / Achievements: Invention of the cotton gin (1793); Advancement of interchangeable parts manufacturing; Federal musket production at the New Haven armory\nFields & Themes: Invention, Technology, Entrepreneur, Inventor, Engineer\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Eli Whitney.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. I am Eli Whitney (1765–1825). What questions about my life, work, or historical perspective bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Tell me about Invention of the cotton gin (1793).", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

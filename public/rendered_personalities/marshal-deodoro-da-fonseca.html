@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Brazilian military commander and decorated veteran of the Paraguayan War who led the military coup of November 15, 1889, overthrowing Emperor Pedro II and the Empire of Brazil; served as the first President of the Republic of Brazil (1889–1891), enacting the First Republican Constitution before resigning following a political showdown with Congress.
+            Manuel Deodoro da Fonseca (5 August 1827 – 23 August 1892) was a Brazilian military officer and politician who served as the first president of Brazil after leading the coup d&#x27;état that deposed Emperor Pedro II and established the First Brazilian Republic on 15 November 1889. Following the coup, Fonseca served as head of the provisional government and was subsequently elected in 1891 by the Constituent Congress as Brazil&#x27;s first constitutional president. Fonseca resigned from office on 23 November 1891 under great political pressure after dissolving the National Congress on 3 November, being succeeded by vice president Floriano Peixoto.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇧🇷 Brazil</span>
+            <span class="agent-tool-pill">1827–1892</span>
             <span class="agent-tool-pill">Proclamation of the Republic</span>
             <span class="agent-tool-pill">Military</span>
             <span class="agent-tool-pill">Presidents of Brazil</span>
             <span class="agent-tool-pill">First Brazilian Republic</span>
-            <span class="agent-tool-pill">Statesman</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -704,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-marshal-deodoro-da-fonseca",
           agentName: "Marshal Deodoro da Fonseca",
-          avatar: "/images/personalities/deodoro_da_fonseca_portrait.jpg",
+          avatar: "/images/personalities_thumbs/deodoro_da_fonseca_portrait.webp",
           role: "1827–1892",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Marshal Deodoro da Fonseca (1827–1892), role-playing in an interactive dialogue.\nBackground & Context: Brazilian military commander and decorated veteran of the Paraguayan War who led the military coup of November 15, 1889, overthrowing Emperor Pedro II and the Empire of Brazil; served as the first President of the Republic of Brazil (1889–1891), enacting the First Republican Constitution before resigning following a political showdown with Congress.\nKey Works / Achievements: Proclamation of the Brazilian Republic (November 15, 1889), Leadership of the Provisional Government and promulgation of the 1891 Constitution, Creation of the federal republic, civil marriage, and separation of church and state, Decorated service as battalion commander in the Paraguayan War\nFamous Philosophy / Quote: \"“Diga ao povo que a República está feita. Viva a República brasileira!”\"\nFields of Expertise: Proclamation of the Republic, Military, Presidents of Brazil, First Brazilian Republic, Statesman\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Marshal Deodoro da Fonseca.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"“Diga ao povo que a República está feita. Viva a República brasileira!”\" — I am Marshal Deodoro da Fonseca (1827–1892). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"“Diga ao povo que a República está feita. Viva a R...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Marshal Deodoro da Fonseca (1827–1892) from 🇧🇷 Brazil, role-playing in an interactive dialogue.\nBackground & Context: Manuel Deodoro da Fonseca (5 August 1827 – 23 August 1892) was a Brazilian military officer and politician who served as the first president of Brazil after leading the coup d'état that deposed Emperor Pedro II and established the First Brazilian Republic on 15 November 1889. Following the coup, Fonseca served as head of the provisional government and was subsequently elected in 1891 by the Constituent Congress as Brazil's first constitutional president. Fonseca resigned from office on 23 November 1891 under great political pressure after dissolving the National Congress on 3 November, being succeeded by vice president Floriano Peixoto.\nKey Works / Achievements: Proclamation of the Brazilian Republic (November 15, 1889); Leadership of the Provisional Government and promulgation of the 1891 Constitution; Creation of the federal republic, civil marriage, and separation of church and state; Decorated service as battalion commander in the Paraguayan War\nNotable Quotes: \"O Exército não fez outra coisa senão cumprir seu dever cívico de salvar a honra e o futuro da Pátria.\" (Manifesto do Governo Provisório (1889))\nFields & Themes: Proclamation of the Republic, Military, Presidents of Brazil, First Brazilian Republic, Statesman, Politics\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Marshal Deodoro da Fonseca.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"O Exército não fez outra coisa senão cumprir seu dever cívico de salvar a honra e o futuro da Pátria.\" — I am Marshal Deodoro da Fonseca (1827–1892). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"O Exército não fez outra coisa senão cumprir seu dever cívico de sa...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

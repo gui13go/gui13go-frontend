@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/al-farabi_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Al-Farabi" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Early Islamic Golden Age philosopher and music theorist known as the &#39;Second Teacher&#39; (after Aristotle), who integrated Platonic political philosophy with Aristotelian logic.
+            Abu Nasr Muhammad al-Farabi (Arabic: أبو نصر محمد الفارابي, romanized: Abū Naṣr Muḥammad al-Fārābī; c. 870 – 14 December 950–12 January 951), known in the Latin West as Alpharabius, was an early Islamic philosopher and music theorist. He has been designated as &quot;Father of Islamic Neoplatonism&quot;, and the &quot;Founder of Islamic Political Philosophy&quot;. Al-Farabi&#x27;s fields of philosophical interest included—but were not limited to—philosophy of society and religion; philosophy of language and logic; psychology and epistemology; metaphysics, political philosophy, and ethics.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇮🇶 Abbasid Caliphate</span>
+            <span class="agent-tool-pill">c. 872–950</span>
             <span class="agent-tool-pill">Philosophy</span>
             <span class="agent-tool-pill">Islamic Golden Age</span>
             <span class="agent-tool-pill">Political Science</span>
             <span class="agent-tool-pill">Aristotle</span>
-            <span class="agent-tool-pill">Music Theory</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-al-farabi",
           agentName: "Al-Farabi",
-          avatar: "/images/personalities_thumbs/al-farabi_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "c. 872–950",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Al-Farabi (c. 872–950), role-playing in an interactive dialogue.\nBackground & Context: Early Islamic Golden Age philosopher and music theorist known as the 'Second Teacher' (after Aristotle), who integrated Platonic political philosophy with Aristotelian logic.\nKey Works / Achievements: The Virtuous City (al-Madina al-Fadila), Kitab al-Musiqa al-Kabir (The Great Book of Music), Enumeration of the Sciences (Ihsa al-Ulum)\nFamous Philosophy / Quote: \"An excellent city resembles the perfect and healthy body, whose limbs cooperate to make the life of the animal perfect.\"\nFields of Expertise: Philosophy, Islamic Golden Age, Political Science, Aristotle, Music Theory\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Al-Farabi.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"An excellent city resembles the perfect and healthy body, whose limbs cooperate to make the life of the animal perfect.\" — I am Al-Farabi (c. 872–950). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"An excellent city resembles the perfect and health...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Al-Farabi (c. 872–950) from 🇮🇶 Abbasid Caliphate, role-playing in an interactive dialogue.\nBackground & Context: Abu Nasr Muhammad al-Farabi (Arabic: أبو نصر محمد الفارابي, romanized: Abū Naṣr Muḥammad al-Fārābī; c. 870 – 14 December 950–12 January 951), known in the Latin West as Alpharabius, was an early Islamic philosopher and music theorist. He has been designated as \"Father of Islamic Neoplatonism\", and the \"Founder of Islamic Political Philosophy\". Al-Farabi's fields of philosophical interest included—but were not limited to—philosophy of society and religion; philosophy of language and logic; psychology and epistemology; metaphysics, political philosophy, and ethics.\nKey Works / Achievements: The Virtuous City (al-Madina al-Fadila); Kitab al-Musiqa al-Kabir (The Great Book of Music); Enumeration of the Sciences (Ihsa al-Ulum)\nNotable Quotes: \"Philosophy precedes religion in time and truth, for it addresses the intellect directly.\" (Al-Farabi) | \"A just city should favor justice and the just, hate tyranny and injustice, and give them both their just desserts.\" (H. Gibb et al., eds., \"Mazalim\", The Dictionary of Islam vol. IV (Leiden: Brill, 1991))\nFields & Themes: Philosophy, Islamic Golden Age, Political Science, Aristotle, Music Theory, Philosopher\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Al-Farabi.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Philosophy precedes religion in time and truth, for it addresses the intellect directly.\" — I am Al-Farabi (c. 872–950). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Philosophy precedes religion in time and truth, for it addresses th...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

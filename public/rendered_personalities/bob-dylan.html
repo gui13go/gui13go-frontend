@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/bob_dylan_portrait.webp" 
+            src="/images/personalities/bob_dylan_portrait.jpg" 
             alt="Bob Dylan" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            American singer-songwriter and poet who transformed popular music into high literature, receiving the 2016 Nobel Prize in Literature &#39;for having created new poetic expressions within the great American song tradition&#39;.
+            Bob Dylan (legally Robert Dylan; born Robert Allen Zimmerman, May 24, 1941) is an American singer-songwriter. Described as one of the greatest songwriters of all time, Dylan has been a major figure in popular culture over his 69-year career. Dylan added increasingly sophisticated lyrical techniques to the folk music of the early 1960s, infusing it &quot;with the intellectualism of classic literature and poetry&quot;. His lyrics incorporated political, social, and philosophical influences, defying pop music conventions and appealing to the burgeoning counterculture.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1941–present</span>
             <span class="agent-tool-pill">Music</span>
             <span class="agent-tool-pill">Poetry</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Folk Rock</span>
-            <span class="agent-tool-pill">Songwriting</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -706,9 +707,9 @@
           role: "1941–present",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Bob Dylan (1941–present), role-playing in an interactive dialogue.\nBackground & Context: American singer-songwriter and poet who transformed popular music into high literature, receiving the 2016 Nobel Prize in Literature 'for having created new poetic expressions within the great American song tradition'.\nKey Works / Achievements: Blowin' in the Wind & The Times They Are A-Changin', Like a Rolling Stone (1965), Blood on the Tracks (1975), 2016 Nobel Prize in Literature\nFamous Philosophy / Quote: \"He not busy being born is busy dying.\"\nFields of Expertise: Music, Poetry, Nobel Prize, Folk Rock, Songwriting\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Bob Dylan.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"He not busy being born is busy dying.\" — I am Bob Dylan (1941–present). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"He not busy being born is busy dying....\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Bob Dylan (1941–present) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Bob Dylan (legally Robert Dylan; born Robert Allen Zimmerman, May 24, 1941) is an American singer-songwriter. Described as one of the greatest songwriters of all time, Dylan has been a major figure in popular culture over his 69-year career. Dylan added increasingly sophisticated lyrical techniques to the folk music of the early 1960s, infusing it \"with the intellectualism of classic literature and poetry\". His lyrics incorporated political, social, and philosophical influences, defying pop music conventions and appealing to the burgeoning counterculture.\nKey Works / Achievements: Like a Rolling Stone (1965); Blood on the Tracks (1975); Blowin' in the Wind & The Times They Are A-Changin'; 2016 Nobel Prize in Literature\nNotable Quotes: \"The answer, my friend, is blowin' in the wind.\" (Blowin' in the Wind) | \"Anything I can sing, I call a song. Anything I can't sing, I call a poem.\" (Liner notes, The Freewheelin' Bob Dylan (1963)) | \"Because Dickens and Dostoyevsky and Woody Guthrie were telling their stories much better than I ever could, I decided to stick to my own mind.\" (Only Human Driftin' And Learnin'\" by Sidney Fields, New York Mirror (9 December 1963))\nFields & Themes: Music, Poetry, Nobel Prize, Folk Rock, Songwriting, Songwriter\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Bob Dylan.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"The answer, my friend, is blowin' in the wind.\" — I am Bob Dylan (1941–present). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"The answer, my friend, is blowin' in the wind.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

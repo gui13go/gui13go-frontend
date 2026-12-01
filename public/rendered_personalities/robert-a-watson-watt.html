@@ -591,14 +591,14 @@
         <a href="/">Home</a> <span>/</span> 
         <a href="/gallery/">Gallery</a> <span>/</span> 
         <a href="/gallery/personalities/">Personalities</a> <span>/</span> 
-        <span>Robert  a Watson-Watt</span>
+        <span>Sir Robert Watson-Watt</span>
       </div>
 
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
             src="/images/personalities_thumbs/placeholder-avatar.webp" 
-            alt="Robert  a Watson-Watt" 
+            alt="Sir Robert Watson-Watt" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
             onerror="this.onerror=null;this.src='/images/personalities_thumbs/placeholder-avatar.webp';"
@@ -608,20 +608,22 @@
         
         <div class="agent-profile-info">
           <div class="agent-profile-title-row">
-            <h1 class="agent-chat-name">Robert  a Watson-Watt</h1>
+            <h1 class="agent-chat-name">Sir Robert Watson-Watt</h1>
             <span class="agent-status-badge">
               <span class="agent-status-dot"></span>
               <span id="agentConnectionStatus">Operational</span>
             </span>
           </div>
           <p class="agent-chat-bio">
-            Sir Robert Alexander Watson-Watt was a Scottish radio engineer and pioneer of radio direction finding and radar technology.
+            Sir Robert Alexander Watson-Watt (13 April 1892 – 5 December 1973) was a Scottish radio engineer and pioneer of radio direction finding and radar technology. Watson-Watt began his career in radio physics with a job at the Meteorological Office, where he began looking for accurate ways to track thunderstorms using the radio waves given off by lightning. This led to the 1920s development of a system later known as high-frequency direction finding (HFDF or &quot;huff-duff&quot;). Although well publicized, the system&#x27;s enormous military potential was not developed until the late 1930s.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇬🇧 United Kingdom</span>
+            <span class="agent-tool-pill">1892–1973</span>
             <span class="agent-tool-pill">Science</span>
             <span class="agent-tool-pill">Physics</span>
             <span class="agent-tool-pill">Technology</span>
-            <span class="agent-tool-pill">History</span>
+            <span class="agent-tool-pill">Physicist</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -671,9 +673,9 @@
           <textarea 
             id="chatUserInput" 
             class="agent-textarea" 
-            placeholder="Ask Robert  a Watson-Watt about their ideas, philosophy, or historical perspective..." 
+            placeholder="Ask Sir Robert Watson-Watt about their ideas, philosophy, or historical perspective..." 
             rows="1" 
-            aria-label="Your message to Robert  a Watson-Watt"
+            aria-label="Your message to Sir Robert Watson-Watt"
           ></textarea>
           <button type="submit" id="chatSendBtn" class="agent-send-btn" aria-label="Send Message" title="Send (Enter)">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
@@ -700,14 +702,14 @@
 
         window.initAgentChat({
           agentId: "personality-robert-a-watson-watt",
-          agentName: "Robert  a Watson-Watt",
+          agentName: "Sir Robert Watson-Watt",
           avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1892–1973",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Robert  a Watson-Watt (1892–1973), role-playing in an interactive dialogue.\nBackground & Context: Sir Robert Alexander Watson-Watt was a Scottish radio engineer and pioneer of radio direction finding and radar technology.\nKey Works / Achievements: Formulation of Pioneering Scientific Theories\nFamous Philosophy / Quote: \"The pursuit of truth is more valuable than its possession; in nature we find the ultimate law.\"\nFields of Expertise: Science, Physics, Technology, History\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Robert  a Watson-Watt.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"The pursuit of truth is more valuable than its possession; in nature we find the ultimate law.\" — I am Robert  a Watson-Watt (1892–1973). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"The pursuit of truth is more valuable than its possession; i...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Sir Robert Watson-Watt (1892–1973) from 🇬🇧 United Kingdom, role-playing in an interactive dialogue.\nBackground & Context: Sir Robert Alexander Watson-Watt (13 April 1892 – 5 December 1973) was a Scottish radio engineer and pioneer of radio direction finding and radar technology. Watson-Watt began his career in radio physics with a job at the Meteorological Office, where he began looking for accurate ways to track thunderstorms using the radio waves given off by lightning. This led to the 1920s development of a system later known as high-frequency direction finding (HFDF or \"huff-duff\"). Although well publicized, the system's enormous military potential was not developed until the late 1930s.\nKey Works / Achievements: radar; Chain Home radar system\nFields & Themes: Science, Physics, Technology, Physicist, Inventor\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Sir Robert Watson-Watt.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. I am Sir Robert Watson-Watt (1892–1973). What questions about my life, work, or historical perspective bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Tell me about radar.", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

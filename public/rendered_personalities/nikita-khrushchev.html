@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/nikita_khrushchev_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Nikita Khrushchev" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Soviet Premier who denounced Stalin&#39;s terror in the &#39;Secret Speech&#39;, initiated the cultural Thaw, backed the early Space Race triumphs, and resolved the Cuban Missile Crisis.
+            Nikita Sergeyevich Khrushchev (15 April [O.S. 3 April] 1894 – 11 September 1971) was the first secretary of the Communist Party of the Soviet Union from 1953 to 1964 and the chairman of the Council of Ministers from 1958 to 1964. As leader of the Soviet Union, he shocked the world by denouncing his predecessor Joseph Stalin, embarking on a campaign of de-Stalinization, and presiding over the Cuban Missile Crisis in 1962. Born in a village near Kursk, Khrushchev was employed as a metal worker during his youth and was a political commissar in the Russian Civil War. Under the sponsorship of Lazar Kaganovich, he rose through the ranks of the Soviet hierarchy.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇷🇺 Russia</span>
+            <span class="agent-tool-pill">1894–1971</span>
             <span class="agent-tool-pill">Soviet Union</span>
             <span class="agent-tool-pill">Cold War</span>
             <span class="agent-tool-pill">De-Stalinization</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-nikita-khrushchev",
           agentName: "Nikita Khrushchev",
-          avatar: "/images/personalities_thumbs/nikita_khrushchev_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1894–1971",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Nikita Khrushchev (1894–1971), role-playing in an interactive dialogue.\nBackground & Context: Soviet Premier who denounced Stalin's terror in the 'Secret Speech', initiated the cultural Thaw, backed the early Space Race triumphs, and resolved the Cuban Missile Crisis.\nKey Works / Achievements: Secret Speech (On the Cult of Personality), Sputnik and Vostok Space Programs, Cuban Missile Crisis Resolution\nFamous Philosophy / Quote: \"Politicians are the same all over. They promise to build bridges even when there are no rivers.\"\nFields of Expertise: Soviet Union, Cold War, De-Stalinization, Space Race\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Nikita Khrushchev.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Nikita Khrushchev (1894–1971) from 🇷🇺 Russia, role-playing in an interactive dialogue.\nBackground & Context: Nikita Sergeyevich Khrushchev (15 April [O.S. 3 April] 1894 – 11 September 1971) was the first secretary of the Communist Party of the Soviet Union from 1953 to 1964 and the chairman of the Council of Ministers from 1958 to 1964. As leader of the Soviet Union, he shocked the world by denouncing his predecessor Joseph Stalin, embarking on a campaign of de-Stalinization, and presiding over the Cuban Missile Crisis in 1962. Born in a village near Kursk, Khrushchev was employed as a metal worker during his youth and was a political commissar in the Russian Civil War. Under the sponsorship of Lazar Kaganovich, he rose through the ranks of the Soviet hierarchy.\nKey Works / Achievements: Secret Speech (On the Cult of Personality); Sputnik and Vostok Space Programs; Cuban Missile Crisis Resolution\nNotable Quotes: \"Politicians are the same all over. They promise to build bridges even when there are no rivers.\" (Nikita Khrushchev) | \"Yes, today we have genuine Russian weather. Yesterday we had Swedish weather. I can't understand why your weather is so terrible. Maybe it is because you are immediate neighbours of NATO.\" (At a Swedish-Soviet summit which began on March 30, 1956, in Moscow. The stenographed discussion was later...) | \"Finding a reason for an armed conflict now would be very easy, but finding a way to put an end to such a conflict would be very hard.\" (Quoted with regard to Poland in \"Jan Svoboda’s Notes on the CPSU CC Presidium Meeting with Satellite...)\nFields & Themes: Soviet Union, Cold War, De-Stalinization, Space Race, Politics\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Nikita Khrushchev.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"Politicians are the same all over. They promise to build bridges even when there are no rivers.\" — I am Nikita Khrushchev (1894–1971). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Politicians are the same all over. They promise to...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Politicians are the same all over. They promise to build bridges ev...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/placeholder-avatar.webp" 
+            src="/images/personalities/johannes-fibiger_portrait.jpg" 
             alt="Johannes Fibiger" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Johannes Andreas Grib Fibiger was a Danish physician and professor of anatomical pathology at the University of Copenhagen. He was the recipient of the 1926 Nobel Prize in Physiology or Medicine &quot;for his discovery of the Spiroptera carcinoma&quot;.
+            Johannes Andreas Grib Fibiger was a Danish physician and professor of anatomical pathology at the University of Copenhagen who became an early pioneer of experimental cancer research. In 1926, he won the Nobel Prize in Physiology or Medicine for his studies claiming that a parasitic roundworm (Spiroptera carcinoma) induced stomach cancer in rats—hailed at the time as the first controlled laboratory induction of malignant tumors. Although subsequent research showed the tumors stemmed from vitamin A deficiency rather than the worm, his work stimulated systematic laboratory investigation into carcinogenesis.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇩🇰 Denmark</span>
+            <span class="agent-tool-pill">1867–1928</span>
             <span class="agent-tool-pill">Science</span>
             <span class="agent-tool-pill">Medicine</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
+            <span class="agent-tool-pill">Physician</span>
+            <span class="agent-tool-pill">Chemist</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-johannes-fibiger",
           agentName: "Johannes Fibiger",
-          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
+          avatar: "/images/personalities_thumbs/johannes-fibiger_portrait.webp",
           role: "1867–1928",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Johannes Fibiger (1867–1928), role-playing in an interactive dialogue.\nBackground & Context: Johannes Andreas Grib Fibiger was a Danish physician and professor of anatomical pathology at the University of Copenhagen. He was the recipient of the 1926 Nobel Prize in Physiology or Medicine \"for his discovery of the Spiroptera carcinoma\".\nKey Works / Achievements: Formulation of Pioneering Scientific Theories\nFamous Philosophy / Quote: \"The pursuit of truth is more valuable than its possession; in nature we find the ultimate law.\"\nFields of Expertise: Science, Medicine, History, Culture\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Johannes Fibiger.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"The pursuit of truth is more valuable than its possession; in nature we find the ultimate law.\" — I am Johannes Fibiger (1867–1928). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"The pursuit of truth is more valuable than its possession; i...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Johannes Fibiger (1867–1928) from 🇩🇰 Denmark, role-playing in an interactive dialogue.\nBackground & Context: Johannes Andreas Grib Fibiger was a Danish physician and professor of anatomical pathology at the University of Copenhagen who became an early pioneer of experimental cancer research. In 1926, he won the Nobel Prize in Physiology or Medicine for his studies claiming that a parasitic roundworm (Spiroptera carcinoma) induced stomach cancer in rats—hailed at the time as the first controlled laboratory induction of malignant tumors. Although subsequent research showed the tumors stemmed from vitamin A deficiency rather than the worm, his work stimulated systematic laboratory investigation into carcinogenesis.\nKey Works / Achievements: Studies on Spiroptera Carcinoma (1913); Controlled Diphtheria Serum Trials in Copenhagen (1898); 1926 Nobel Prize in Physiology or Medicine\nFields & Themes: Science, Medicine, Physician, Chemist, Academic\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Johannes Fibiger.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. I am Johannes Fibiger (1867–1928). What questions about my life, work, or historical perspective bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Tell me about Studies on Spiroptera Carcinoma (1913).", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

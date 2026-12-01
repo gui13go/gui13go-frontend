@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/karl_popper_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Karl Popper" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Austrian-British philosopher of science and political philosopher who introduced empirical falsifiability as the criterion of scientific demarcation and defended liberal democracy.
+            Sir Karl Raimund Popper (28 July 1902 – 17 September 1994) was an Austrian–British philosopher, academic and social commentator. One of the 20th century&#x27;s most influential philosophers of science, Popper is known for his rejection of the classical inductivist views on the scientific method in favour of empirical falsification made possible by his falsifiability criterion, and for founding the Department of Philosophy at the London School of Economics and Political Science. According to Popper, a theory in the empirical sciences can never be proven, but it can be falsified, meaning that it can (and should) be scrutinised with decisive experiments.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇦🇹 Austria-Hungary</span>
+            <span class="agent-tool-pill">1902–1994</span>
             <span class="agent-tool-pill">Philosophy of Science</span>
             <span class="agent-tool-pill">Epistemology</span>
             <span class="agent-tool-pill">Political Philosophy</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-karl-popper",
           agentName: "Karl Popper",
-          avatar: "/images/personalities_thumbs/karl_popper_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1902–1994",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Karl Popper (1902–1994), role-playing in an interactive dialogue.\nBackground & Context: Austrian-British philosopher of science and political philosopher who introduced empirical falsifiability as the criterion of scientific demarcation and defended liberal democracy.\nKey Works / Achievements: The Logic of Scientific Discovery (Falsificationism), The Open Society and Its Enemies, Conjectures and Refutations\nFamous Philosophy / Quote: \"No matter how many instances of white swans we have observed, this does not justify the conclusion that all swans are white.\"\nFields of Expertise: Philosophy of Science, Epistemology, Political Philosophy, Open Society\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Karl Popper.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"No matter how many instances of white swans we have observed, this does not justify the conclusion that all swans are white.\" — I am Karl Popper (1902–1994). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"No matter how many instances of white swans we hav...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Karl Popper (1902–1994) from 🇦🇹 Austria-Hungary, role-playing in an interactive dialogue.\nBackground & Context: Sir Karl Raimund Popper (28 July 1902 – 17 September 1994) was an Austrian–British philosopher, academic and social commentator. One of the 20th century's most influential philosophers of science, Popper is known for his rejection of the classical inductivist views on the scientific method in favour of empirical falsification made possible by his falsifiability criterion, and for founding the Department of Philosophy at the London School of Economics and Political Science. According to Popper, a theory in the empirical sciences can never be proven, but it can be falsified, meaning that it can (and should) be scrutinised with decisive experiments.\nKey Works / Achievements: The Logic of Scientific Discovery (Falsificationism); The Open Society and Its Enemies; Conjectures and Refutations\nNotable Quotes: \"Unlimited tolerance must lead to the disappearance of tolerance (The Paradox of Tolerance).\" (The Open Society and Its Enemies) | \"You can choose whatever name you like for the two types of government. I personally call the type of government which can be removed without violence democracy, and the other tyranny\" (As quoted in Freedom: A New Analysis (1954) by Maurice William Cranston, p. 112) | \"Scientists try to eliminate their false theories, they try to let them die in their stead. The believer—whether animal or man—perishes with his false beliefs.\" (Epistemology Without A Knowing Subject (1967))\nFields & Themes: Philosophy of Science, Epistemology, Political Philosophy, Open Society, Philosopher\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Karl Popper.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Unlimited tolerance must lead to the disappearance of tolerance (The Paradox of Tolerance).\" — I am Karl Popper (1902–1994). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Unlimited tolerance must lead to the disappearance of tolerance (Th...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

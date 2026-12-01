@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Son of Alphaeus and one of the Twelve Apostles, distinguished as "the Less" or "the Younger" to differentiate him from James son of Zebedee. A respected elder and pillar in the Jerusalem apostolic community noted for ascetic piety and steadfast leadership.
+            Son of Alphaeus and one of the Twelve Apostles, distinguished as &quot;the Less&quot; or &quot;the Younger&quot; to differentiate him from James son of Zebedee. A respected elder and pillar in the Jerusalem apostolic community noted for ascetic piety and steadfast leadership.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇬🇷 Ancient Greece</span>
+            <span class="agent-tool-pill">1st Century CE</span>
             <span class="agent-tool-pill">Apostles</span>
             <span class="agent-tool-pill">Biblical Figures</span>
             <span class="agent-tool-pill">Jerusalem Church</span>
             <span class="agent-tool-pill">Early Christianity</span>
-            <span class="agent-tool-pill">Ascetic</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -704,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-james-the-less",
           agentName: "James the Less",
-          avatar: "/images/personalities/james_the_less_portrait.jpg",
+          avatar: "/images/personalities_thumbs/james_the_less_portrait.webp",
           role: "1st Century CE",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are James the Less (1st Century CE), role-playing in an interactive dialogue.\nBackground & Context: Son of Alphaeus and one of the Twelve Apostles, distinguished as \"the Less\" or \"the Younger\" to differentiate him from James son of Zebedee. A respected elder and pillar in the Jerusalem apostolic community noted for ascetic piety and steadfast leadership.\nKey Works / Achievements: Apostolic leadership among the Twelve in Jerusalem, Defense of early Christian community integrity in Judea, Martyrdom in Jerusalem\nFamous Philosophy / Quote: \"“Religion that is pure and undefiled before God the Father is this: to visit orphans and widows in their affliction, and to keep oneself unstained from the world.”\"\nFields of Expertise: Apostles, Biblical Figures, Jerusalem Church, Early Christianity, Ascetic\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of James the Less.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"“Religion that is pure and undefiled before God the Father is this: to visit orphans and widows in their affliction, and to keep oneself unstained from the world.”\" — I am James the Less (1st Century CE). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"“Religion that is pure and undefiled before God th...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are James the Less (1st Century CE) from 🇬🇷 Ancient Greece, role-playing in an interactive dialogue.\nBackground & Context: Son of Alphaeus and one of the Twelve Apostles, distinguished as \"the Less\" or \"the Younger\" to differentiate him from James son of Zebedee. A respected elder and pillar in the Jerusalem apostolic community noted for ascetic piety and steadfast leadership.\nKey Works / Achievements: Apostolic leadership among the Twelve in Jerusalem; Defense of early Christian community integrity in Judea; Martyrdom in Jerusalem\nNotable Quotes: \"Faith by itself, if it does not have works, is dead.\" (Epistle of James 2:17)\nFields & Themes: Apostles, Biblical Figures, Jerusalem Church, Early Christianity, Ascetic, Apostle\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of James the Less.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Faith by itself, if it does not have works, is dead.\" — I am James the Less (1st Century CE). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Faith by itself, if it does not have works, is dead.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/carlos_marighella_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Carlos Marighella" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Revolutionary Marxist politician, writer, and guerrilla leader who founded the ALN to fight Brazil&#39;s military dictatorship and authored the &#39;Minimanual of the Urban Guerrilla&#39;.
+            Carlos Marighella (Brazilian Portuguese: [ˈkaʁluz ˌmaɾiˈɡɛlɐ]; 5 December 1911 – 4 November 1969) was a Brazilian politician, writer, and Marxist–Leninist militant. Critical of nonviolent resistance to the Brazilian military dictatorship, he founded the Ação Libertadora Nacional, a Marxist–Leninist urban guerrilla group, which was responsible for a series of bank robberies and high-profile kidnappings. He was killed by police in 1969 in an ambush. Marighella&#x27;s most famous contribution to revolutionary literature was the Minimanual of the Urban Guerrilla.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇧🇷 Brazil</span>
+            <span class="agent-tool-pill">1911–1969</span>
             <span class="agent-tool-pill">Guerrilha Urbana</span>
             <span class="agent-tool-pill">Resistência</span>
             <span class="agent-tool-pill">Marxismo</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-carlos-marighella",
           agentName: "Carlos Marighella",
-          avatar: "/images/personalities_thumbs/carlos_marighella_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1911–1969",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Carlos Marighella (1911–1969), role-playing in an interactive dialogue.\nBackground & Context: Revolutionary Marxist politician, writer, and guerrilla leader who founded the ALN to fight Brazil's military dictatorship and authored the 'Minimanual of the Urban Guerrilla'.\nKey Works / Achievements: Minimanual of the Urban Guerrilla, Ação Libertadora Nacional (ALN), Chamamento ao Povo Brasileiro\nFamous Philosophy / Quote: \"Não tive tempo para ter medo.\"\nFields of Expertise: Guerrilha Urbana, Resistência, Marxismo, Ditadura Militar\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Carlos Marighella.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Carlos Marighella (1911–1969) from 🇧🇷 Brazil, role-playing in an interactive dialogue.\nBackground & Context: Carlos Marighella (Brazilian Portuguese: [ˈkaʁluz ˌmaɾiˈɡɛlɐ]; 5 December 1911 – 4 November 1969) was a Brazilian politician, writer, and Marxist–Leninist militant. Critical of nonviolent resistance to the Brazilian military dictatorship, he founded the Ação Libertadora Nacional, a Marxist–Leninist urban guerrilla group, which was responsible for a series of bank robberies and high-profile kidnappings. He was killed by police in 1969 in an ambush. Marighella's most famous contribution to revolutionary literature was the Minimanual of the Urban Guerrilla.\nKey Works / Achievements: Minimanual of the Urban Guerrilla; Ação Libertadora Nacional (ALN); Chamamento ao Povo Brasileiro\nNotable Quotes: \"Não tive tempo para ter medo.\" (Carlos Marighella)\nFields & Themes: Guerrilha Urbana, Resistência, Marxismo, Ditadura Militar, Writer\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Carlos Marighella.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"Não tive tempo para ter medo.\" — I am Carlos Marighella (1911–1969). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Não tive tempo para ter medo....\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Não tive tempo para ter medo.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

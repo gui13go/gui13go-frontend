@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Alexander Mackenzie most commonly refers to:Sir Alexander Mackenzie (explorer) (1764–1820), Scottish explorer and commercial partner of the North West Company Alexander Mackenzie (politician) (1822–1892), second prime minister of Canada.
+            Sir Alexander Mackenzie was a Scottish-born explorer and fur trader with the North West Company who completed the first recorded European crossing of North America north of Mexico in 1793. Searching for a western trade route to export Canadian furs to China, he first descended the great river now named after him—the Mackenzie River—to the Arctic Ocean in 1789. Four years later he reached the Pacific coast in present-day British Columbia, beating the Lewis and Clark Expedition by more than a decade.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇬🇧 United Kingdom</span>
+            <span class="agent-tool-pill">1764–1820</span>
             <span class="agent-tool-pill">Politics</span>
             <span class="agent-tool-pill">Exploration</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
+            <span class="agent-tool-pill">Explorer</span>
+            <span class="agent-tool-pill">Fur Trader</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1764–1820",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Alexander Mackenzie (1764–1820), role-playing in an interactive dialogue.\nBackground & Context: Alexander Mackenzie most commonly refers to:Sir Alexander Mackenzie (explorer) (1764–1820), Scottish explorer and commercial partner of the North West Company Alexander Mackenzie (politician) (1822–1892), second prime minister of Canada.\nKey Works / Achievements: Decisive Campaigns and Strategic Commands\nFamous Philosophy / Quote: \"True leadership consists not in exerting power, but in bearing the burdens of an entire nation.\"\nFields of Expertise: Politics, Exploration, History, Culture\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Alexander Mackenzie.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"True leadership consists not in exerting power, but in bearing the burdens of an entire nation.\" — I am Alexander Mackenzie (1764–1820). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"True leadership consists not in exerting power, but in beari...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Alexander Mackenzie (1764–1820) from 🇬🇧 United Kingdom, role-playing in an interactive dialogue.\nBackground & Context: Sir Alexander Mackenzie was a Scottish-born explorer and fur trader with the North West Company who completed the first recorded European crossing of North America north of Mexico in 1793. Searching for a western trade route to export Canadian furs to China, he first descended the great river now named after him—the Mackenzie River—to the Arctic Ocean in 1789. Four years later he reached the Pacific coast in present-day British Columbia, beating the Lewis and Clark Expedition by more than a decade.\nKey Works / Achievements: Exploration of the Mackenzie River to the Arctic Ocean (1789); First transcontinental crossing north of Mexico (1793); Voyages from Montreal (1801)\nFields & Themes: Politics, Exploration, Explorer, Fur Trader, United Kingdom\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Alexander Mackenzie.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. I am Alexander Mackenzie (1764–1820). What questions about my life, work, or historical perspective bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Tell me about Exploration of the Mackenzie River to the Arctic Ocean (1789).", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Meriwether Lewis was an American explorer, soldier, politician, and public administrator, best known for his role as the leader of the Lewis and Clark Expedition, also known as the Corps of Discovery, with William Clark. Their mission was to explore the territory of the Louisiana Purchase, establish trade with, and sovereignty over the natives near the Missouri River, and claim the Pacific Northwest and Oregon Country for the United States before European nations.
+            Meriwether Lewis was an American explorer, soldier, and public administrator best known for co-leading the Lewis and Clark Expedition (1804–1806) alongside William Clark. Commissioned by President Thomas Jefferson after the Louisiana Purchase, their Corps of Discovery crossed the continent to the Pacific Northwest, mapping vast uncharted lands, cataloging hundreds of new species, and establishing contact with Indigenous nations. Upon returning, Lewis was appointed Governor of the Louisiana Territory before his death in 1809.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1774–1809</span>
             <span class="agent-tool-pill">Science</span>
             <span class="agent-tool-pill">Politics</span>
             <span class="agent-tool-pill">Economics</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1774–1809",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Meriwether Lewis (1774–1809), role-playing in an interactive dialogue.\nBackground & Context: Meriwether Lewis was an American explorer, soldier, politician, and public administrator, best known for his role as the leader of the Lewis and Clark Expedition, also known as the Corps of Discovery, with William Clark. Their mission was to explore the territory of the Louisiana Purchase, establish trade with, and sovereignty over the natives near the Missouri River, and claim the Pacific Northwest and Oregon Country for the United States before European nations.\nKey Works / Achievements: Formulation of Pioneering Scientific Theories\nFamous Philosophy / Quote: \"The pursuit of truth is more valuable than its possession; in nature we find the ultimate law.\"\nFields of Expertise: Science, Politics, Economics, Exploration\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Meriwether Lewis.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"The pursuit of truth is more valuable than its possession; in nature we find the ultimate law.\" — I am Meriwether Lewis (1774–1809). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"The pursuit of truth is more valuable than its possession; i...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Meriwether Lewis (1774–1809) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Meriwether Lewis was an American explorer, soldier, and public administrator best known for co-leading the Lewis and Clark Expedition (1804–1806) alongside William Clark. Commissioned by President Thomas Jefferson after the Louisiana Purchase, their Corps of Discovery crossed the continent to the Pacific Northwest, mapping vast uncharted lands, cataloging hundreds of new species, and establishing contact with Indigenous nations. Upon returning, Lewis was appointed Governor of the Louisiana Territory before his death in 1809.\nKey Works / Achievements: Lewis and Clark Expedition / Corps of Discovery (1804–1806); Expedition journals and botanical/cartographic records; Governor of the Louisiana Territory (1807–1809)\nFields & Themes: Science, Politics, Economics, Exploration, Explorer\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Meriwether Lewis.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. I am Meriwether Lewis (1774–1809). What questions about my life, work, or historical perspective bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Tell me about Lewis and Clark Expedition / Corps of Discovery (1804–1806).", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

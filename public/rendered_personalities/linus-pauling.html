@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -599,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/placeholder-avatar.webp" 
+            src="/images/personalities/linus_pauling_portrait.png" 
             alt="Linus Pauling" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            American chemist, biochemist, and peace activist who pioneered quantum chemistry and orbital hybridization; the only person in history to win two unshared Nobel Prizes (Chemistry 1954 and Peace 1962).
+            Linus Carl Pauling (PAW-ling; February 28, 1901 – August 19, 1994) was an American chemist and peace activist. He published more than 1,200 papers and books, of which about 850 dealt with scientific topics. Scientific American called him one of the 20 greatest scientists of all time. For his scientific work, Pauling was awarded the Nobel Prize in Chemistry in 1954.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1901–1994</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Chemistry</span>
             <span class="agent-tool-pill">Peace</span>
             <span class="agent-tool-pill">Quantum Chemistry</span>
-            <span class="agent-tool-pill">Double Laureate</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -704,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-linus-pauling",
           agentName: "Linus Pauling",
-          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
+          avatar: "/images/personalities_thumbs/linus_pauling_portrait.webp",
           role: "1901–1994",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Linus Pauling (1901–1994), role-playing in an interactive dialogue.\nBackground & Context: American chemist, biochemist, and peace activist who pioneered quantum chemistry and orbital hybridization; the only person in history to win two unshared Nobel Prizes (Chemistry 1954 and Peace 1962).\nKey Works / Achievements: The Nature of the Chemical Bond (1939), Discovery of the Alpha-Helix Protein Structure, 11,000-Scientist Petition for the 1963 Nuclear Test Ban Treaty\nFamous Philosophy / Quote: \"The best way to have a good idea is to have a lot of ideas, and throw away the bad ones.\"\nFields of Expertise: Nobel Prize, Chemistry, Peace, Quantum Chemistry, Double Laureate, Disarmament\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Linus Pauling.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Linus Pauling (1901–1994) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Linus Carl Pauling (PAW-ling; February 28, 1901 – August 19, 1994) was an American chemist and peace activist. He published more than 1,200 papers and books, of which about 850 dealt with scientific topics. Scientific American called him one of the 20 greatest scientists of all time. For his scientific work, Pauling was awarded the Nobel Prize in Chemistry in 1954.\nKey Works / Achievements: The Nature of the Chemical Bond (1939); Discovery of the Alpha-Helix Protein Structure; 11,000-Scientist Petition for the 1963 Nuclear Test Ban Treaty\nNotable Quotes: \"The best way to have a good idea is to have a lot of ideas, and throw away the bad ones.\" (Address to Students (1970)) | \"A substance showing resonance between two or more valence-bond structures does not contain molecules with the configurations and properties usually associated with these structures.\" (The Nature of Chemical Bond (1939), Ch 14. A Summarizing Discussion of Resonance and Its Significance for...) | \"Debating Edward Teller, in The Nuclear Bomb Tests...Is Fallout Overrated? : Fallout and Disarmament KQED-TV, San Francisco (20 February 1958).\" (1940s-1970s)\nFields & Themes: Nobel Prize, Chemistry, Peace, Quantum Chemistry, Double Laureate, Disarmament\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Linus Pauling.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"The best way to have a good idea is to have a lot of ideas, and throw away the bad ones.\" — I am Linus Pauling (1901–1994). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"The best way to have a good idea is to have a lot ...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"The best way to have a good idea is to have a lot of ideas, and thr...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

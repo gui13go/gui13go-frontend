@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            John Fitzgerald Kennedy, also known as JFK, was the 35th president of the United States, serving from 1961 until his assassination in 1963. A member of the Democratic Party, he represented Massachusetts in both houses of the U.S.
+            John Fitzgerald Kennedy served as the 35th President of the United States from 1961 until his assassination in Dallas in November 1963. Guiding the nation through the height of the Cold War, he navigated the Cuban Missile Crisis, established the Peace Corps, signed the Partial Nuclear Test Ban Treaty, championed the Apollo lunar landing program, and advanced landmark civil rights legislation.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1917–1963</span>
             <span class="agent-tool-pill">Politics</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
-            <span class="agent-tool-pill">Biography</span>
+            <span class="agent-tool-pill">Journalist</span>
+            <span class="agent-tool-pill">Statesperson</span>
+            <span class="agent-tool-pill">Writer</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-john-f-kennedy",
           agentName: "John F. Kennedy",
-          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
-          role: "1961–1963",
+          avatar: "/images/personalities_thumbs/john_f_kennedy_portrait.webp",
+          role: "1917–1963",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are John F. Kennedy (1961–1963), role-playing in an interactive dialogue.\nBackground & Context: John Fitzgerald Kennedy, also known as JFK, was the 35th president of the United States, serving from 1961 until his assassination in 1963. A member of the Democratic Party, he represented Massachusetts in both houses of the U.S.\nKey Works / Achievements: Decisive Campaigns and Strategic Commands\nFamous Philosophy / Quote: \"True leadership consists not in exerting power, but in bearing the burdens of an entire nation.\"\nFields of Expertise: Politics, History, Culture, Biography\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of John F. Kennedy.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"True leadership consists not in exerting power, but in bearing the burdens of an entire nation.\" — I am John F. Kennedy (1961–1963). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"True leadership consists not in exerting power, but in beari...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are John F. Kennedy (1917–1963) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: John Fitzgerald Kennedy served as the 35th President of the United States from 1961 until his assassination in Dallas in November 1963. Guiding the nation through the height of the Cold War, he navigated the Cuban Missile Crisis, established the Peace Corps, signed the Partial Nuclear Test Ban Treaty, championed the Apollo lunar landing program, and advanced landmark civil rights legislation.\nKey Works / Achievements: We choose to go to the Moon; Ich bin ein Berliner; Profiles in Courage\nNotable Quotes: \"War will exist until that distant day when the conscientious objector enjoys the same reputation and prestige that the warrior does today.\" (Undated Letter to a Navy friend; also mentioned by William Safire in his \"On Language\" article \"Warrior\"...) | \"NAURO NATIVE KNOWS POSIT HE CAN PILOT 11 ALIVE NEED SMALL BOAT KENNEDY\" (Message carved into a coconut after the wreck of PT-109 (6 August 1943). This has often been misquoted as...) | \"Where in the hell have you guys been? I've been at this bus stop for a whole week now.\" (Kennedy upon being rescued.)\nFields & Themes: Politics, Journalist, Statesperson, Writer, Naval Officer\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of John F. Kennedy.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"War will exist until that distant day when the conscientious objector enjoys the same reputation and prestige that the warrior does today.\" — I am John F. Kennedy (1917–1963). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"War will exist until that distant day when the conscientious object...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

@@ -118,6 +118,29 @@ const ALIASES = {
   'jack-the-hacker': 'j4ck3s0n-the-hacker',
   'jack': 'j4ck3s0n-the-hacker',
   'j4ck': 'j4ck3s0n-the-hacker',
+  // Merged duplicate personality slugs
+  'siddhartha-gautama': 'gautama-buddha',
+  'st-augustine': 'augustine-of-hippo',
+  'jalal-ad-din-ar-rumi': 'rumi-jalal-al-din-rumi',
+  'rumi': 'rumi-jalal-al-din-rumi',
+  'ibn-battutah': 'ibn-battuta',
+  'chu-yuan-chang': 'zhu-yuanzhang-hongwu-emperor',
+  'tamerlane': 'timur-tamerlane',
+  'christine-de-pisan': 'christine-de-pizan',
+  'henry-the-navigator': 'infante-dom-henrique-henry-the-navigator',
+  'saint-teresa-of-avila': 'teresa-of-avila',
+  'toussaint-louvreture': 'toussaint-louverture',
+  'w-e-b-dubois': 'william-edward-burghardt-du-bois',
+  'khalil-gibran': 'kahlil-gibran',
+  't-s-elliot': 't-s-eliot',
+  'ludwig-wittenstein': 'ludwig-wittgenstein',
+  'sergey-korolyov': 'sergei-korolev',
+  'eva-peron-evita': 'eva-peron',
+  'ernesto-che-guevera': 'che-guevara',
+  'pele': 'pele-edson-arantes-do-nascimento',
+  'stephen-wozniak': 'steve-wozniak',
+  'mary-stuart': 'mary-queen-of-scots',
+  'saint-john-the-baptist': 'john-the-baptist',
 }
 
 function escapeHtml(str) {
@@ -491,6 +514,7 @@ export async function prerenderAll() {
       { prefix: '/geolayers/', dir: 'rendered_geolayers' },
       { prefix: '/blogs/', dir: 'rendered_blogs' },
       { prefix: '/gallery/timelines/', dir: 'rendered_timelines' },
+      { prefix: '/gallery/personalities/', dir: 'rendered_personalities' },
       { prefix: '/agents/', dir: 'rendered_agents' },
     ]
     for (const { prefix, dir } of candidateSections) {

@@ -591,14 +591,14 @@
         <a href="/">Home</a> <span>/</span> 
         <a href="/gallery/">Gallery</a> <span>/</span> 
         <a href="/gallery/personalities/">Personalities</a> <span>/</span> 
-        <span>Henry Vii of England</span>
+        <span>Henry VII of England</span>
       </div>
 
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
             src="/images/personalities_thumbs/placeholder-avatar.webp" 
-            alt="Henry Vii of England" 
+            alt="Henry VII of England" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
             onerror="this.onerror=null;this.src='/images/personalities_thumbs/placeholder-avatar.webp';"
@@ -608,7 +608,7 @@
         
         <div class="agent-profile-info">
           <div class="agent-profile-title-row">
-            <h1 class="agent-chat-name">Henry Vii of England</h1>
+            <h1 class="agent-chat-name">Henry VII of England</h1>
             <span class="agent-status-badge">
               <span class="agent-status-dot"></span>
               <span id="agentConnectionStatus">Operational</span>
@@ -618,10 +618,12 @@
             Henry VII, also known as Henry Tudor, was King of England and Lord of Ireland from his seizure of the crown on 22 August 1485 until his death in 1509. He was the first monarch of the House of Tudor.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🏴󠁧󠁢󠁥󠁮󠁧󠁿 England</span>
+            <span class="agent-tool-pill">1457–1509</span>
             <span class="agent-tool-pill">Monarchy</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
-            <span class="agent-tool-pill">Biography</span>
+            <span class="agent-tool-pill">Monarch</span>
+            <span class="agent-tool-pill">Royalty</span>
+            <span class="agent-tool-pill">England</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -671,9 +673,9 @@
           <textarea 
             id="chatUserInput" 
             class="agent-textarea" 
-            placeholder="Ask Henry Vii of England about their ideas, philosophy, or historical perspective..." 
+            placeholder="Ask Henry VII of England about their ideas, philosophy, or historical perspective..." 
             rows="1" 
-            aria-label="Your message to Henry Vii of England"
+            aria-label="Your message to Henry VII of England"
           ></textarea>
           <button type="submit" id="chatSendBtn" class="agent-send-btn" aria-label="Send Message" title="Send (Enter)">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
@@ -700,14 +702,14 @@
 
         window.initAgentChat({
           agentId: "personality-henry-vii-of-england",
-          agentName: "Henry Vii of England",
+          agentName: "Henry VII of England",
           avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
-          role: "1485–1509",
+          role: "1457–1509",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Henry Vii of England (1485–1509), role-playing in an interactive dialogue.\nBackground & Context: Henry VII, also known as Henry Tudor, was King of England and Lord of Ireland from his seizure of the crown on 22 August 1485 until his death in 1509. He was the first monarch of the House of Tudor.\nKey Works / Achievements: Decisive Campaigns and Strategic Commands\nFamous Philosophy / Quote: \"True leadership consists not in exerting power, but in bearing the burdens of an entire nation.\"\nFields of Expertise: Monarchy, History, Culture, Biography\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Henry Vii of England.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"True leadership consists not in exerting power, but in bearing the burdens of an entire nation.\" — I am Henry Vii of England (1485–1509). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"True leadership consists not in exerting power, but in beari...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Henry VII of England (1457–1509) from 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England, role-playing in an interactive dialogue.\nBackground & Context: Henry VII, also known as Henry Tudor, was King of England and Lord of Ireland from his seizure of the crown on 22 August 1485 until his death in 1509. He was the first monarch of the House of Tudor.\nKey Works / Achievements: Lancastrian cadet branch of the House of Plantagenet\nFields & Themes: Monarchy, Monarch, Royalty, England\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Henry VII of England.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. I am Henry VII of England (1457–1509). What questions about my life, work, or historical perspective bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Tell me about Lancastrian cadet branch of the House of Plantagenet.", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

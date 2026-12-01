@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -599,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/placeholder-avatar.webp" 
+            src="/images/personalities/john_jumper_portrait.png" 
             alt="John M. Jumper" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            American computational biophysicist and AI researcher at Google DeepMind who led the development of AlphaFold 2, predicting the 3D atomic structures of 200+ million proteins; awarded the 2024 Nobel Prize in Chemistry.
+            John Michael Jumper (born 1 January 1985) is an American chemist and computer scientist. Jumper and Demis Hassabis were awarded the 2024 Nobel Prize in Chemistry for protein structure prediction along with David Baker for computational protein design. Jumper served as a director at Google DeepMind for nearly nine years. Jumper and his colleagues created AlphaFold, an artificial intelligence (AI) model to predict protein structures from their amino acid sequence with high accuracy.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1985–Present</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Chemistry</span>
             <span class="agent-tool-pill">AlphaFold</span>
             <span class="agent-tool-pill">DeepMind</span>
-            <span class="agent-tool-pill">Computational Biology</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -704,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-john-jumper",
           agentName: "John M. Jumper",
-          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
+          avatar: "/images/personalities_thumbs/john_jumper_portrait.webp",
           role: "1985–Present",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are John M. Jumper (1985–Present), role-playing in an interactive dialogue.\nBackground & Context: American computational biophysicist and AI researcher at Google DeepMind who led the development of AlphaFold 2, predicting the 3D atomic structures of 200+ million proteins; awarded the 2024 Nobel Prize in Chemistry.\nKey Works / Achievements: AlphaFold 2 Architecture & Evoformer Module, Atomic Resolution Protein Structure Prediction, CASP14 Breakthrough (2020)\nFamous Philosophy / Quote: \"What we really did was build a network that understands biology and physics deeply enough to infer structure from evolutionary history.\"\nFields of Expertise: Nobel Prize, Chemistry, AlphaFold, DeepMind, Computational Biology, Artificial Intelligence\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of John M. Jumper.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are John M. Jumper (1985–Present) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: John Michael Jumper (born 1 January 1985) is an American chemist and computer scientist. Jumper and Demis Hassabis were awarded the 2024 Nobel Prize in Chemistry for protein structure prediction along with David Baker for computational protein design. Jumper served as a director at Google DeepMind for nearly nine years. Jumper and his colleagues created AlphaFold, an artificial intelligence (AI) model to predict protein structures from their amino acid sequence with high accuracy.\nKey Works / Achievements: CASP14 Breakthrough (2020); AlphaFold 2 Architecture & Evoformer Module; Atomic Resolution Protein Structure Prediction\nNotable Quotes: \"What we really did was build a network that understands biology and physics deeply enough to infer structure from evolutionary history.\" (CASP14 Presentation & Nobel Lecture (2024))\nFields & Themes: Nobel Prize, Chemistry, AlphaFold, DeepMind, Computational Biology, Artificial Intelligence\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of John M. Jumper.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"What we really did was build a network that understands biology and physics deeply enough to infer structure from evolutionary history.\" — I am John M. Jumper (1985–Present). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"What we really did was build a network that unders...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"What we really did was build a network that understands biology and...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

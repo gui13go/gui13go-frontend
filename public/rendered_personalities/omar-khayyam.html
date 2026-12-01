@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/omar_khayyam_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Omar Khayyam" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Persian polymath, mathematician, astronomer, and poet who solved cubic equations geometrically, reformed the Persian Jalali calendar, and composed the timeless Rubaiyat.
+            Omar Khayyam (1048–1131) was a Persian poet and polymath, known for his contributions to mathematics, astronomy, philosophy, and Persian literature. He was born in Nishapur, Iran and lived during the Seljuk era, around the time of the First Crusade. As a mathematician, Omar Khayyam was the first to provide a general solution for all third-degree polynomials by using the intersection of two conic sections, a method often later attributed to Descartes. Unlike Descartes, Khayyam performed these geometric calculations by selecting a unit length while strictly adhering to the rule of homogeneity.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇹🇷 Seljuk Empire</span>
+            <span class="agent-tool-pill">1048–1131</span>
             <span class="agent-tool-pill">Poetry</span>
             <span class="agent-tool-pill">Mathematics</span>
             <span class="agent-tool-pill">Astronomy</span>
             <span class="agent-tool-pill">Persia</span>
-            <span class="agent-tool-pill">Philosophy</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-omar-khayyam",
           agentName: "Omar Khayyam",
-          avatar: "/images/personalities_thumbs/omar_khayyam_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1048–1131",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Omar Khayyam (1048–1131), role-playing in an interactive dialogue.\nBackground & Context: Persian polymath, mathematician, astronomer, and poet who solved cubic equations geometrically, reformed the Persian Jalali calendar, and composed the timeless Rubaiyat.\nKey Works / Achievements: The Rubaiyat of Omar Khayyam, Treatise on Demonstration of Problems of Algebra, The Jalali Solar Calendar Reform (1079)\nFamous Philosophy / Quote: \"The Moving Finger writes; and, having writ, moves on: nor all thy Piety nor Wit shall lure it back to cancel half a Line.\"\nFields of Expertise: Poetry, Mathematics, Astronomy, Persia, Philosophy\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Omar Khayyam.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"The Moving Finger writes; and, having writ, moves on: nor all thy Piety nor Wit shall lure it back to cancel half a Line.\" — I am Omar Khayyam (1048–1131). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"The Moving Finger writes; and, having writ, moves ...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Omar Khayyam (1048–1131) from 🇹🇷 Seljuk Empire, role-playing in an interactive dialogue.\nBackground & Context: Omar Khayyam (1048–1131) was a Persian poet and polymath, known for his contributions to mathematics, astronomy, philosophy, and Persian literature. He was born in Nishapur, Iran and lived during the Seljuk era, around the time of the First Crusade. As a mathematician, Omar Khayyam was the first to provide a general solution for all third-degree polynomials by using the intersection of two conic sections, a method often later attributed to Descartes. Unlike Descartes, Khayyam performed these geometric calculations by selecting a unit length while strictly adhering to the rule of homogeneity.\nKey Works / Achievements: The Jalali Solar Calendar Reform (1079); The Rubaiyat of Omar Khayyam; Treatise on Demonstration of Problems of Algebra\nNotable Quotes: \"A Book of Verses underneath the Bough, a Jug of Wine, a Loaf of Bread—and Thou beside me singing in the Wilderness.\" (The Rubaiyat (FitzGerald translation)) | \"Be happy for this moment. This moment is your life.\" (Omar Khayyam) | \"Awake! for Morning in the Bowl of Night Has flung the Stone that puts the Stars to Flight: And Lo! the Hunter of the East has caught The Sultan's Turret in a Noose of Light.\" (FitzGerald, Rubáiyát of Omar Khayyám (1859, '68, '72, '79, '89), I (1859))\nFields & Themes: Poetry, Mathematics, Astronomy, Persia, Philosophy, Mathematician\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Omar Khayyam.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"A Book of Verses underneath the Bough, a Jug of Wine, a Loaf of Bread—and Thou beside me singing in the Wilderness.\" — I am Omar Khayyam (1048–1131). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"A Book of Verses underneath the Bough, a Jug of Wine, a Loaf of Bre...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

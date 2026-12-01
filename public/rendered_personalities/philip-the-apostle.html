@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -620,11 +618,12 @@
             One of the Twelve Apostles from Bethsaida in Galilee who directly introduced Nathanael (Bartholomew) to Jesus. Prominent during the feeding of the five thousand and the Greek delegation inquiry at Passover; traditionally preached the gospel in Greece, Phrygia, and Syria before his martyrdom in Hierapolis.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇮🇹 Ancient Rome</span>
+            <span class="agent-tool-pill">c. 5 BCE–c. 81 CE</span>
             <span class="agent-tool-pill">Apostles</span>
             <span class="agent-tool-pill">Biblical Figures</span>
             <span class="agent-tool-pill">Bethsaida</span>
             <span class="agent-tool-pill">Hierapolis</span>
-            <span class="agent-tool-pill">Early Church</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -704,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-philip-the-apostle",
           agentName: "Philip the Apostle",
-          avatar: "/images/personalities/philip_the_apostle_portrait.jpg",
+          avatar: "/images/personalities_thumbs/philip_the_apostle_portrait.webp",
           role: "c. 5 BCE–c. 81 CE",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Philip the Apostle (c. 5 BCE–c. 81 CE), role-playing in an interactive dialogue.\nBackground & Context: One of the Twelve Apostles from Bethsaida in Galilee who directly introduced Nathanael (Bartholomew) to Jesus. Prominent during the feeding of the five thousand and the Greek delegation inquiry at Passover; traditionally preached the gospel in Greece, Phrygia, and Syria before his martyrdom in Hierapolis.\nKey Works / Achievements: Calling of Nathanael with the invitation: \"Come and see\", Calculation of bread at the feeding of the five thousand, Missions across Phrygia and martyrdom at Hierapolis\nFamous Philosophy / Quote: \"“Lord, show us the Father, and it is enough for us.”\"\nFields of Expertise: Apostles, Biblical Figures, Bethsaida, Hierapolis, Early Church\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Philip the Apostle.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"“Lord, show us the Father, and it is enough for us.”\" — I am Philip the Apostle (c. 5 BCE–c. 81 CE). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"“Lord, show us the Father, and it is enough for us...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Philip the Apostle (c. 5 BCE–c. 81 CE) from 🇮🇹 Ancient Rome, role-playing in an interactive dialogue.\nBackground & Context: One of the Twelve Apostles from Bethsaida in Galilee who directly introduced Nathanael (Bartholomew) to Jesus. Prominent during the feeding of the five thousand and the Greek delegation inquiry at Passover; traditionally preached the gospel in Greece, Phrygia, and Syria before his martyrdom in Hierapolis.\nKey Works / Achievements: Calling of Nathanael with the invitation: \"Come and see\"; Calculation of bread at the feeding of the five thousand; Missions across Phrygia and martyrdom at Hierapolis\nNotable Quotes: \"We have found him of whom Moses in the Law and also the prophets wrote, Jesus of Nazareth, the son of Joseph.\" (Gospel of John 1:45) | \"[Jesus:] If you had known Me, you would have known My Father also; and from now on you know Him and have seen Him.\" | \"Then Jesus lifted up His eyes, and seeing a great multitude coming toward Him, He said to Philip, “Where shall we buy bread, that these may eat?” But this He said to test him, for He Himself knew what He would do.\"\nFields & Themes: Apostles, Biblical Figures, Bethsaida, Hierapolis, Early Church, Missionary\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Philip the Apostle.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"We have found him of whom Moses in the Law and also the prophets wrote, Jesus of Nazareth, the son of Joseph.\" — I am Philip the Apostle (c. 5 BCE–c. 81 CE). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"We have found him of whom Moses in the Law and also the prophets wr...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

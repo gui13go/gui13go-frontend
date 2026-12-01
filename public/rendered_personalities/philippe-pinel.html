@@ -618,10 +618,12 @@
             Philippe Pinel was a French physician, precursor of psychiatry and incidentally a zoologist. He was instrumental in the development of a more humane psychological approach to the custody and care of psychiatric patients, referred to today as moral therapy.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇫🇷 France</span>
+            <span class="agent-tool-pill">1745–1826</span>
             <span class="agent-tool-pill">Biology</span>
             <span class="agent-tool-pill">Medicine</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
+            <span class="agent-tool-pill">Psychiatrist</span>
+            <span class="agent-tool-pill">Physician</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1745–1826",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Philippe Pinel (1745–1826), role-playing in an interactive dialogue.\nBackground & Context: Philippe Pinel was a French physician, precursor of psychiatry and incidentally a zoologist. He was instrumental in the development of a more humane psychological approach to the custody and care of psychiatric patients, referred to today as moral therapy.\nKey Works / Achievements: the father of modern psychiatry\nFamous Philosophy / Quote: \"A life devoted to duty and wisdom leaves a light that darkness cannot extinguish.\"\nFields of Expertise: Biology, Medicine, History, Culture\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Philippe Pinel.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"A life devoted to duty and wisdom leaves a light that darkness cannot extinguish.\" — I am Philippe Pinel (1745–1826). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"A life devoted to duty and wisdom leaves a light that darkne...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Philippe Pinel (1745–1826) from 🇫🇷 France, role-playing in an interactive dialogue.\nBackground & Context: Philippe Pinel was a French physician, precursor of psychiatry and incidentally a zoologist. He was instrumental in the development of a more humane psychological approach to the custody and care of psychiatric patients, referred to today as moral therapy.\nKey Works / Achievements: the father of modern psychiatry\nFields & Themes: Biology, Medicine, Psychiatrist, Physician, Zoologist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Philippe Pinel.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. I am Philippe Pinel (1745–1826). What questions about my life, work, or historical perspective bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Tell me about the father of modern psychiatry.", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

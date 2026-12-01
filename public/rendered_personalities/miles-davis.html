@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/miles_davis_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Miles Davis" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            American jazz trumpeter, bandleader, and composer who spearheaded nearly every major postwar jazz innovation, including cool jazz, hard bop, modal jazz, and jazz fusion.
+            Miles Dewey Davis III (May 26, 1926 – September 28, 1991) was an American trumpeter, bandleader, composer, and painter. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music. In a career spanning nearly five decades, Davis was at the forefront of several major stylistic developments in jazz, including bebop, cool jazz, hard bop, third stream, modal jazz, avant-garde jazz and jazz fusion. His legacy extends into rock, funk, classical and hip-hop. Born into an affluent family in Alton, Illinois, and raised in East St. Louis, Davis started on the trumpet in his early teens.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1926–1991</span>
             <span class="agent-tool-pill">Music</span>
             <span class="agent-tool-pill">Jazz</span>
             <span class="agent-tool-pill">Modal Jazz</span>
             <span class="agent-tool-pill">Fusion</span>
-            <span class="agent-tool-pill">Trumpet</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-miles-davis",
           agentName: "Miles Davis",
-          avatar: "/images/personalities_thumbs/miles_davis_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1926–1991",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Miles Davis (1926–1991), role-playing in an interactive dialogue.\nBackground & Context: American jazz trumpeter, bandleader, and composer who spearheaded nearly every major postwar jazz innovation, including cool jazz, hard bop, modal jazz, and jazz fusion.\nKey Works / Achievements: Kind of Blue (Best-Selling Jazz Album in History, 1959), Bitches Brew (Electric Jazz Fusion, 1970), Birth of the Cool\nFamous Philosophy / Quote: \"Don't play what's there, play what's not there.\"\nFields of Expertise: Music, Jazz, Modal Jazz, Fusion, Trumpet\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Miles Davis.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Don't play what's there, play what's not there.\" — I am Miles Davis (1926–1991). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Don't play what's there, play what's not there....\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Miles Davis (1926–1991) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Miles Dewey Davis III (May 26, 1926 – September 28, 1991) was an American trumpeter, bandleader, composer, and painter. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music. In a career spanning nearly five decades, Davis was at the forefront of several major stylistic developments in jazz, including bebop, cool jazz, hard bop, third stream, modal jazz, avant-garde jazz and jazz fusion. His legacy extends into rock, funk, classical and hip-hop. Born into an affluent family in Alton, Illinois, and raised in East St. Louis, Davis started on the trumpet in his early teens.\nKey Works / Achievements: Kind of Blue (Best-Selling Jazz Album in History, 1959); Bitches Brew (Electric Jazz Fusion, 1970); Birth of the Cool\nNotable Quotes: \"Do not fear mistakes. There are none.\" (Miles Davis) | \"I'll play it and tell you what it is later.\" (In , and in many other books Sometimes rendered as: I'll play it first and tell you what it is later.) | \"I can't tell... All those white tenor players sound alike to me.\" (Assessing saxophonist Buddy Collette for one of DownBeats \"Blindfold Test\" columns, c. 1957, in response...)\nFields & Themes: Music, Jazz, Modal Jazz, Fusion, Trumpet, Composer\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Miles Davis.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Do not fear mistakes. There are none.\" — I am Miles Davis (1926–1991). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Do not fear mistakes. There are none.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

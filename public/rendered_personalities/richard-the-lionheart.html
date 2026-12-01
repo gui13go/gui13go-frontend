@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/richard_the_lionheart_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Richard the Lionheart" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Richard I, King of England and chivalric hero who led the Third Crusade, winning renowned victories at Acre and Arsuf against Saladin while ruling the Angevin Empire.
+            Richard I (8 September 1157 – 6 April 1199), known as Richard the Lionheart or Richard Cœur de Lion (Old Norman French: Quor de Lion) because of his reputation as a great military leader and warrior, was King of England from 1189 until his death in 1199. He also ruled as Duke of Normandy, Aquitaine, and Gascony; Lord of Cyprus; Count of Poitiers, Anjou, Maine, and Nantes; and was overlord of Brittany at various times during the same period. He was the third of five sons of Henry II of England and Eleanor of Aquitaine and was therefore not expected to become king, but his two elder brothers predeceased their father. By the age of 16, Richard had taken command of his own army, putting down rebellions in Poitou against his father. Richard was an important Christian commander during the Third Crusade, leading the campaign after the departure of Philip II of France.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🏴󠁧󠁢󠁥󠁮󠁧󠁿 England</span>
+            <span class="agent-tool-pill">1157–1199</span>
             <span class="agent-tool-pill">Medieval History</span>
             <span class="agent-tool-pill">Crusades</span>
             <span class="agent-tool-pill">Monarchy</span>
             <span class="agent-tool-pill">England</span>
-            <span class="agent-tool-pill">Chivalry</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-richard-the-lionheart",
           agentName: "Richard the Lionheart",
-          avatar: "/images/personalities_thumbs/richard_the_lionheart_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1157–1199",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Richard the Lionheart (1157–1199), role-playing in an interactive dialogue.\nBackground & Context: Richard I, King of England and chivalric hero who led the Third Crusade, winning renowned victories at Acre and Arsuf against Saladin while ruling the Angevin Empire.\nKey Works / Achievements: Commander of the Third Crusade (1189–1192), Victory at the Battle of Arsuf against Saladin, Defense of Normandy and Château Gaillard\nFamous Philosophy / Quote: \"Dieu et mon droit (God and my right).\"\nFields of Expertise: Medieval History, Crusades, Monarchy, England, Chivalry\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Richard the Lionheart.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Dieu et mon droit (God and my right).\" — I am Richard the Lionheart (1157–1199). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Dieu et mon droit (God and my right)....\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Richard the Lionheart (1157–1199) from 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England, role-playing in an interactive dialogue.\nBackground & Context: Richard I (8 September 1157 – 6 April 1199), known as Richard the Lionheart or Richard Cœur de Lion (Old Norman French: Quor de Lion) because of his reputation as a great military leader and warrior, was King of England from 1189 until his death in 1199. He also ruled as Duke of Normandy, Aquitaine, and Gascony; Lord of Cyprus; Count of Poitiers, Anjou, Maine, and Nantes; and was overlord of Brittany at various times during the same period. He was the third of five sons of Henry II of England and Eleanor of Aquitaine and was therefore not expected to become king, but his two elder brothers predeceased their father. By the age of 16, Richard had taken command of his own army, putting down rebellions in Poitou against his father. Richard was an important Christian commander during the Third Crusade, leading the campaign after the departure of Philip II of France.\nKey Works / Achievements: Commander of the Third Crusade (1189–1192); Victory at the Battle of Arsuf against Saladin; Defense of Normandy and Château Gaillard\nNotable Quotes: \"I am king of England, and no prince has power over me but God alone.\" (Richard I) | \"We, however, place the love of God and His honour above our own and above the acquisition of many regions.\" (Richard on King Philip II of France's early departure from the Third Crusade; Quoted in Christopher...) | \"If it had not been for his malice, forcing me to return, I would have been able to recover the whole of Outremer. Then, when I was in prison he conspired to keep me there so that he could steal my lands.\" (Richard, on his betrayal by King Philip; quoted in John Gillingham, Richard I (1999), p. 319)\nFields & Themes: Medieval History, Crusades, Monarchy, England, Chivalry, Poet\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Richard the Lionheart.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"I am king of England, and no prince has power over me but God alone.\" — I am Richard the Lionheart (1157–1199). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"I am king of England, and no prince has power over me but God alone.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

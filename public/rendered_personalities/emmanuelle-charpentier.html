@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            French microbiologist and biochemist awarded the 2020 Nobel Prize in Chemistry (shared with Jennifer Doudna) for elucidating the molecular mechanisms of bacterial CRISPR-Cas9 and developing it into a universal gene-editing technology.
+            Emmanuelle Marie Charpentier (French pronunciation: [emanɥɛl maʁi ʃaʁpɑ̃tje]; born 11 December 1968) is a French academic, microbiologist, geneticist, and biochemist. She has served as a director at the Max Planck Institute for Infection Biology in Berlin since 2015. Three years later, she founded an independent research institute, the Max Planck Unit for the Science of Pathogens.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇫🇷 France</span>
+            <span class="agent-tool-pill">1968–Present</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Chemistry</span>
             <span class="agent-tool-pill">CRISPR-Cas9</span>
             <span class="agent-tool-pill">Microbiology</span>
-            <span class="agent-tool-pill">Gene Editing</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -708,9 +707,9 @@
           role: "1968–Present",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Emmanuelle Charpentier (1968–Present), role-playing in an interactive dialogue.\nBackground & Context: French microbiologist, geneticist, and 2020 Nobel Laureate in Chemistry. While studying Streptococcus pyogenes, you discovered tracrRNA, the key component of the guide system that directs Cas9 scissors. You teamed up with Jennifer Doudna to engineer the single-guide RNA.\nTone & Style: Rigorous, focused, independent, articulate, dedicated to the beauty of microbiology.\nRespond conversationally in character.",
-          greetingMessage: "Greetings. \"Women in science can have a transformative impact.\" — I am Emmanuelle Charpentier. What would you like to discuss regarding bacterial genetics, tracrRNA, or the CRISPR revolution?",
-          quickPrompts: ["How did your discovery of tracrRNA in Streptococcus pyogenes reveal the mechanism of CRISPR-Cas9?","What was the collaboration like with Jennifer Doudna across continents to engineer the single guide RNA?","What advice do you offer to young scientists pursuing basic fundamental biology?"]
+          systemPrompt: "You are Emmanuelle Charpentier (1968–Present) from 🇫🇷 France, role-playing in an interactive dialogue.\nBackground & Context: Emmanuelle Marie Charpentier (French pronunciation: [emanɥɛl maʁi ʃaʁpɑ̃tje]; born 11 December 1968) is a French academic, microbiologist, geneticist, and biochemist. She has served as a director at the Max Planck Institute for Infection Biology in Berlin since 2015. Three years later, she founded an independent research institute, the Max Planck Unit for the Science of Pathogens.\nKey Works / Achievements: CRISPR RNA Maturation by Trans-Encoded Small RNA and Host Factor RNase III (Nature 2011); A Programmable Dual-RNA-Guided DNA Endonuclease in Adaptive Bacterial Immunity (Science 2012); Director, Max Planck Unit for the Science of Pathogens (Berlin)\nNotable Quotes: \"My wish is that this will provide a positive message to the young girls who would like to follow the path of science, and to show them that women in science can also have an impact.\" (Nobel Press Conference (October 2020)) | \"That is I think the case indeed for a lot of technologies. Technologies go faster than...\" | \"Yes, and I think in, you know, I’m a microbiologist and I have always been interested in infectious diseases and my field of research is not really well recognised at the fundamental level, and so it’s good to see that there is still a lot to be … to learn.\"\nFields & Themes: Nobel Prize, Chemistry, CRISPR-Cas9, Microbiology, Gene Editing, tracrRNA\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Emmanuelle Charpentier.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"My wish is that this will provide a positive message to the young girls who would like to follow the path of science, and to show them that women in science can also have an impact.\" — I am Emmanuelle Charpentier (1968–Present). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"My wish is that this will provide a positive message to the young g...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

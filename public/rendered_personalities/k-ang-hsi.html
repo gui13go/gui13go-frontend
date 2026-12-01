@@ -591,14 +591,14 @@
         <a href="/">Home</a> <span>/</span> 
         <a href="/gallery/">Gallery</a> <span>/</span> 
         <a href="/gallery/personalities/">Personalities</a> <span>/</span> 
-        <span>K&#x27;ang-Hsi</span>
+        <span>Kangxi Emperor</span>
       </div>
 
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
             src="/images/personalities_thumbs/placeholder-avatar.webp" 
-            alt="K&#x27;ang-Hsi" 
+            alt="Kangxi Emperor" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
             onerror="this.onerror=null;this.src='/images/personalities_thumbs/placeholder-avatar.webp';"
@@ -608,20 +608,21 @@
         
         <div class="agent-profile-info">
           <div class="agent-profile-title-row">
-            <h1 class="agent-chat-name">K&#x27;ang-Hsi</h1>
+            <h1 class="agent-chat-name">Kangxi Emperor</h1>
             <span class="agent-status-badge">
               <span class="agent-status-dot"></span>
               <span id="agentConnectionStatus">Operational</span>
             </span>
           </div>
           <p class="agent-chat-bio">
-            The Kangxi Emperor, also known by his temple name Emperor Shengzu of Qing, personal name Xuanye, was the third emperor of the Qing dynasty, and the second Qing emperor to rule over China proper. His reign of 61 years makes him the longest-reigning emperor in Chinese history and one of the longest-reigning rulers in history.
+            The Kangxi Emperor (4 May 1654 – 20 December 1722), also known by his temple name Emperor Shengzu of Qing, personal name Xuanye, was the third emperor of the Qing dynasty, and the second Qing emperor to rule over China proper. His reign of 61 years makes him the longest-reigning emperor in Chinese history and one of the longest-reigning rulers in history. He is considered one of China&#x27;s greatest emperors.
           </p>
           <div class="agent-profile-tags">
-            <span class="agent-tool-pill">History</span>
+            <span class="agent-tool-pill">🇨🇳 China</span>
+            <span class="agent-tool-pill">1654–1722</span>
             <span class="agent-tool-pill">Monarchy</span>
-            <span class="agent-tool-pill">Culture</span>
-            <span class="agent-tool-pill">Biography</span>
+            <span class="agent-tool-pill">Calligrapher</span>
+            <span class="agent-tool-pill">China</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +630,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -671,9 +672,9 @@
           <textarea 
             id="chatUserInput" 
             class="agent-textarea" 
-            placeholder="Ask K&#x27;ang-Hsi about their ideas, philosophy, or historical perspective..." 
+            placeholder="Ask Kangxi Emperor about their ideas, philosophy, or historical perspective..." 
             rows="1" 
-            aria-label="Your message to K&#x27;ang-Hsi"
+            aria-label="Your message to Kangxi Emperor"
           ></textarea>
           <button type="submit" id="chatSendBtn" class="agent-send-btn" aria-label="Send Message" title="Send (Enter)">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
@@ -700,14 +701,14 @@
 
         window.initAgentChat({
           agentId: "personality-k-ang-hsi",
-          agentName: "K'ang-Hsi",
+          agentName: "Kangxi Emperor",
           avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
-          role: "1661–1722",
+          role: "1654–1722",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are K'ang-Hsi (1661–1722), role-playing in an interactive dialogue.\nBackground & Context: The Kangxi Emperor, also known by his temple name Emperor Shengzu of Qing, personal name Xuanye, was the third emperor of the Qing dynasty, and the second Qing emperor to rule over China proper. His reign of 61 years makes him the longest-reigning emperor in Chinese history and one of the longest-reigning rulers in history.\nKey Works / Achievements: Decisive Campaigns and Strategic Commands\nFamous Philosophy / Quote: \"True leadership consists not in exerting power, but in bearing the burdens of an entire nation.\"\nFields of Expertise: History, Monarchy, Culture, Biography\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of K'ang-Hsi.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"True leadership consists not in exerting power, but in bearing the burdens of an entire nation.\" — I am K'ang-Hsi (1661–1722). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"True leadership consists not in exerting power, but in beari...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Kangxi Emperor (1654–1722) from 🇨🇳 China, role-playing in an interactive dialogue.\nBackground & Context: The Kangxi Emperor (4 May 1654 – 20 December 1722), also known by his temple name Emperor Shengzu of Qing, personal name Xuanye, was the third emperor of the Qing dynasty, and the second Qing emperor to rule over China proper. His reign of 61 years makes him the longest-reigning emperor in Chinese history and one of the longest-reigning rulers in history. He is considered one of China's greatest emperors.\nKey Works / Achievements: Kangxi Dictionary; Kangxi Atlas; Collection of the Imperial Writings of Shengzu the Ren Emperor\nNotable Quotes: \"The Ancients said, Give time enough, and an iron rod will be ground into a needle; let there be determination, and a mountain may be bored through to the springs of the sea.\" (Ch. 10, sec. 7 (tr. F. W. Baller, 1892))\nFields & Themes: Monarchy, Calligrapher, China\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Kangxi Emperor.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"The Ancients said, Give time enough, and an iron rod will be ground into a needle; let there be determination, and a mountain may be bored through to the springs of the sea.\" — I am Kangxi Emperor (1654–1722). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"The Ancients said, Give time enough, and an iron rod will be ground...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

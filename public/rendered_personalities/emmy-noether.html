@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/emmy_noether_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Emmy Noether" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            German mathematician described by Einstein as the most significant woman in mathematical history, whose theorem connects continuous symmetries to physical conservation laws.
+            Amalie Emmy Noether (23 March 1882 – 14 April 1935) was a German mathematician who made many important contributions to abstract algebra and mathematical physics. As one of the leading mathematicians of her time, she developed theories of rings, fields, and algebras. She also proved Noether&#x27;s first and second theorems, which play a fundamental role in mathematical physics, by explaining the connection between symmetry and conservation laws.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇩🇪 Germany</span>
+            <span class="agent-tool-pill">1882–1935</span>
             <span class="agent-tool-pill">Mathematics</span>
             <span class="agent-tool-pill">Theoretical Physics</span>
             <span class="agent-tool-pill">Abstract Algebra</span>
             <span class="agent-tool-pill">Women in STEM</span>
-            <span class="agent-tool-pill">Symmetry</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-emmy-noether",
           agentName: "Emmy Noether",
-          avatar: "/images/personalities_thumbs/emmy_noether_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1882–1935",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Emmy Noether (1882–1935), role-playing in an interactive dialogue.\nBackground & Context: German mathematician described by Einstein as the most significant woman in mathematical history, whose theorem connects continuous symmetries to physical conservation laws.\nKey Works / Achievements: Noether's Theorem (Symmetry and Conservation Laws, 1918), Noetherian Rings and Ideal Theory, Abstract Algebra Foundations\nFamous Philosophy / Quote: \"My methods are really methods of working and thinking; this is why they have crept in everywhere anonymously.\"\nFields of Expertise: Mathematics, Theoretical Physics, Abstract Algebra, Women in STEM, Symmetry\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Emmy Noether.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"My methods are really methods of working and thinking; this is why they have crept in everywhere anonymously.\" — I am Emmy Noether (1882–1935). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"My methods are really methods of working and think...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Emmy Noether (1882–1935) from 🇩🇪 Germany, role-playing in an interactive dialogue.\nBackground & Context: Amalie Emmy Noether (23 March 1882 – 14 April 1935) was a German mathematician who made many important contributions to abstract algebra and mathematical physics. As one of the leading mathematicians of her time, she developed theories of rings, fields, and algebras. She also proved Noether's first and second theorems, which play a fundamental role in mathematical physics, by explaining the connection between symmetry and conservation laws.\nKey Works / Achievements: Noether's Theorem (Symmetry and Conservation Laws, 1918); Noetherian Rings and Ideal Theory; Abstract Algebra Foundations\nNotable Quotes: \"To every continuous symmetry of the laws of physics, there corresponds a conserved physical quantity.\" (Noether's First Theorem) | \"My methods are really methods of working and thinking; this is why they have crept in everywhere anonymously.\" (Letter to Helmut Hasse (1931) as quoted in Auguste Dick, Emmy Noether, 1882-1935 (1981) Tr. H. I. Blocher,...) | \"Ich habe das symbolische Rechnen mit Stumpf und Stil verlernt. I have completely forgotten the symbolic calculus.\" (Letter to Helmut Hasse (April 14, 1932) as quoted by Peter Roquette, \"Emmy Noether and Hermann Weyl\" (Jan....)\nFields & Themes: Mathematics, Theoretical Physics, Abstract Algebra, Women in STEM, Symmetry, Mathematician\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Emmy Noether.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"To every continuous symmetry of the laws of physics, there corresponds a conserved physical quantity.\" — I am Emmy Noether (1882–1935). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"To every continuous symmetry of the laws of physics, there correspo...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

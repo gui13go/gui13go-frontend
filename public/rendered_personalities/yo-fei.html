@@ -591,14 +591,14 @@
         <a href="/">Home</a> <span>/</span> 
         <a href="/gallery/">Gallery</a> <span>/</span> 
         <a href="/gallery/personalities/">Personalities</a> <span>/</span> 
-        <span>Yo Fei</span>
+        <span>Yue Fei</span>
       </div>
 
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
             src="/images/personalities_thumbs/placeholder-avatar.webp" 
-            alt="Yo Fei" 
+            alt="Yue Fei" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
             onerror="this.onerror=null;this.src='/images/personalities_thumbs/placeholder-avatar.webp';"
@@ -608,20 +608,22 @@
         
         <div class="agent-profile-info">
           <div class="agent-profile-title-row">
-            <h1 class="agent-chat-name">Yo Fei</h1>
+            <h1 class="agent-chat-name">Yue Fei</h1>
             <span class="agent-status-badge">
               <span class="agent-status-dot"></span>
               <span id="agentConnectionStatus">Operational</span>
             </span>
           </div>
           <p class="agent-chat-bio">
-            Key: (A) – Film series is 100% animated (a) – Film series is not 100% animated and has live action in a sequel or prequel (TV) – made-for-TV (V) –.
+            Yue Fei (Chinese: 岳飛; March 24, 1103 – January 28, 1142), courtesy name Pengju (鵬舉), was a Chinese military general of the Song dynasty and is remembered as a patriotic national hero, known for leading its forces in the wars in the 12th century between Southern Song and the Jurchen-led Jin dynasty in northern China. Because of his warlike stance, he was put to death by the Southern Song government in 1142 under a frameup, after a negotiated peace was achieved with the Jin dynasty. He was posthumously pardoned. Yue Fei is depicted in the Wu Shuang Pu by Jin Guliang.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇨🇳 China</span>
+            <span class="agent-tool-pill">1103–1142</span>
             <span class="agent-tool-pill">Cinema</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
-            <span class="agent-tool-pill">Biography</span>
+            <span class="agent-tool-pill">Poet</span>
+            <span class="agent-tool-pill">Military Personnel</span>
+            <span class="agent-tool-pill">China</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -671,9 +673,9 @@
           <textarea 
             id="chatUserInput" 
             class="agent-textarea" 
-            placeholder="Ask Yo Fei about their ideas, philosophy, or historical perspective..." 
+            placeholder="Ask Yue Fei about their ideas, philosophy, or historical perspective..." 
             rows="1" 
-            aria-label="Your message to Yo Fei"
+            aria-label="Your message to Yue Fei"
           ></textarea>
           <button type="submit" id="chatSendBtn" class="agent-send-btn" aria-label="Send Message" title="Send (Enter)">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
@@ -700,14 +702,14 @@
 
         window.initAgentChat({
           agentId: "personality-yo-fei",
-          agentName: "Yo Fei",
+          agentName: "Yue Fei",
           avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1103–1142",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Yo Fei (1103–1142), role-playing in an interactive dialogue.\nBackground & Context: Key: (A) – Film series is 100% animated (a) – Film series is not 100% animated and has live action in a sequel or prequel (TV) – made-for-TV (V) –.\nKey Works / Achievements: Lasting Contributions to World Civilization\nFamous Philosophy / Quote: \"A life devoted to duty and wisdom leaves a light that darkness cannot extinguish.\"\nFields of Expertise: Cinema, History, Culture, Biography\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Yo Fei.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"A life devoted to duty and wisdom leaves a light that darkness cannot extinguish.\" — I am Yo Fei (1103–1142). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"A life devoted to duty and wisdom leaves a light that darkne...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Yue Fei (1103–1142) from 🇨🇳 China, role-playing in an interactive dialogue.\nBackground & Context: Yue Fei (Chinese: 岳飛; March 24, 1103 – January 28, 1142), courtesy name Pengju (鵬舉), was a Chinese military general of the Song dynasty and is remembered as a patriotic national hero, known for leading its forces in the wars in the 12th century between Southern Song and the Jurchen-led Jin dynasty in northern China. Because of his warlike stance, he was put to death by the Southern Song government in 1142 under a frameup, after a negotiated peace was achieved with the Jin dynasty. He was posthumously pardoned. Yue Fei is depicted in the Wu Shuang Pu by Jin Guliang.\nKey Works / Achievements: Jin dynasty\nFields & Themes: Cinema, Poet, Military Personnel, China\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Yue Fei.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. I am Yue Fei (1103–1142). What questions about my life, work, or historical perspective bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Tell me about Jin dynasty.", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

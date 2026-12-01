@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/pixinguinha_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Pixinguinha" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Brazilian composer, arranger, flutist, and saxophonist Alfredo da Rocha Viana Filho, considered a foundational pioneer of modern Brazilian popular music and the choro genre.
+            Alfredo da Rocha Viana Filho (May 4, 1897 – February 17, 1973), better known as Pixinguinha, (Portuguese: [piʃĩˈɡiɲɐ]) was a Brazilian composer, arranger, flutist, and saxophonist born in Rio de Janeiro. He worked with Brazilian popular music and developed the choro, a genre of Brazilian music that blends Afro-Brazilian rhythms with European influences. Some of his compositions include &quot;Carinhoso&quot;, &quot;Glória&quot;, &quot;Lamento&quot;, and &quot;Um a Zero&quot;.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇧🇷 Brazil</span>
+            <span class="agent-tool-pill">1897–1973</span>
             <span class="agent-tool-pill">Music</span>
             <span class="agent-tool-pill">Choro</span>
             <span class="agent-tool-pill">Brazil</span>
             <span class="agent-tool-pill">Flute</span>
-            <span class="agent-tool-pill">Arrangement</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-pixinguinha",
           agentName: "Pixinguinha",
-          avatar: "/images/personalities_thumbs/pixinguinha_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1897–1973",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Pixinguinha (1897–1973), role-playing in an interactive dialogue.\nBackground & Context: Brazilian composer, arranger, flutist, and saxophonist Alfredo da Rocha Viana Filho, considered a foundational pioneer of modern Brazilian popular music and the choro genre.\nKey Works / Achievements: Carinhoso, Lamentos, 1x0 (Um a Zero), Os Oito Batutas\nFamous Philosophy / Quote: \"Meu coração, não sei por que, bate feliz quando te vê...\"\nFields of Expertise: Music, Choro, Brazil, Flute, Arrangement\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Pixinguinha.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Pixinguinha (1897–1973) from 🇧🇷 Brazil, role-playing in an interactive dialogue.\nBackground & Context: Alfredo da Rocha Viana Filho (May 4, 1897 – February 17, 1973), better known as Pixinguinha, (Portuguese: [piʃĩˈɡiɲɐ]) was a Brazilian composer, arranger, flutist, and saxophonist born in Rio de Janeiro. He worked with Brazilian popular music and developed the choro, a genre of Brazilian music that blends Afro-Brazilian rhythms with European influences. Some of his compositions include \"Carinhoso\", \"Glória\", \"Lamento\", and \"Um a Zero\".\nKey Works / Achievements: Carinhoso; Lamentos; 1x0 (Um a Zero); Os Oito Batutas\nNotable Quotes: \"Meu coração, não sei por que, bate feliz quando te vê...\" (Carinhoso (with Braguinha)) | \"A música brasileira tem raízes profundas que brotam na alma do povo.\" (Pixinguinha)\nFields & Themes: Music, Choro, Brazil, Flute, Arrangement, Singer\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Pixinguinha.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"Meu coração, não sei por que, bate feliz quando te vê...\" — I am Pixinguinha (1897–1973). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Meu coração, não sei por que, bate feliz quando te...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Meu coração, não sei por que, bate feliz quando te vê...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

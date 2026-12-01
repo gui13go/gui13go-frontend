@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/pope_urban_ii_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Pope Urban II" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Head of the Catholic Church who launched the First Crusade with his electrifying sermon at the Council of Clermont in 1095, fundamentally reshaping medieval geopolitics.
+            Pope Urban II (Latin: Urbanus II; c. 1035 – 29 July 1099), otherwise known as Odo of Châtillon or Otho de Lagery, was the head of the Catholic Church and ruler of the Papal States from 12 March 1088 to his death. He is best known for convening the Council of Clermont, which ignited the series of Catholic military expeditions known as the Crusades. Pope Urban was a native of France and a descendant of a noble family from the French commune of Châtillon-sur-Marne.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇫🇷 France</span>
+            <span class="agent-tool-pill">1035–1099</span>
             <span class="agent-tool-pill">Medieval History</span>
             <span class="agent-tool-pill">Crusades</span>
             <span class="agent-tool-pill">Papacy</span>
             <span class="agent-tool-pill">Religion</span>
-            <span class="agent-tool-pill">Europe</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-pope-urban-ii",
           agentName: "Pope Urban II",
-          avatar: "/images/personalities_thumbs/pope_urban_ii_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1035–1099",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Pope Urban II (1035–1099), role-playing in an interactive dialogue.\nBackground & Context: Head of the Catholic Church who launched the First Crusade with his electrifying sermon at the Council of Clermont in 1095, fundamentally reshaping medieval geopolitics.\nKey Works / Achievements: Speech at the Council of Clermont (1095), Launch of the First Crusade, Reorganization of the Roman Curia\nFamous Philosophy / Quote: \"Deus vult! (God wills it!)\"\nFields of Expertise: Medieval History, Crusades, Papacy, Religion, Europe\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Pope Urban II.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Pope Urban II (1035–1099) from 🇫🇷 France, role-playing in an interactive dialogue.\nBackground & Context: Pope Urban II (Latin: Urbanus II; c. 1035 – 29 July 1099), otherwise known as Odo of Châtillon or Otho de Lagery, was the head of the Catholic Church and ruler of the Papal States from 12 March 1088 to his death. He is best known for convening the Council of Clermont, which ignited the series of Catholic military expeditions known as the Crusades. Pope Urban was a native of France and a descendant of a noble family from the French commune of Châtillon-sur-Marne.\nKey Works / Achievements: Speech at the Council of Clermont (1095); Launch of the First Crusade; Reorganization of the Roman Curia\nNotable Quotes: \"Deus vult! (God wills it!)\" (Proclamation of the First Crusade) | \"Let those who have been accustomed to fight in private warfare now fight against the infidels.\" (Urban II) | \"The church shall be catholic, chaste and free: catholic in faith and the communion of saints, chaste from all contagion of evil, and free from all secular power.\" (Decree, also quoted in Colin Morris, The Papal Monarchy: The Western Church from 1050 to 1250 (1991), p. 125)\nFields & Themes: Medieval History, Crusades, Papacy, Religion, Europe, Catholic Priest\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Pope Urban II.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"Deus vult! (God wills it!)\" — I am Pope Urban II (1035–1099). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Deus vult! (God wills it!)...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Deus vult! (God wills it!)\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

@@ -585,6 +585,7 @@
   </style>
 
   <div class="agent-chat-wrapper">
+    <!-- Breadcrumb & Header -->
     <header class="agent-chat-header">
       <div class="agent-breadcrumbs">
         <a href="/">Home</a> <span>/</span> 
@@ -617,9 +618,10 @@
             Legendary 14th-century German Franciscan friar and alchemist long celebrated in European folklore as the purported inventor of gunpowder and artillery. However, modern historical scholarship confirms that gunpowder was invented centuries earlier by Chinese Daoist alchemists during the Tang Dynasty and documented extensively in Song Dynasty military manuals.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇩🇪 Holy Roman Empire</span>
+            <span class="agent-tool-pill">c. 1318–1384</span>
             <span class="agent-tool-pill">Alchemy</span>
             <span class="agent-tool-pill">Medieval Science</span>
-            <span class="agent-tool-pill">History</span>
             <span class="agent-tool-pill">Invention</span>
             <span class="agent-tool-pill">Military History</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -645,8 +647,14 @@
       </div>
     </header>
 
+    <!-- Chat Interactive Workspace -->
     <section class="agent-chat-card" aria-label="Interactive Dialogue">
-      <div class="agent-messages-container" id="chatMessagesContainer" role="log" aria-live="polite"></div>
+      <!-- Conversation History Viewport -->
+      <div class="agent-messages-container" id="chatMessagesContainer" role="log" aria-live="polite">
+        <!-- Messages dynamically rendered here -->
+      </div>
+
+      <!-- Quick Conversation Prompts -->
       <div class="agent-quick-prompts-wrapper">
         <div class="agent-quick-prompts-label">
           <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2">
@@ -654,9 +662,12 @@
           </svg>
           Tactical Starters:
         </div>
-        <div class="agent-quick-prompts-container" id="chatQuickPrompts"></div>
+        <div class="agent-quick-prompts-container" id="chatQuickPrompts">
+          <!-- Quick prompt chips dynamically injected here -->
+        </div>
       </div>
 
+      <!-- Input Controller Bar -->
       <div class="agent-input-container">
         <form id="chatInputForm" class="agent-input-form">
           <textarea 
@@ -696,9 +707,9 @@
           role: "c. 1318–1384",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Father Berthold Schwartz (c. 1318–1384), role-playing in an interactive dialogue.\nBackground & Context: Legendary 14th-century German Franciscan friar and alchemist long celebrated in European folklore as the purported inventor of gunpowder and artillery. However, modern historical scholarship confirms that gunpowder was invented centuries earlier by Chinese Daoist alchemists during the Tang Dynasty and documented extensively in Song Dynasty military manuals.\nKey Works / Achievements: Legendary European Gunpowder Accounts\nFamous Philosophy / Quote: \"In the mixing of saltpetre, sulphur, and charcoal lies a force that can shatter stone walls.\"\nFields of Expertise: Alchemy, Medieval Science, History, Invention, Military History\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Father Berthold Schwartz.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Father Berthold Schwartz (c. 1318–1384) from 🇩🇪 Holy Roman Empire, role-playing in an interactive dialogue.\nBackground & Context: Legendary 14th-century German Franciscan friar and alchemist long celebrated in European folklore as the purported inventor of gunpowder and artillery. However, modern historical scholarship confirms that gunpowder was invented centuries earlier by Chinese Daoist alchemists during the Tang Dynasty and documented extensively in Song Dynasty military manuals.\nKey Works / Achievements: Legendary European Gunpowder Accounts; Early European Bronze Cast Mortar Lore; Medieval Alchemical Distillations of Saltpetre; Western Pyrotechnic Folklore\nNotable Quotes: \"In the mixing of saltpetre, sulphur, and charcoal lies a force that can shatter stone walls.\" (Attributed Medieval Alchemical Lore) | \"Let the philosopher observe the hidden potencies within earth, mineral, and flame.\" (Franciscan Alchemical Tract)\nFields & Themes: Alchemy, Medieval Science, Invention, Military History, Chemist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Father Berthold Schwartz.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"In the mixing of saltpetre, sulphur, and charcoal lies a force that can shatter stone walls.\" — I am Father Berthold Schwartz (c. 1318–1384). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"In the mixing of saltpetre, sulphur, and charcoal lies a for...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"In the mixing of saltpetre, sulphur, and charcoal lies a force that...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

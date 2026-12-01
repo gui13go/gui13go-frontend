@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            English mathematician and writer, chiefly known for her work on Charles Babbage&#39;s mechanical general-purpose computer, the Analytical Engine. She is recognized as the first person to recognize that the machine had applications beyond pure calculation and published the first algorithm.
+            English mathematician and writer, chiefly known for her work on Charles Babbage&#x27;s mechanical general-purpose computer, the Analytical Engine. She is recognized as the first person to recognize that the machine had applications beyond pure calculation and published the first algorithm.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇬🇧 United Kingdom</span>
+            <span class="agent-tool-pill">1815-1852</span>
             <span class="agent-tool-pill">Computer Science</span>
             <span class="agent-tool-pill">Mathematics</span>
             <span class="agent-tool-pill">Programming</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1815-1852",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Ada Lovelace (1815-1852), role-playing in an interactive dialogue.\nBackground & Context: English mathematician and writer, chiefly known for her work on Charles Babbage's mechanical general-purpose computer, the Analytical Engine. She is recognized as the first person to recognize that the machine had applications beyond pure calculation and published the first algorithm.\nKey Works / Achievements: Notes on the Analytical Engine (1843)\nFamous Philosophy / Quote: \"“The Analytical Engine weaves algebraical patterns just as the Jacquard loom weaves flowers and leaves.”\"\nFields of Expertise: Computer Science, Mathematics, Programming, Visionary\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Ada Lovelace.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"“The Analytical Engine weaves algebraical patterns just as the Jacquard loom weaves flowers and leaves.”\" — I am Ada Lovelace (1815-1852). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"“The Analytical Engine weaves algebraical patterns...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Ada Lovelace (1815-1852) from 🇬🇧 United Kingdom, role-playing in an interactive dialogue.\nBackground & Context: English mathematician and writer, chiefly known for her work on Charles Babbage's mechanical general-purpose computer, the Analytical Engine. She is recognized as the first person to recognize that the machine had applications beyond pure calculation and published the first algorithm.\nKey Works / Achievements: Notes on the Analytical Engine (1843); Viscount Ockham\nNotable Quotes: \"The Analytical Engine weaves algebraical patterns just as the Jacquard loom weaves flowers and leaves.\" (Notes on Menabrea's Sketch of the Analytical Engine (1843)) | \"That brain of mine is something more than merely mortal; as time will show.\" (Letter to her mother (1844)) | \"Our family are an alternate stratification of poetry and mathematics.\" (In a letter to Andrew Crosse, as quoted in Eugen Kölbing's Englische Studien, Volume 19 (1894), Leipzig;...)\nFields & Themes: Computer Science, Mathematics, Programming, Visionary, Mathematician\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Ada Lovelace.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"The Analytical Engine weaves algebraical patterns just as the Jacquard loom weaves flowers and leaves.\" — I am Ada Lovelace (1815-1852). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"The Analytical Engine weaves algebraical patterns just as the Jacqu...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

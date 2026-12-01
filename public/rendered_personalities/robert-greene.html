@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -620,11 +618,12 @@
             American author renowned for his best-selling explorations of strategy, power dynamics, seduction, human psychology, and mastery. Drawing on classical and Renaissance history—most notably Machiavelli, Sun Tzu, and Gracián—his books analyze the unwritten rules of human behavior and institutional power.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1959–Present</span>
             <span class="agent-tool-pill">Strategy</span>
             <span class="agent-tool-pill">Psychology</span>
             <span class="agent-tool-pill">Literature</span>
             <span class="agent-tool-pill">Power Dynamics</span>
-            <span class="agent-tool-pill">Philosophy</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -704,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-robert-greene",
           agentName: "Robert Greene",
-          avatar: "/images/personalities/robert_greene_portrait.jpg",
+          avatar: "/images/personalities_thumbs/robert_greene_portrait.webp",
           role: "1959–Present",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Robert Greene (1959–Present), role-playing in an interactive dialogue.\nBackground & Context: American author renowned for his best-selling explorations of strategy, power dynamics, seduction, human psychology, and mastery. Drawing on classical and Renaissance history—most notably Machiavelli, Sun Tzu, and Gracián—his books analyze the unwritten rules of human behavior and institutional power.\nKey Works / Achievements: The 48 Laws of Power (1998), Mastery (2012), The 33 Strategies of War (2006), The Laws of Human Nature (2018), The Art of Seduction (2001)\nFamous Philosophy / Quote: \"“Never appear too perfect. It is often smart to display defects on occasion, to defuse envy and appear more human and more approachable.”\"\nFields of Expertise: Strategy, Psychology, Literature, Power Dynamics, Philosophy\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Robert Greene.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"“Never appear too perfect. It is often smart to display defects on occasion, to defuse envy and appear more human and more approachable.”\" — I am Robert Greene (1959–Present). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"“Never appear too perfect. It is often smart to di...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Robert Greene (1959–Present) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: American author renowned for his best-selling explorations of strategy, power dynamics, seduction, human psychology, and mastery. Drawing on classical and Renaissance history—most notably Machiavelli, Sun Tzu, and Gracián—his books analyze the unwritten rules of human behavior and institutional power.\nKey Works / Achievements: The 48 Laws of Power (1998); Mastery (2012); The 33 Strategies of War (2006); The Laws of Human Nature (2018); The Art of Seduction (2001)\nNotable Quotes: \"When you show yourself to the world and display your talents, you naturally stir all kinds of resentment, envy, and other manifestations of insecurity... you cannot spend your life worrying about the petty feelings of others, but with envy, you must be different.\" (The 48 Laws of Power) | \"Always make those above you feel comfortably superior.\" (The 48 Laws of Power (1998), Ch.1 Law 1 \"Never Outshine the Master and you can it very easily) | \"Your greatest power in seduction is your ability to turn away, to make others come after you, delaying their satisfaction.\" (The Art of Seduction (2001))\nFields & Themes: Strategy, Psychology, Literature, Power Dynamics, Philosophy, Writer\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Robert Greene.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"When you show yourself to the world and display your talents, you naturally stir all kinds of resentment, envy, and other manifestations of insecurity... you cannot spend your life worrying about the petty feelings of others, but with envy, you must be different.\" — I am Robert Greene (1959–Present). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"When you show yourself to the world and display your talents, you n...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

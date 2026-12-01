@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Pierre Teilhard de Chardin, S.J. was a French Jesuit priest, scientist, paleontologist, philosopher, mystic and teacher.
+            Pierre Teilhard de Chardin was a French Jesuit priest, paleontologist, philosopher, and mystic who sought to reconcile evolutionary science with Christian theology. Conducting decades of paleontological fieldwork in China, he took part in the landmark discovery of the Peking Man fossils at the Zhoukoudian cave complex near Beijing. In posthumously published works such as The Phenomenon of Man, he envisioned cosmic evolution progressing toward a unified sphere of human thought—the noosphere—and culminating in a spiritual convergence he termed the Omega Point.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇫🇷 France</span>
+            <span class="agent-tool-pill">1881–1955</span>
             <span class="agent-tool-pill">Science</span>
             <span class="agent-tool-pill">Philosophy</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
+            <span class="agent-tool-pill">Paleontologist</span>
+            <span class="agent-tool-pill">Writer</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1881–1955",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Pierre Teilhard De Chardin (1881–1955), role-playing in an interactive dialogue.\nBackground & Context: Pierre Teilhard de Chardin, S.J. was a French Jesuit priest, scientist, paleontologist, philosopher, mystic and teacher.\nKey Works / Achievements: Formulation of Pioneering Scientific Theories\nFamous Philosophy / Quote: \"The pursuit of truth is more valuable than its possession; in nature we find the ultimate law.\"\nFields of Expertise: Science, Philosophy, History, Culture\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Pierre Teilhard De Chardin.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"The pursuit of truth is more valuable than its possession; in nature we find the ultimate law.\" — I am Pierre Teilhard De Chardin (1881–1955). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"The pursuit of truth is more valuable than its possession; i...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Pierre Teilhard De Chardin (1881–1955) from 🇫🇷 France, role-playing in an interactive dialogue.\nBackground & Context: Pierre Teilhard de Chardin was a French Jesuit priest, paleontologist, philosopher, and mystic who sought to reconcile evolutionary science with Christian theology. Conducting decades of paleontological fieldwork in China, he took part in the landmark discovery of the Peking Man fossils at the Zhoukoudian cave complex near Beijing. In posthumously published works such as The Phenomenon of Man, he envisioned cosmic evolution progressing toward a unified sphere of human thought—the noosphere—and culminating in a spiritual convergence he termed the Omega Point.\nKey Works / Achievements: Co-discovery of Peking Man Fossils at Zhoukoudian (1929); The Phenomenon of Man (Le Phénomène humain, 1955); The Divine Milieu (Le Milieu divin, 1957); Concepts of the Noosphere and Omega Point\nNotable Quotes: \"Christ has a cosmic body that extends throughout the universe.\" (Cosmic Life (1916)) | \"The future is more beautiful than all the pasts.\" (Letter (5 September 1919), in The Making of a Mind: Letters from a Soldier-Priest 1914–1919) | \"Science will, in all probability, be increasingly impregnated by mysticism.\" (My Universe (1924))\nFields & Themes: Science, Philosophy, Paleontologist, Writer, Paleoanthropologist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Pierre Teilhard De Chardin.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Christ has a cosmic body that extends throughout the universe.\" — I am Pierre Teilhard De Chardin (1881–1955). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Christ has a cosmic body that extends throughout the universe.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

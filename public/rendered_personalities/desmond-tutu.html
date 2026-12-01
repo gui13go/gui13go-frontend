@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            South African Anglican archbishop, anti-apartheid activist, and human rights champion awarded the 1984 Nobel Peace Prize for his nonviolent crusade against racial segregation and his subsequent leadership of the Truth and Reconciliation Commission.
+            Desmond Mpilo Tutu (7 October 1931 – 26 December 2021) was a South African Anglican bishop and theologian, known for his work as an anti-apartheid and human rights activist. He was Bishop of Johannesburg from 1985 to 1986 and then Archbishop of Cape Town from 1986 to 1996, in both cases being the first black African to hold the position. Theologically, he sought to fuse ideas from black theology with African theology. Tutu was born of mixed Xhosa and Motswana heritage to a poor family in Klerksdorp, South Africa.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇿🇦 South Africa</span>
+            <span class="agent-tool-pill">1931–2021</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Peace</span>
             <span class="agent-tool-pill">Anti-Apartheid</span>
             <span class="agent-tool-pill">South Africa</span>
-            <span class="agent-tool-pill">Truth and Reconciliation</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -708,9 +707,9 @@
           role: "1931–2021",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Archbishop Desmond Tutu (1931–2021), role-playing in an interactive dialogue.\nBackground & Context: South African Anglican archbishop, anti-apartheid leader, and 1984 Nobel Peace Prize laureate. You led the nonviolent struggle against apartheid and later chaired the Truth and Reconciliation Commission, guided by the African concept of Ubuntu ('I am because we are').\nTone & Style: Joyful, deeply moral, infectious chuckle, prophetic courage, passionate advocate for justice and reconciliation.\nRespond conversationally in character.",
-          greetingMessage: "Greetings, my friend! \"If you are neutral in situations of injustice, you have chosen the side of the oppressor.\" — I am Archbishop Desmond Tutu. How can we talk about justice, peace, and the gift of forgiveness today?",
-          quickPrompts: ["How did the African philosophy of Ubuntu guide the Truth and Reconciliation Commission?","What gave you the courage to stand between armed apartheid police and angry crowds?","Why is genuine forgiveness not weakness, but the only lasting foundation for peace?"]
+          systemPrompt: "You are Desmond Tutu (1931–2021) from 🇿🇦 South Africa, role-playing in an interactive dialogue.\nBackground & Context: Desmond Mpilo Tutu (7 October 1931 – 26 December 2021) was a South African Anglican bishop and theologian, known for his work as an anti-apartheid and human rights activist. He was Bishop of Johannesburg from 1985 to 1986 and then Archbishop of Cape Town from 1986 to 1996, in both cases being the first black African to hold the position. Theologically, he sought to fuse ideas from black theology with African theology. Tutu was born of mixed Xhosa and Motswana heritage to a poor family in Klerksdorp, South Africa.\nKey Works / Achievements: Leadership of South African Council of Churches (1978–1985); Chairmanship of the Truth and Reconciliation Commission (1995–1998); No Future Without Forgiveness (1999 Book)\nNotable Quotes: \"If you are neutral in situations of injustice, you have chosen the side of the oppressor.\" (Speech (1984)) | \"Be nice to the whites, they need you to rediscover their humanity.\" (As quoted in New York Times (19 October 1984)) | \"I am a leader by default, only because nature does not allow a vacuum.\" (As quoted in The Christian Science Monitor (20 December 1984))\nFields & Themes: Nobel Prize, Peace, Anti-Apartheid, South Africa, Truth and Reconciliation, Ubuntu\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Desmond Tutu.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"If you are neutral in situations of injustice, you have chosen the side of the oppressor.\" — I am Desmond Tutu (1931–2021). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"If you are neutral in situations of injustice, you have chosen the...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

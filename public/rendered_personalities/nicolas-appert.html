@@ -618,10 +618,12 @@
             Nicolas Appert was a French confectioner and inventor who, in the early 19th century, invented airtight food preservation. Appert, known as the &quot;father of food science&quot;, described his invention as a way &quot;of conserving all kinds of food substances in containers&quot;.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇫🇷 France</span>
+            <span class="agent-tool-pill">1749–1841</span>
             <span class="agent-tool-pill">Invention</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
-            <span class="agent-tool-pill">Biography</span>
+            <span class="agent-tool-pill">Confectioner</span>
+            <span class="agent-tool-pill">Inventor</span>
+            <span class="agent-tool-pill">Engineer</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1749–1841",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Nicolas Appert (1749–1841), role-playing in an interactive dialogue.\nBackground & Context: Nicolas Appert was a French confectioner and inventor who, in the early 19th century, invented airtight food preservation. Appert, known as the \"father of food science\", described his invention as a way \"of conserving all kinds of food substances in containers\".\nKey Works / Achievements: father of food science\nFamous Philosophy / Quote: \"Every great invention begins with a failure that refused to surrender to despair.\"\nFields of Expertise: Invention, History, Culture, Biography\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Nicolas Appert.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Every great invention begins with a failure that refused to surrender to despair.\" — I am Nicolas Appert (1749–1841). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"Every great invention begins with a failure that refused to ...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Nicolas Appert (1749–1841) from 🇫🇷 France, role-playing in an interactive dialogue.\nBackground & Context: Nicolas Appert was a French confectioner and inventor who, in the early 19th century, invented airtight food preservation. Appert, known as the \"father of food science\", described his invention as a way \"of conserving all kinds of food substances in containers\".\nKey Works / Achievements: father of food science\nFields & Themes: Invention, Confectioner, Inventor, Engineer, Businessperson\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Nicolas Appert.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. I am Nicolas Appert (1749–1841). What questions about my life, work, or historical perspective bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Tell me about father of food science.", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

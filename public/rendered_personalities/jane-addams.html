@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/placeholder-avatar.webp" 
+            src="/images/personalities/jane-addams_portrait.jpg" 
             alt="Jane Addams" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,13 +615,14 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Laura Jane Addams was an American settlement activist, reformer, social worker, sociologist, public administrator, philosopher, and author. She was a leader in the history of social work and women&#x27;s suffrage.
+            Laura Jane Addams (September 6, 1860 – May 21, 1935) was an American settlement activist, reformer, social worker, sociologist, public administrator, philosopher, and author. She was a leader in the history of social work and women&#x27;s suffrage. In 1889, Addams co-founded Hull House, one of America&#x27;s most famous settlement houses, in Chicago, Illinois, providing extensive social services to poor, largely immigrant families. Philosophically a &quot;radical pragmatist&quot;, she was arguably the first woman public philosopher in the United States.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1860–1935</span>
             <span class="agent-tool-pill">Philosophy</span>
             <span class="agent-tool-pill">Literature</span>
             <span class="agent-tool-pill">Politics</span>
-            <span class="agent-tool-pill">History</span>
             <span class="agent-tool-pill">Religion</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-jane-addams",
           agentName: "Jane Addams",
-          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
+          avatar: "/images/personalities_thumbs/jane-addams_portrait.webp",
           role: "1860–1935",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Jane Addams (1860–1935), role-playing in an interactive dialogue.\nBackground & Context: Laura Jane Addams was an American settlement activist, reformer, social worker, sociologist, public administrator, philosopher, and author. She was a leader in the history of social work and women's suffrage.\nKey Works / Achievements: radical pragmatist\nFamous Philosophy / Quote: \"Knowledge without wisdom is like water without life; examine your principles before you act.\"\nFields of Expertise: Philosophy, Literature, Politics, History, Religion\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Jane Addams.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Knowledge without wisdom is like water without life; examine your principles before you act.\" — I am Jane Addams (1860–1935). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"Knowledge without wisdom is like water without life; examine...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Jane Addams (1860–1935) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Laura Jane Addams (September 6, 1860 – May 21, 1935) was an American settlement activist, reformer, social worker, sociologist, public administrator, philosopher, and author. She was a leader in the history of social work and women's suffrage. In 1889, Addams co-founded Hull House, one of America's most famous settlement houses, in Chicago, Illinois, providing extensive social services to poor, largely immigrant families. Philosophically a \"radical pragmatist\", she was arguably the first woman public philosopher in the United States.\nKey Works / Achievements: radical pragmatist; Hull House\nNotable Quotes: \"The cure for the ills of Democracy is more Democracy.\" (Democracy and Social Ethics (1902), ch. 1; cf. Al Smith) | \"Civilization is a method of living, an attitude of equal respect for all men.\" (Speech, Honolulu (1933), quoted in The Encarta Book of Quotations (2000) edited by Bill Swainson, page 6,...) | \"In his own way each man must struggle, lest the moral law become a far-off abstraction utterly separated from his active life.\" (As quoted in The MacMillan Dictionary of Quotations (1989) by John Daintith, Hazel Egerton, Rosalind...)\nFields & Themes: Philosophy, Literature, Politics, Religion, Journalist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Jane Addams.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"The cure for the ills of Democracy is more Democracy.\" — I am Jane Addams (1860–1935). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"The cure for the ills of Democracy is more Democracy.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

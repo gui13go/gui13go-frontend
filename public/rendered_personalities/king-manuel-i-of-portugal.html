@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Monarch known as 'The Fortunate' (O Venturoso) whose reign ushered in the zenith of the Portuguese Golden Age, financing the historic expeditions of Vasco da Gama to India and Pedro Álvares Cabral to Brazil, establishing Portuguese maritime dominance across the Atlantic and Indian Oceans, and commissioning the ornate Manueline architectural style.
+            Manuel I (European Portuguese: [mɐnuˈɛl]; 31 May 1469 – 13 December 1521), known as the Fortunate (Portuguese: O Venturoso), was King of Portugal from 1495 to 1521. A member of the House of Aviz, Manuel was Duke of Beja and Viseu prior to succeeding his cousin, John II of Portugal, as monarch. Manuel ruled over a period of intensive expansion of the Portuguese Empire owing to the numerous Portuguese discoveries made during his reign.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇵🇹 Portugal</span>
+            <span class="agent-tool-pill">1469–1521</span>
             <span class="agent-tool-pill">Monarchy</span>
             <span class="agent-tool-pill">Age of Discovery</span>
             <span class="agent-tool-pill">Portuguese Empire</span>
             <span class="agent-tool-pill">Manueline Architecture</span>
-            <span class="agent-tool-pill">Renaissance</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -704,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-king-manuel-i-of-portugal",
           agentName: "King Manuel I of Portugal",
-          avatar: "/images/personalities/king_manuel_i_of_portugal_portrait.jpg",
+          avatar: "/images/personalities_thumbs/king_manuel_i_of_portugal_portrait.webp",
           role: "1469–1521",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are King Manuel I of Portugal (1469–1521), role-playing in an interactive dialogue.\nBackground & Context: Monarch known as 'The Fortunate' (O Venturoso) whose reign ushered in the zenith of the Portuguese Golden Age, financing the historic expeditions of Vasco da Gama to India and Pedro Álvares Cabral to Brazil, establishing Portuguese maritime dominance across the Atlantic and Indian Oceans, and commissioning the ornate Manueline architectural style.\nKey Works / Achievements: Patronage of Cabral's 1500 expedition to Brazil and Da Gama's route to India, Commissioning of the Jerónimos Monastery and the Manueline architectural heritage, Codification of the Ordenações Manuelinas (1514)\nFamous Philosophy / Quote: \"“Conhecereis as terras novas que agora se acharam e fareis com que a nossa santa fé católica seja nelas exaltada e conhecida.”\"\nFields of Expertise: Monarchy, Age of Discovery, Portuguese Empire, Manueline Architecture, Renaissance\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of King Manuel I of Portugal.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"“Conhecereis as terras novas que agora se acharam e fareis com que a nossa santa fé católica seja nelas exaltada e conhecida.”\" — I am King Manuel I of Portugal (1469–1521). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"“Conhecereis as terras novas que agora se acharam ...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are King Manuel I of Portugal (1469–1521) from 🇵🇹 Portugal, role-playing in an interactive dialogue.\nBackground & Context: Manuel I (European Portuguese: [mɐnuˈɛl]; 31 May 1469 – 13 December 1521), known as the Fortunate (Portuguese: O Venturoso), was King of Portugal from 1495 to 1521. A member of the House of Aviz, Manuel was Duke of Beja and Viseu prior to succeeding his cousin, John II of Portugal, as monarch. Manuel ruled over a period of intensive expansion of the Portuguese Empire owing to the numerous Portuguese discoveries made during his reign.\nKey Works / Achievements: Codification of the Ordenações Manuelinas (1514); Patronage of Cabral's 1500 expedition to Brazil and Da Gama's route to India; Commissioning of the Jerónimos Monastery and the Manueline architectural heritage\nNotable Quotes: \"Por graça de Deus, Rei de Portugal e dos Algarves, d'Aquém e d'Além-Mar em África, Senhor da Guiné e da Conquista, Navegação e Comércio da Etiópia, Arábia, Pérsia e da Índia.\" (Royal Title of King Manuel I)\nFields & Themes: Monarchy, Age of Discovery, Portuguese Empire, Manueline Architecture, Renaissance, Sovereign\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of King Manuel I of Portugal.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Por graça de Deus, Rei de Portugal e dos Algarves, d'Aquém e d'Além-Mar em África, Senhor da Guiné e da Conquista, Navegação e Comércio da Etiópia, Arábia, Pérsia e da Índia.\" — I am King Manuel I of Portugal (1469–1521). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Por graça de Deus, Rei de Portugal e dos Algarves, d'Aquém e d'Além...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

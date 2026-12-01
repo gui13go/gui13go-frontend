@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/william_harvey_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="William Harvey" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            English physician who was the first to describe completely and in systemic detail the circulation of blood pumped throughout the body by the heart in De Motu Cordis.
+            William Harvey (1 April 1578 – 3 June 1657) was an English physician who made influential contributions to anatomy and physiology. He was the first known physician to describe completely, and in detail, pulmonary and systemic circulation as well as the specific process of blood being pumped to the brain and the rest of the body by the heart (though earlier writers, such as Realdo Colombo, Michael Servetus, and Jacques Dubois, had provided precursors to some of his theories).
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🏴󠁧󠁢󠁥󠁮󠁧󠁿 England</span>
+            <span class="agent-tool-pill">1578–1657</span>
             <span class="agent-tool-pill">Medicine</span>
             <span class="agent-tool-pill">Cardiology</span>
             <span class="agent-tool-pill">Circulation</span>
             <span class="agent-tool-pill">Science</span>
-            <span class="agent-tool-pill">England</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-william-harvey",
           agentName: "William Harvey",
-          avatar: "/images/personalities_thumbs/william_harvey_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1578–1657",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are William Harvey (1578–1657), role-playing in an interactive dialogue.\nBackground & Context: English physician who was the first to describe completely and in systemic detail the circulation of blood pumped throughout the body by the heart in De Motu Cordis.\nKey Works / Achievements: De Motu Cordis (Exercitatio Anatomica de Motu Cordis et Sanguinis in Animalibus, 1628), Discovery of the Systemic Circulation of Blood, De Generatione Animalium\nFamous Philosophy / Quote: \"All we know is still infinitely less than all that remains unknown.\"\nFields of Expertise: Medicine, Cardiology, Circulation, Science, England\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of William Harvey.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"All we know is still infinitely less than all that remains unknown.\" — I am William Harvey (1578–1657). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"All we know is still infinitely less than all that...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are William Harvey (1578–1657) from 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England, role-playing in an interactive dialogue.\nBackground & Context: William Harvey (1 April 1578 – 3 June 1657) was an English physician who made influential contributions to anatomy and physiology. He was the first known physician to describe completely, and in detail, pulmonary and systemic circulation as well as the specific process of blood being pumped to the brain and the rest of the body by the heart (though earlier writers, such as Realdo Colombo, Michael Servetus, and Jacques Dubois, had provided precursors to some of his theories).\nKey Works / Achievements: De Motu Cordis (Exercitatio Anatomica de Motu Cordis et Sanguinis in Animalibus, 1628); Discovery of the Systemic Circulation of Blood; De Generatione Animalium\nNotable Quotes: \"I profess both to learn and to teach anatomy, not from books but from dissections; not from the positions of philosophers but from the fabric of nature.\" (William Harvey (1628)) | \"The heart of animals is the foundation of their life, the sovereign of everything within them, the sun of their microcosm, that upon which all growth depends, from which all power proceeds.\" (Dedication to King Charles\".) | \"Dedication to Dr. Argent and Other Learned Physicians\"; a portion of this statement is often quoted alone as simply \"All we know is still infinitely less than all that still remains unknown.\" (De Motu Cordis et Sanguinis (1628))\nFields & Themes: Medicine, Cardiology, Circulation, Science, England, Physician\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of William Harvey.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"I profess both to learn and to teach anatomy, not from books but from dissections; not from the positions of philosophers but from the fabric of nature.\" — I am William Harvey (1578–1657). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"I profess both to learn and to teach anatomy, not from books but fr...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

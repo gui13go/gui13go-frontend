@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Afro-Brazilian lawyer, journalist, orator, poet, and passionate abolitionist who, having been illegally sold into slavery by his own father at age ten, taught himself to read, purchased his freedom, and utilized judicial advocacy to personally liberate over 500 enslaved individuals in Brazilian courts, becoming a revered pioneer of Brazilian civil rights.
+            Luís Gonzaga Pinto da Gama (21 June 1831 – 24 August 1882) was a Brazilian lawyer, abolitionist, orator, journalist and writer, and the Patron of the abolition of slavery in Brazil. Born to a free black mother and a white father, he was nevertheless made a slave at the age of 10, and remained illiterate until the age of 17. He judicially won his own freedom and began to work as a lawyer on behalf of the captives, and by the age of 29 he was already an established author and considered &quot;the greatest abolitionist in Brazil&quot;.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇧🇷 Brazil</span>
+            <span class="agent-tool-pill">1830–1882</span>
             <span class="agent-tool-pill">Abolitionism</span>
             <span class="agent-tool-pill">Civil Rights</span>
             <span class="agent-tool-pill">Lawyer</span>
             <span class="agent-tool-pill">Black History</span>
-            <span class="agent-tool-pill">Literature</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -704,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-luiz-gama",
           agentName: "Luiz Gama",
-          avatar: "/images/personalities/luiz_gama_portrait.jpg",
+          avatar: "/images/personalities_thumbs/luiz_gama_portrait.webp",
           role: "1830–1882",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Luiz Gama (1830–1882), role-playing in an interactive dialogue.\nBackground & Context: Afro-Brazilian lawyer, journalist, orator, poet, and passionate abolitionist who, having been illegally sold into slavery by his own father at age ten, taught himself to read, purchased his freedom, and utilized judicial advocacy to personally liberate over 500 enslaved individuals in Brazilian courts, becoming a revered pioneer of Brazilian civil rights.\nKey Works / Achievements: Primeiras Trovas Burlescas de Getulino (Satirical and abolitionist poetry, 1859), Legal defense resulting in the judicial emancipation of over 500 enslaved people, Abolitionist journalism in Radical Paulistano and Gazeta da Tarde, Co-founding of the Clube Radical Paulistano and republican mobilization\nFamous Philosophy / Quote: \"“O escravo que mata o senhor, seja em que circunstância for, mata sempre em legítima defesa.”\"\nFields of Expertise: Abolitionism, Civil Rights, Lawyer, Black History, Literature, Brazilian History\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Luiz Gama.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"“O escravo que mata o senhor, seja em que circunstância for, mata sempre em legítima defesa.”\" — I am Luiz Gama (1830–1882). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"“O escravo que mata o senhor, seja em que circunst...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Luiz Gama (1830–1882) from 🇧🇷 Brazil, role-playing in an interactive dialogue.\nBackground & Context: Luís Gonzaga Pinto da Gama (21 June 1831 – 24 August 1882) was a Brazilian lawyer, abolitionist, orator, journalist and writer, and the Patron of the abolition of slavery in Brazil. Born to a free black mother and a white father, he was nevertheless made a slave at the age of 10, and remained illiterate until the age of 17. He judicially won his own freedom and began to work as a lawyer on behalf of the captives, and by the age of 29 he was already an established author and considered \"the greatest abolitionist in Brazil\".\nKey Works / Achievements: Primeiras Trovas Burlescas de Getulino (Satirical and abolitionist poetry, 1859); Legal defense resulting in the judicial emancipation of over 500 enslaved people; Abolitionist journalism in Radical Paulistano and Gazeta da Tarde; Co-founding of the Clube Radical Paulistano and republican mobilization\nNotable Quotes: \"Em nós, até a cor é um defeito, um vício imperdoável de origem... mas ante a lei da humanidade todos os homens nascem livres.\" (Artigos Abolicionistas de Luiz Gama) | \"Slavery is a kind of social leprosy: it has often been abolished by legislators and restored by education under various aspects.\" (1876. Source: Luiz Gama foi o 1º jornalista brasileiro negro, mas ainda é desconhecido.) | \"I am an abolitionist, without reservation; I am a citizen; I believe I have done my duty.\" (A Província de São Paulo, “Questão forense”, October 14, 1880. Source: Defendeu escravizados: O...)\nFields & Themes: Abolitionism, Civil Rights, Lawyer, Black History, Literature, Brazilian History\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Luiz Gama.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Em nós, até a cor é um defeito, um vício imperdoável de origem... mas ante a lei da humanidade todos os homens nascem livres.\" — I am Luiz Gama (1830–1882). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Em nós, até a cor é um defeito, um vício imperdoável de origem... m...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

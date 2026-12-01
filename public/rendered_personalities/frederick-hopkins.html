@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/placeholder-avatar.webp" 
+            src="/images/personalities/frederick-hopkins_portrait.jpg" 
             alt="Frederick Hopkins" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Sir Frederick Gowland Hopkins was an English biochemist who was awarded the Nobel Prize in Physiology or Medicine in 1929, with Christiaan Eijkman, for the discovery of vitamins. He also discovered the amino acid tryptophan, in 1901.
+            Sir Frederick Gowland Hopkins was an English biochemist whose nutritional research established the existence of vitamins as essential trace nutrients. After isolating the amino acid tryptophan in 1901, he demonstrated through feeding experiments that animals could not thrive on purified proteins, fats, carbohydrates, and minerals alone without &quot;accessory food factors&quot; later named vitamins. He shared the 1929 Nobel Prize in Physiology or Medicine with Christiaan Eijkman for this discovery and also isolated glutathione while serving as president of the Royal Society.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇬🇧 United Kingdom</span>
+            <span class="agent-tool-pill">1861–1947</span>
             <span class="agent-tool-pill">Science</span>
             <span class="agent-tool-pill">Medicine</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
+            <span class="agent-tool-pill">Biochemist</span>
+            <span class="agent-tool-pill">Physician</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-frederick-hopkins",
           agentName: "Frederick Hopkins",
-          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
+          avatar: "/images/personalities_thumbs/frederick-hopkins_portrait.webp",
           role: "1861–1947",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Frederick Hopkins (1861–1947), role-playing in an interactive dialogue.\nBackground & Context: Sir Frederick Gowland Hopkins was an English biochemist who was awarded the Nobel Prize in Physiology or Medicine in 1929, with Christiaan Eijkman, for the discovery of vitamins. He also discovered the amino acid tryptophan, in 1901.\nKey Works / Achievements: Formulation of Pioneering Scientific Theories\nFamous Philosophy / Quote: \"The pursuit of truth is more valuable than its possession; in nature we find the ultimate law.\"\nFields of Expertise: Science, Medicine, History, Culture\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Frederick Hopkins.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"The pursuit of truth is more valuable than its possession; in nature we find the ultimate law.\" — I am Frederick Hopkins (1861–1947). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"The pursuit of truth is more valuable than its possession; i...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Frederick Hopkins (1861–1947) from 🇬🇧 United Kingdom, role-playing in an interactive dialogue.\nBackground & Context: Sir Frederick Gowland Hopkins was an English biochemist whose nutritional research established the existence of vitamins as essential trace nutrients. After isolating the amino acid tryptophan in 1901, he demonstrated through feeding experiments that animals could not thrive on purified proteins, fats, carbohydrates, and minerals alone without \"accessory food factors\" later named vitamins. He shared the 1929 Nobel Prize in Physiology or Medicine with Christiaan Eijkman for this discovery and also isolated glutathione while serving as president of the Royal Society.\nKey Works / Achievements: Discovery of Accessory Food Factors / Vitamins (1906–1912); Isolation of Tryptophan (1901); Isolation of Glutathione (1921); 1929 Nobel Prize in Physiology or Medicine\nNotable Quotes: \"The circumstances of my most enviable position here today will justify me in dealing rather with the earlier history of the subject.\" (Nobel Lecture: The Earlier History of Vitamin Research (1929))\nFields & Themes: Science, Medicine, Biochemist, Physician, Academic\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Frederick Hopkins.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"The circumstances of my most enviable position here today will justify me in dealing rather with the earlier history of the subject.\" — I am Frederick Hopkins (1861–1947). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"The circumstances of my most enviable position here today will just...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

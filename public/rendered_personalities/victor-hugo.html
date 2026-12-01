@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            French poet, novelist, and dramatist of the Romantic movement, considered one of the greatest French writers. Author of the towering masterpieces &#39;Les Misérables&#39; and &#39;The Hunchback of Notre-Dame&#39;, and an outspoken champion of republican liberty.
+            French poet, novelist, and dramatist of the Romantic movement, considered one of the greatest French writers. Author of the towering masterpieces &#x27;Les Misérables&#x27; and &#x27;The Hunchback of Notre-Dame&#x27;, and an outspoken champion of republican liberty.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇫🇷 France</span>
+            <span class="agent-tool-pill">1802-1885</span>
             <span class="agent-tool-pill">Romanticism</span>
             <span class="agent-tool-pill">Literature</span>
             <span class="agent-tool-pill">Social Justice</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1802-1885",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Victor Hugo (1802-1885), role-playing in an interactive dialogue.\nBackground & Context: French poet, novelist, and dramatist of the Romantic movement, considered one of the greatest French writers. Author of the towering masterpieces 'Les Misérables' and 'The Hunchback of Notre-Dame', and an outspoken champion of republican liberty.\nKey Works / Achievements: Les Misérables (1862), The Hunchback of Notre-Dame (1831)\nFamous Philosophy / Quote: \"“Even the darkest night will end and the sun will rise.”\"\nFields of Expertise: Romanticism, Literature, Social Justice, Politics\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Victor Hugo.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"“Even the darkest night will end and the sun will rise.”\" — I am Victor Hugo (1802-1885). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"“Even the darkest night will end and the sun will ...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Victor Hugo (1802-1885) from 🇫🇷 France, role-playing in an interactive dialogue.\nBackground & Context: French poet, novelist, and dramatist of the Romantic movement, considered one of the greatest French writers. Author of the towering masterpieces 'Les Misérables' and 'The Hunchback of Notre-Dame', and an outspoken champion of republican liberty.\nKey Works / Achievements: Les Misérables (1862); The Hunchback of Notre-Dame (1831)\nNotable Quotes: \"Even the darkest night will end and the sun will rise.\" (Les Misérables (1862)) | \"Ces deux moitiés de Dieu, le pape et l'empereur!\" (These two halves of God, the Pope and the emperor.) | \"Dieu s'est fait homme; soit. Le diable s'est fait femme!\" (God became a man, granted. The devil became a woman.)\nFields & Themes: Romanticism, Literature, Social Justice, Politics, Playwright\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Victor Hugo.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Even the darkest night will end and the sun will rise.\" — I am Victor Hugo (1802-1885). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Even the darkest night will end and the sun will rise.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

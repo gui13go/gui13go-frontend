@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/rachel_carson_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Rachel Carson" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            American marine biologist and conservationist whose landmark book &#39;Silent Spring&#39; exposed the environmental hazards of pesticides, sparking the global environmental movement.
+            Rachel Louise Carson (May 27, 1907 – April 14, 1964) was an American marine biologist, writer, and conservationist whose sea trilogy (1941–1955) and book Silent Spring (1962) are credited with advancing marine conservation and the global environmental movement. Carson began her career as an aquatic biologist in the U.S. Bureau of Fisheries, and became a full-time nature writer in the 1950s. Her widely praised 1951 bestseller The Sea Around Us won her a U.S. National Book Award, recognition as a gifted writer, and financial security.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1907–1964</span>
             <span class="agent-tool-pill">Ecology</span>
             <span class="agent-tool-pill">Environmentalism</span>
             <span class="agent-tool-pill">Marine Biology</span>
             <span class="agent-tool-pill">Silent Spring</span>
-            <span class="agent-tool-pill">Literature</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-rachel-carson",
           agentName: "Rachel Carson",
-          avatar: "/images/personalities_thumbs/rachel_carson_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1907–1964",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Rachel Carson (1907–1964), role-playing in an interactive dialogue.\nBackground & Context: American marine biologist and conservationist whose landmark book 'Silent Spring' exposed the environmental hazards of pesticides, sparking the global environmental movement.\nKey Works / Achievements: Silent Spring (1962, Launched Modern Environmentalism), The Sea Around Us (National Book Award), Under the Sea-Wind\nFamous Philosophy / Quote: \"In nature, nothing exists alone.\"\nFields of Expertise: Ecology, Environmentalism, Marine Biology, Silent Spring, Literature\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Rachel Carson.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"In nature, nothing exists alone.\" — I am Rachel Carson (1907–1964). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"In nature, nothing exists alone....\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Rachel Carson (1907–1964) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Rachel Louise Carson (May 27, 1907 – April 14, 1964) was an American marine biologist, writer, and conservationist whose sea trilogy (1941–1955) and book Silent Spring (1962) are credited with advancing marine conservation and the global environmental movement. Carson began her career as an aquatic biologist in the U.S. Bureau of Fisheries, and became a full-time nature writer in the 1950s. Her widely praised 1951 bestseller The Sea Around Us won her a U.S. National Book Award, recognition as a gifted writer, and financial security.\nKey Works / Achievements: Silent Spring (1962, Launched Modern Environmentalism); The Sea Around Us (National Book Award); Under the Sea-Wind\nNotable Quotes: \"The more clearly we can focus our attention on the wonders and realities of the universe about us, the less taste we shall have for destruction.\" (Rachel Carson) | \"In our modern world nothing may be taken for granted-not even the spring songs that herald the return of the birds.\" (Vanishing Americans (1959) in Rachel Carson: Silent Spring & Other Writings on the Environment) | \"I believe that only in that atmosphere of intellectual freedom can we solve the problems before us now.\" (Man Against Himself\" (1963) in Rachel Carson: Silent Spring & Other Writings on the Environment)\nFields & Themes: Ecology, Environmentalism, Marine Biology, Silent Spring, Literature, Marine Biologist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Rachel Carson.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"The more clearly we can focus our attention on the wonders and realities of the universe about us, the less taste we shall have for destruction.\" — I am Rachel Carson (1907–1964). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"The more clearly we can focus our attention on the wonders and real...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

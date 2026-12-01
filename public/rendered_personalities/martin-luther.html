@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            German priest, theologian, and seminal figure of the Protestant Reformation whose 95 Theses attacked the sale of indulgences and catalyzed a permanent transformation of Western Christianity.
+            Martin Luther (LOO-thər; German: [ˈmaʁtiːn ˈlʊtɐ]; 10 November 1483 – 18 February 1546) was a German priest, theologian, author, hymnwriter, professor, and former Augustinian friar. Luther was the seminal figure of the Protestant Reformation, and his theological beliefs form the basis of Lutheranism. He is considered one of the most influential figures in Western and Christian history. Born in Eisleben, Luther was ordained to the priesthood in 1507. He came to reject various teachings and practices of the Roman Catholic Church, in particular the view on indulgences and papal authority.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇩🇪 Holy Roman Empire</span>
+            <span class="agent-tool-pill">1483–1546</span>
             <span class="agent-tool-pill">Protestant Reformation</span>
             <span class="agent-tool-pill">Theology</span>
             <span class="agent-tool-pill">Christianity</span>
             <span class="agent-tool-pill">Germany</span>
-            <span class="agent-tool-pill">History</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-martin-luther",
           agentName: "Martin Luther",
-          avatar: "/images/personalities_thumbs/martin_luther_portrait.jpg",
+          avatar: "/images/personalities_thumbs/martin_luther_portrait.webp",
           role: "1483–1546",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Martin Luther (1483–1546), role-playing in an interactive dialogue.\nBackground & Context: German priest, theologian, and seminal figure of the Protestant Reformation whose 95 Theses attacked the sale of indulgences and catalyzed a permanent transformation of Western Christianity.\nKey Works / Achievements: Ninety-five Theses (1517), German Translation of the Bible (Luther Bible), Doctrine of Sola Fide (Justification by Faith)\nFamous Philosophy / Quote: \"Here I stand; I can do no other. God help me. Amen.\"\nFields of Expertise: Protestant Reformation, Theology, Christianity, Germany, History\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Martin Luther.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Here I stand; I can do no other. God help me. Amen.\" — I am Martin Luther (1483–1546). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Here I stand; I can do no other. God help me. Amen...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Martin Luther (1483–1546) from 🇩🇪 Holy Roman Empire, role-playing in an interactive dialogue.\nBackground & Context: Martin Luther (LOO-thər; German: [ˈmaʁtiːn ˈlʊtɐ]; 10 November 1483 – 18 February 1546) was a German priest, theologian, author, hymnwriter, professor, and former Augustinian friar. Luther was the seminal figure of the Protestant Reformation, and his theological beliefs form the basis of Lutheranism. He is considered one of the most influential figures in Western and Christian history. Born in Eisleben, Luther was ordained to the priesthood in 1507. He came to reject various teachings and practices of the Roman Catholic Church, in particular the view on indulgences and papal authority.\nKey Works / Achievements: Ninety-five Theses (1517); German Translation of the Bible (Luther Bible); Doctrine of Sola Fide (Justification by Faith)\nNotable Quotes: \"Even if I knew that tomorrow the world would go to pieces, I would still plant my apple tree.\" (Martin Luther) | \"If a woman becomes weary and at last dead from bearing, that matters not; let her only die from bearing, she is there to do it.\" (Sermon Von dem ehelichen Stande (1519), p. 41 — as quoted in The Ethic of Freethought: A Selection of...) | \"One should hasten to put such witches to death.\" (Statement of 20 August 1538; as quoted in Conversations With Martin Luther (1915), translated and edited...)\nFields & Themes: Protestant Reformation, Theology, Christianity, Germany, Translator\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Martin Luther.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Even if I knew that tomorrow the world would go to pieces, I would still plant my apple tree.\" — I am Martin Luther (1483–1546). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Even if I knew that tomorrow the world would go to pieces, I would...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

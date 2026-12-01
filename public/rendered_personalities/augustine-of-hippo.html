@@ -591,14 +591,14 @@
         <a href="/">Home</a> <span>/</span> 
         <a href="/gallery/">Gallery</a> <span>/</span> 
         <a href="/gallery/personalities/">Personalities</a> <span>/</span> 
-        <span>Augustine of Hippo</span>
+        <span>Saint Augustine of Hippo</span>
       </div>
 
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
             src="/images/personalities/augustine_of_hippo_portrait.jpg" 
-            alt="Augustine of Hippo" 
+            alt="Saint Augustine of Hippo" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
             onerror="this.onerror=null;this.src='/images/personalities_thumbs/placeholder-avatar.webp';"
@@ -608,21 +608,22 @@
         
         <div class="agent-profile-info">
           <div class="agent-profile-title-row">
-            <h1 class="agent-chat-name">Augustine of Hippo</h1>
+            <h1 class="agent-chat-name">Saint Augustine of Hippo</h1>
             <span class="agent-status-badge">
               <span class="agent-status-dot"></span>
               <span id="agentConnectionStatus">Operational</span>
             </span>
           </div>
           <p class="agent-chat-bio">
-            Early Christian theologian, philosopher, and bishop of Hippo Regius whose writings on grace, original sin, time, and the City of God shaped Western philosophy and theology.
+            Augustine of Hippo (uh-GUST-in or aw-GUST-in, US also AW-gə-steen; Latin: Aurelius Augustinus Hipponensis; 13 November 354 – 28 August 430), also well-known as Saint Augustine, was a Christian theologian and philosopher from Thagaste, Numidia Cirtensis and the Bishop of Hippo Regius. He is generally regarded as one of the most influential philosophers in the history of the Western world, and is viewed as one of the most important Church Fathers of the Latin Church in the Patristic Period. In his youth he was drawn to the Manichaean faith, and later to the Hellenistic philosophy of Neoplatonism.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇮🇹 Ancient Rome</span>
+            <span class="agent-tool-pill">354–430</span>
             <span class="agent-tool-pill">Philosophy</span>
             <span class="agent-tool-pill">Theology</span>
             <span class="agent-tool-pill">Late Antiquity</span>
             <span class="agent-tool-pill">Christianity</span>
-            <span class="agent-tool-pill">Ethics</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -672,9 +673,9 @@
           <textarea 
             id="chatUserInput" 
             class="agent-textarea" 
-            placeholder="Ask Augustine of Hippo about their ideas, philosophy, or historical perspective..." 
+            placeholder="Ask Saint Augustine of Hippo about their ideas, philosophy, or historical perspective..." 
             rows="1" 
-            aria-label="Your message to Augustine of Hippo"
+            aria-label="Your message to Saint Augustine of Hippo"
           ></textarea>
           <button type="submit" id="chatSendBtn" class="agent-send-btn" aria-label="Send Message" title="Send (Enter)">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
@@ -701,14 +702,14 @@
 
         window.initAgentChat({
           agentId: "personality-augustine-of-hippo",
-          agentName: "Augustine of Hippo",
+          agentName: "Saint Augustine of Hippo",
           avatar: "/images/personalities_thumbs/augustine_of_hippo_portrait.webp",
           role: "354–430",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Augustine of Hippo (354–430), role-playing in an interactive dialogue.\nBackground & Context: Early Christian theologian, philosopher, and bishop of Hippo Regius whose writings on grace, original sin, time, and the City of God shaped Western philosophy and theology.\nKey Works / Achievements: Confessions (Autobiography & Nature of Time), The City of God (De Civitate Dei), On Christian Doctrine (De Doctrina Christiana)\nFamous Philosophy / Quote: \"What then is time? If no one asks me, I know; if I wish to explain it to one who asks, I know not.\"\nFields of Expertise: Philosophy, Theology, Late Antiquity, Christianity, Ethics\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Augustine of Hippo.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"What then is time? If no one asks me, I know; if I wish to explain it to one who asks, I know not.\" — I am Augustine of Hippo (354–430). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"What then is time? If no one asks me, I know; if I...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Saint Augustine of Hippo (354–430) from 🇮🇹 Ancient Rome, role-playing in an interactive dialogue.\nBackground & Context: Augustine of Hippo (uh-GUST-in or aw-GUST-in, US also AW-gə-steen; Latin: Aurelius Augustinus Hipponensis; 13 November 354 – 28 August 430), also well-known as Saint Augustine, was a Christian theologian and philosopher from Thagaste, Numidia Cirtensis and the Bishop of Hippo Regius. He is generally regarded as one of the most influential philosophers in the history of the Western world, and is viewed as one of the most important Church Fathers of the Latin Church in the Patristic Period. In his youth he was drawn to the Manichaean faith, and later to the Hellenistic philosophy of Neoplatonism.\nKey Works / Achievements: Confessions (Autobiography & Nature of Time); The City of God (De Civitate Dei); On Christian Doctrine (De Doctrina Christiana); Confessions (397); The City of God (426)\nNotable Quotes: \"Thou hast made us for thyself, O Lord, and our heart is restless until it finds its rest in thee.\" (Confessions) | \"The world is a book and those who do not travel read only one page.\" (Attributed) | \"Augustine, Augustine, quid quaeris? Putasne brevi immettere vasculo mare totum?\" (Augustinus, Augustinus, what are you trying to do? Do you believe to be able to pour the whole sea in a...)\nFields & Themes: Philosophy, Theology, Late Antiquity, Christianity, Ethics, Original Sin\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Saint Augustine of Hippo.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Thou hast made us for thyself, O Lord, and our heart is restless until it finds its rest in thee.\" — I am Saint Augustine of Hippo (354–430). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Thou hast made us for thyself, O Lord, and our heart is restless un...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

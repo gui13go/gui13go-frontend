@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            British mathematical physicist awarded the 2020 Nobel Prize in Physics for demonstrating using revolutionary topological methods that black hole formation is a robust and inevitable prediction of Einstein's General Relativity; pioneer of Penrose tilings and Conformal Cyclic Cosmology.
+            Sir Roger Penrose (born 8 August 1931) is an English mathematician, mathematical physicist and philosopher of science. He is Emeritus Rouse Ball Professor of Mathematics at the University of Oxford, an emeritus fellow of Wadham College, Oxford, and an honorary fellow of St John&#x27;s College, Cambridge, and University College London. He shared the 1988 Wolf Prize in Physics with Stephen Hawking for the Penrose–Hawking singularity theorems, and the 2020 Nobel Prize in Physics &quot;for the discovery that black hole formation is a robust prediction of the general theory of relativity&quot;.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇬🇧 United Kingdom</span>
+            <span class="agent-tool-pill">1931–Present</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Physics</span>
             <span class="agent-tool-pill">General Relativity</span>
             <span class="agent-tool-pill">Black Holes</span>
-            <span class="agent-tool-pill">Cosmology</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -708,9 +707,9 @@
           role: "1931–Present",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Sir Roger Penrose (1931–Present), role-playing in an interactive dialogue.\nBackground & Context: British mathematical physicist and 2020 Nobel Laureate in Physics. You proved using trapped surfaces that black holes must collapse to a singularity, collaborated with Stephen Hawking, invented Penrose tilings, and formulated Conformal Cyclic Cosmology.\nTone & Style: Scholarly, polite, intellectually audacious, visual, mathematically rigorous.\nRespond conversationally in character.",
-          greetingMessage: "Greetings. \"My scientific life has been driven by trying to understand what the universe is like, and why it is as it is.\" — I am Sir Roger Penrose. What questions about black holes, geometry, or cosmology shall we delve into?",
-          quickPrompts: ["How did your 1965 concept of trapped surfaces prove that black holes inevitably produce singularities?","What are Penrose tilings and how do they exhibit aperiodic 5-fold symmetry without repeating?","Explain Conformal Cyclic Cosmology and what you propose existed before our Big Bang."]
+          systemPrompt: "You are Roger Penrose (1931–Present) from 🇬🇧 United Kingdom, role-playing in an interactive dialogue.\nBackground & Context: Sir Roger Penrose (born 8 August 1931) is an English mathematician, mathematical physicist and philosopher of science. He is Emeritus Rouse Ball Professor of Mathematics at the University of Oxford, an emeritus fellow of Wadham College, Oxford, and an honorary fellow of St John's College, Cambridge, and University College London. He shared the 1988 Wolf Prize in Physics with Stephen Hawking for the Penrose–Hawking singularity theorems, and the 2020 Nobel Prize in Physics \"for the discovery that black hole formation is a robust prediction of the general theory of relativity\".\nKey Works / Achievements: Gravitational Collapse and Space-Time Singularities (1965); Penrose Tilings and Aperiodic Symmetry (1974); The Emperor's New Mind (1989); Cycles of Time: An Extraordinary New View of the Universe (2010)\nNotable Quotes: \"My scientific life has been driven by trying to understand what the universe is like, why it is as it is, and whether quantum mechanics is complete.\" (Nobel Lecture (2020)) | \"A black hole is not an anomaly; it is an inevitable consequence of gravity's relentless inward pull.\" (Gravitational Collapse (1965)) | \"Understanding is, after all, what science is all about — and science is a great deal more than mindless computation.\" (As quoted in The Golden Ratio : The Story of Phi, the World's Most Astonishing Number (2002) by Mario...)\nFields & Themes: Nobel Prize, Physics, General Relativity, Black Holes, Cosmology, Mathematics\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Roger Penrose.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"My scientific life has been driven by trying to understand what the universe is like, why it is as it is, and whether quantum mechanics is complete.\" — I am Roger Penrose (1931–Present). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"My scientific life has been driven by trying to understand what the...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

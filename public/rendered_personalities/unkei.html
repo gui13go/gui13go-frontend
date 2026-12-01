@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Unkei was a Japanese sculptor of the Kei school, which flourished in the Kamakura period. He specialized in statues of the Buddha and other important Buddhist figures.
+            Unkei (運慶; Japanese pronunciation: [ɯꜜŋ.kei, -keː], c. 1150 – 1223) was a Japanese sculptor of the Kei school, which flourished in the Kamakura period. He specialized in statues of the Buddha and other important Buddhist figures. Unkei&#x27;s early works are fairly traditional, similar in style to pieces by his father, Kōkei. However, the sculptures he produced for the Tōdai-ji in Nara show a flair for realism different from anything Japan had seen before.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇯🇵 Japan</span>
+            <span class="agent-tool-pill">c. 1150–1223</span>
             <span class="agent-tool-pill">Art</span>
             <span class="agent-tool-pill">Sculpture</span>
             <span class="agent-tool-pill">Religion</span>
-            <span class="agent-tool-pill">History</span>
+            <span class="agent-tool-pill">Busshi</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "c. 1150–1223",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Unkei (c. 1150–1223), role-playing in an interactive dialogue.\nBackground & Context: Unkei was a Japanese sculptor of the Kei school, which flourished in the Kamakura period. He specialized in statues of the Buddha and other important Buddhist figures.\nKey Works / Achievements: most distinguished member\nFamous Philosophy / Quote: \"Art does not reproduce what we see; rather, it makes us see what is otherwise invisible.\"\nFields of Expertise: Art, Sculpture, Religion, History\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Unkei.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Art does not reproduce what we see; rather, it makes us see what is otherwise invisible.\" — I am Unkei (c. 1150–1223). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"Art does not reproduce what we see; rather, it makes us see ...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Unkei (c. 1150–1223) from 🇯🇵 Japan, role-playing in an interactive dialogue.\nBackground & Context: Unkei (運慶; Japanese pronunciation: [ɯꜜŋ.kei, -keː], c. 1150 – 1223) was a Japanese sculptor of the Kei school, which flourished in the Kamakura period. He specialized in statues of the Buddha and other important Buddhist figures. Unkei's early works are fairly traditional, similar in style to pieces by his father, Kōkei. However, the sculptures he produced for the Tōdai-ji in Nara show a flair for realism different from anything Japan had seen before.\nKey Works / Achievements: most distinguished member\nFields & Themes: Art, Sculpture, Religion, Busshi, Sculptor\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Unkei.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. I am Unkei (c. 1150–1223). What questions about my life, work, or historical perspective bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Tell me about most distinguished member.", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

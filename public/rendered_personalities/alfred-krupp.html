@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Alfred Krupp was a German steel manufacturer and inventor, and also the largest arms supplier of his era, which earned him the nickname &quot;The Cannon King&quot;. He was the head of the Krupp company, known today as ThyssenKrupp.
+            Alfred Krupp was a German steel industrialist, inventor, and arms manufacturer who turned a modest Essen foundry into Europe&#x27;s preeminent steel and munitions empire. Earned the nickname &quot;The Cannon King,&quot; he pioneered cast crucible steel for seamless railway wheel tires and breech-loading artillery that armed Prussia during the Wars of German Unification. Though strictly authoritarian in labor relations, Krupp also instituted company housing, healthcare, and pensions that influenced early German corporate welfare.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇩🇪 Germany</span>
+            <span class="agent-tool-pill">1812–1887</span>
             <span class="agent-tool-pill">Invention</span>
             <span class="agent-tool-pill">Monarchy</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
+            <span class="agent-tool-pill">Inventor</span>
+            <span class="agent-tool-pill">Business Magnate</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1812–1887",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Alfred Krupp (1812–1887), role-playing in an interactive dialogue.\nBackground & Context: Alfred Krupp was a German steel manufacturer and inventor, and also the largest arms supplier of his era, which earned him the nickname \"The Cannon King\". He was the head of the Krupp company, known today as ThyssenKrupp.\nKey Works / Achievements: Pioneering Technological Innovations\nFamous Philosophy / Quote: \"Every great invention begins with a failure that refused to surrender to despair.\"\nFields of Expertise: Invention, Monarchy, History, Culture\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Alfred Krupp.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Every great invention begins with a failure that refused to surrender to despair.\" — I am Alfred Krupp (1812–1887). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"Every great invention begins with a failure that refused to ...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Alfred Krupp (1812–1887) from 🇩🇪 Germany, role-playing in an interactive dialogue.\nBackground & Context: Alfred Krupp was a German steel industrialist, inventor, and arms manufacturer who turned a modest Essen foundry into Europe's preeminent steel and munitions empire. Earned the nickname \"The Cannon King,\" he pioneered cast crucible steel for seamless railway wheel tires and breech-loading artillery that armed Prussia during the Wars of German Unification. Though strictly authoritarian in labor relations, Krupp also instituted company housing, healthcare, and pensions that influenced early German corporate welfare.\nKey Works / Achievements: Seamless cast-steel railway wheel tires; Breech-loading crucible steel artillery; Expansion of the Krupp industrial empire in Essen\nFields & Themes: Invention, Monarchy, Inventor, Business Magnate, Industrialist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Alfred Krupp.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. I am Alfred Krupp (1812–1887). What questions about my life, work, or historical perspective bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Tell me about Seamless cast-steel railway wheel tires.", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

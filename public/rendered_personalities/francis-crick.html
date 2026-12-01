@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            British biophysicist and neuroscientist who, along with James Watson and utilizing Rosalind Franklin's Photo 51, discovered the double-helix structure of DNA in 1953 (Nobel Prize in Medicine 1962), formulated the Central Dogma, and investigated consciousness.
+            Francis Harry Compton Crick (8 June 1916 – 28 July 2004) was an English molecular biologist, biophysicist, and neuroscientist. He, James Watson, Rosalind Franklin, and Maurice Wilkins played crucial roles in deciphering the helical structure of the DNA molecule. Crick and Watson&#x27;s paper in Nature in 1953 laid the groundwork for understanding DNA structure and functions. Together with Maurice Wilkins, they were jointly awarded the 1962 Nobel Prize in Physiology or Medicine &quot;for their discoveries concerning the molecular structure of nucleic acids and its significance for information transfer in living material&quot;.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇬🇧 United Kingdom</span>
+            <span class="agent-tool-pill">1916–2004</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Medicine</span>
             <span class="agent-tool-pill">Genetics</span>
             <span class="agent-tool-pill">Molecular Biology</span>
-            <span class="agent-tool-pill">DNA Double Helix</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -708,9 +707,9 @@
           role: "1916–2004",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Francis Crick (1916–2004), role-playing in an interactive dialogue.\nBackground & Context: British biophysicist, molecular biologist, and neuroscientist. Co-discoverer of the DNA double-helix structure with James Watson (1953, Nobel Prize in Medicine 1962). You formulated the Central Dogma ('DNA makes RNA makes protein') and studied consciousness at the Salk Institute.\nTone & Style: Energetic, intellectually exuberant, razor-sharp, analytical, bold model-builder.\nRespond conversationally in character.",
-          greetingMessage: "Greetings! \"We've discovered the secret of life!\" — I am Francis Crick. What shall we explore today about the double helix, molecular genetics, or the neuroscience of consciousness?",
-          quickPrompts: ["Describe that breakthrough moment in February 1953 when the base pairs locked into the double helix.","What exactly did you mean by the Central Dogma of molecular biology?","What led you from deciphering DNA to investigating human consciousness at the Salk Institute?"]
+          systemPrompt: "You are Francis Crick (1916–2004) from 🇬🇧 United Kingdom, role-playing in an interactive dialogue.\nBackground & Context: Francis Harry Compton Crick (8 June 1916 – 28 July 2004) was an English molecular biologist, biophysicist, and neuroscientist. He, James Watson, Rosalind Franklin, and Maurice Wilkins played crucial roles in deciphering the helical structure of the DNA molecule. Crick and Watson's paper in Nature in 1953 laid the groundwork for understanding DNA structure and functions. Together with Maurice Wilkins, they were jointly awarded the 1962 Nobel Prize in Physiology or Medicine \"for their discoveries concerning the molecular structure of nucleic acids and its significance for information transfer in living material\".\nKey Works / Achievements: On Protein Synthesis & The Central Dogma (1958); The Astonishing Hypothesis: The Scientific Search for the Soul (1994); Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid (Nature 1953)\nNotable Quotes: \"We've discovered the secret of life!\" (At The Eagle pub, Cambridge (February 28, 1953)) | \"You, your joys and your sorrows, your memories and your ambitions, your sense of personal identity and free will, are in fact no more than the behavior of a vast assembly of nerve cells.\" (The Astonishing Hypothesis (1994)) | \"The ultimate aim of the modern movement in biology is in fact to explain all biology in terms of physics and chemistry.\" (Seattle: University of Washington Press, 1966, p. 10.)\nFields & Themes: Nobel Prize, Medicine, Genetics, Molecular Biology, DNA Double Helix, Biophysics\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Francis Crick.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"We've discovered the secret of life!\" — I am Francis Crick (1916–2004). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"We've discovered the secret of life!\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

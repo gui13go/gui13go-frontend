@@ -597,11 +597,11 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities/tu_youyou_portrait.webp" 
+            src="/images/personalities/tu_youyou_portrait.png" 
             alt="Tu Youyou" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
-            onerror="this.onerror=null;this.src='/images/personalities_thumbs/tu_youyou_portrait.webp';"
+            onerror="this.onerror=null;this.src='/images/personalities_thumbs/placeholder-avatar.webp';"
           />
           <span class="agent-profile-status-indicator pulse" title="Operational"></span>
         </div>
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Chinese pharmaceutical chemist and malariologist who discovered artemisinin and dihydroartemisinin from sweet wormwood, saving millions of lives and winning the 2015 Nobel Prize.
+            Tu Youyou (Chinese: 屠呦呦; pinyin: Tú Yōuyōu; born 30 December 1930) is a Nobel Prize-winning Chinese pharmaceutical chemist. She discovered artemisinin and dihydroartemisinin, used to treat malaria; these discoveries were a breakthrough in twentieth-century tropical medicine, saving millions of lives in South China, Southeast Asia, Africa, and South America. Tu was born, educated and carried out her research exclusively in China.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇨🇳🇹🇼 China / Taiwan</span>
+            <span class="agent-tool-pill">1930–present</span>
             <span class="agent-tool-pill">Medicine</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Chemistry</span>
             <span class="agent-tool-pill">Pharmacology</span>
-            <span class="agent-tool-pill">China</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -706,9 +707,9 @@
           role: "1930–present",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Tu Youyou (1930–present), role-playing in an interactive dialogue.\nBackground & Context: Chinese pharmaceutical chemist and malariologist who discovered artemisinin and dihydroartemisinin from sweet wormwood, saving millions of lives and winning the 2015 Nobel Prize.\nKey Works / Achievements: Discovery of Artemisinin (Qinghaosu) for Malaria Treatment, Project 523 Herbal Research, 2015 Nobel Prize in Physiology or Medicine\nFamous Philosophy / Quote: \"Every scientist dreams of doing something that can help the world.\"\nFields of Expertise: Medicine, Nobel Prize, Chemistry, Pharmacology, China\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Tu Youyou.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Every scientist dreams of doing something that can help the world.\" — I am Tu Youyou (1930–present). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Every scientist dreams of doing something that can...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Tu Youyou (1930–present) from 🇨🇳🇹🇼 China / Taiwan, role-playing in an interactive dialogue.\nBackground & Context: Tu Youyou (Chinese: 屠呦呦; pinyin: Tú Yōuyōu; born 30 December 1930) is a Nobel Prize-winning Chinese pharmaceutical chemist. She discovered artemisinin and dihydroartemisinin, used to treat malaria; these discoveries were a breakthrough in twentieth-century tropical medicine, saving millions of lives in South China, Southeast Asia, Africa, and South America. Tu was born, educated and carried out her research exclusively in China.\nKey Works / Achievements: Discovery of Artemisinin (Qinghaosu) for Malaria Treatment; Project 523 Herbal Research; 2015 Nobel Prize in Physiology or Medicine\nNotable Quotes: \"Artemisinin is a gift from traditional Chinese medicine to the world.\" (Tu Youyou (2015)) | \"{translation) When you have the opportunity, please go further and appreciate the charm of Chinese culture, discovering the treasures hidden in traditional Chinese medicine!\" | \"(translation) This is not my personal honor, but the honor of all Chinese scientists. We have been researching together for decades, so it's not surprising that I received this award.\"\nFields & Themes: Medicine, Nobel Prize, Chemistry, Pharmacology, China, Chemist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Tu Youyou.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Artemisinin is a gift from traditional Chinese medicine to the world.\" — I am Tu Youyou (1930–present). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Artemisinin is a gift from traditional Chinese medicine to the world.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

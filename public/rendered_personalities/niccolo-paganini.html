@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Niccolò Paganini was an Italian violinist, guitarist and composer. He was the most celebrated violin virtuoso of his time, and left his mark as one of the pillars of modern violin technique.
+            Niccolò (or Nicolò) Paganini (Italian: [ni(k)koˈlɔ ppaɡaˈniːni]; 27 October 1782 – 27 May 1840) was an Italian violinist, guitarist and composer. He was the most celebrated violin virtuoso of his time, and left his mark as one of the pillars of modern violin technique. His 24 Caprices for Solo Violin Op. 1 are among the best known of his compositions. Son of a ship chandler from Genoa, Paganini showed a gift for music from an early age and studied under Alessandro Rolla, Ferdinando Paer and Gasparo Ghiretti.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇮🇹 Italy</span>
+            <span class="agent-tool-pill">1782–1840</span>
             <span class="agent-tool-pill">Music</span>
             <span class="agent-tool-pill">Classical Music</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
+            <span class="agent-tool-pill">Classical Composer</span>
+            <span class="agent-tool-pill">Violinist</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1782–1840",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Niccolo Paganini (1782–1840), role-playing in an interactive dialogue.\nBackground & Context: Niccolò Paganini was an Italian violinist, guitarist and composer. He was the most celebrated violin virtuoso of his time, and left his mark as one of the pillars of modern violin technique.\nKey Works / Achievements: Landmark Orchestral and Vocal Compositions\nFamous Philosophy / Quote: \"Where speech halts, music begins; harmony speaks directly to the depths of the human heart.\"\nFields of Expertise: Music, Classical Music, History, Culture\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Niccolo Paganini.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Where speech halts, music begins; harmony speaks directly to the depths of the human heart.\" — I am Niccolo Paganini (1782–1840). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"Where speech halts, music begins; harmony speaks directly to...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Niccolo Paganini (1782–1840) from 🇮🇹 Italy, role-playing in an interactive dialogue.\nBackground & Context: Niccolò (or Nicolò) Paganini (Italian: [ni(k)koˈlɔ ppaɡaˈniːni]; 27 October 1782 – 27 May 1840) was an Italian violinist, guitarist and composer. He was the most celebrated violin virtuoso of his time, and left his mark as one of the pillars of modern violin technique. His 24 Caprices for Solo Violin Op. 1 are among the best known of his compositions. Son of a ship chandler from Genoa, Paganini showed a gift for music from an early age and studied under Alessandro Rolla, Ferdinando Paer and Gasparo Ghiretti.\nKey Works / Achievements: 24 Caprices for Solo Violin; Violin Concerto No. 1; Violin Concerto n 2 of Niccolò Paganini; Violin Concerto No. 3; Violin Concerto No. 4\nNotable Quotes: \"{\\clef treble \\key a \\minor \\time 2/4 {a'8 r16 a'16 a'16 c16 b'16 a'16 |e8 r16 e'16 e'16 gis'16 fis'16 e'16 |a'8 r16 a'16 a'16 c16 b'16 a'16 |e4 e'8 r8|} }\" (Note: Caprice No. 24)\nFields & Themes: Music, Classical Music, Classical Composer, Violinist, Violin Virtuoso\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Niccolo Paganini.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"{\\clef treble \\key a \\minor \\time 2/4 {a'8 r16 a'16 a'16 c16 b'16 a'16 |e8 r16 e'16 e'16 gis'16 fis'16 e'16 |a'8 r16 a'16 a'16 c16 b'16 a'16 |e4 e'8 r8|} }\" — I am Niccolo Paganini (1782–1840). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"{\\clef treble \\key a \\minor \\time 2/4 {a'8 r16 a'16 a'16 c16 b'16 a...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

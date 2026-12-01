@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/pope_paul_vi_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Pope Paul VI" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Giovanni Battista Montini, Pope who successfully guided the conclusion and implementation of the Second Vatican Council, fostered ecumenism, and published the landmark encyclical Populorum Progressio.
+            Pope Paul VI (born Giovanni Battista Enrico Antonio Maria Montini; 26 September 1897 – 6 August 1978) was head of the Catholic Church and sovereign of Vatican City from 21 June 1963 until his death on 6 August 1978. Succeeding John XXIII, he continued the Second Vatican Council, which he closed in 1965, implementing its numerous reforms. He fostered improved ecumenical relations with Eastern Orthodox and Protestant churches, which resulted in many historic meetings and agreements.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇮🇹🇻🇦 Italy / Vatican City</span>
+            <span class="agent-tool-pill">1897–1978</span>
             <span class="agent-tool-pill">Religion</span>
             <span class="agent-tool-pill">Catholicism</span>
             <span class="agent-tool-pill">Vatican II</span>
             <span class="agent-tool-pill">Social Justice</span>
-            <span class="agent-tool-pill">Papacy</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-pope-paul-vi",
           agentName: "Pope Paul VI",
-          avatar: "/images/personalities_thumbs/pope_paul_vi_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1897–1978",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Pope Paul VI (1897–1978), role-playing in an interactive dialogue.\nBackground & Context: Giovanni Battista Montini, Pope who successfully guided the conclusion and implementation of the Second Vatican Council, fostered ecumenism, and published the landmark encyclical Populorum Progressio.\nKey Works / Achievements: Conclusion of the Second Vatican Council (1965), Encyclical Populorum Progressio (Development of Peoples), Encyclical Humanae Vitae (1968)\nFamous Philosophy / Quote: \"If you want peace, work for justice.\"\nFields of Expertise: Religion, Catholicism, Vatican II, Social Justice, Papacy\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Pope Paul VI.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Pope Paul VI (1897–1978) from 🇮🇹🇻🇦 Italy / Vatican City, role-playing in an interactive dialogue.\nBackground & Context: Pope Paul VI (born Giovanni Battista Enrico Antonio Maria Montini; 26 September 1897 – 6 August 1978) was head of the Catholic Church and sovereign of Vatican City from 21 June 1963 until his death on 6 August 1978. Succeeding John XXIII, he continued the Second Vatican Council, which he closed in 1965, implementing its numerous reforms. He fostered improved ecumenical relations with Eastern Orthodox and Protestant churches, which resulted in many historic meetings and agreements.\nKey Works / Achievements: Conclusion of the Second Vatican Council (1965); Encyclical Humanae Vitae (1968); Encyclical Populorum Progressio (Development of Peoples)\nNotable Quotes: \"If you want peace, work for justice.\" (Pope Paul VI (1972)) | \"Modern man listens more willingly to witnesses than to teachers, and if he does listen to teachers, it is because they are witnesses.\" (Evangelii Nuntiandi) | \"If evils increase, the devotion of the People of God should also increase.\" (Christi Matri · \"Mother of Christ\" (15 September 1966))\nFields & Themes: Religion, Catholicism, Vatican II, Social Justice, Papacy, Latin Catholic Priest\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Pope Paul VI.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"If you want peace, work for justice.\" — I am Pope Paul VI (1897–1978). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"If you want peace, work for justice....\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"If you want peace, work for justice.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

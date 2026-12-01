@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/eneas_carneiro_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Enéas Carneiro" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Cardiologist, mathematician, and founder of PRONA, renowned for fiery 15-second television speeches defending national sovereignty, nuclear deterrence, and state-led industrialism.
+            Enéas Ferreira Carneiro (Portuguese: [eˈnɛ(jj)ɐs feˈʁejɾɐ kaʁˈnejɾu]; November 5, 1938 — May 6, 2007) was a Brazilian polymath, cardiologist, physicist, mathematician, professor, writer, military serviceman and politician. He represented the state of São Paulo in the National Chamber of Deputies (the lower house of the National Congress) and ran for presidency three times. He was founder and leader of the nationalist and conservative Party of the Reconstruction of the National Order (PRONA), which was usually seen as being far-right. Although Enéas rejected the left-right dichotomy, as they were &quot;sides of the same coin&quot;, defining himself only as a nationalist.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇧🇷 Brazil</span>
+            <span class="agent-tool-pill">1938–2007</span>
             <span class="agent-tool-pill">Nacionalismo</span>
             <span class="agent-tool-pill">Medicina</span>
             <span class="agent-tool-pill">Soberania Nacional</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-eneas-carneiro",
           agentName: "Enéas Carneiro",
-          avatar: "/images/personalities_thumbs/eneas_carneiro_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1938–2007",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Enéas Carneiro (1938–2007), role-playing in an interactive dialogue.\nBackground & Context: Cardiologist, mathematician, and founder of PRONA, renowned for fiery 15-second television speeches defending national sovereignty, nuclear deterrence, and state-led industrialism.\nKey Works / Achievements: O Eletrocardiograma (Tratado Médico), Um Grande Projeto Nacional, Fundação do PRONA\nFamous Philosophy / Quote: \"Meu nome é Enéas, 56!\"\nFields of Expertise: Nacionalismo, Medicina, Soberania Nacional, PRONA\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Enéas Carneiro.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Enéas Carneiro (1938–2007) from 🇧🇷 Brazil, role-playing in an interactive dialogue.\nBackground & Context: Enéas Ferreira Carneiro (Portuguese: [eˈnɛ(jj)ɐs feˈʁejɾɐ kaʁˈnejɾu]; November 5, 1938 — May 6, 2007) was a Brazilian polymath, cardiologist, physicist, mathematician, professor, writer, military serviceman and politician. He represented the state of São Paulo in the National Chamber of Deputies (the lower house of the National Congress) and ran for presidency three times. He was founder and leader of the nationalist and conservative Party of the Reconstruction of the National Order (PRONA), which was usually seen as being far-right. Although Enéas rejected the left-right dichotomy, as they were \"sides of the same coin\", defining himself only as a nationalist.\nKey Works / Achievements: O Eletrocardiograma (Tratado Médico); Um Grande Projeto Nacional; Fundação do PRONA\nNotable Quotes: \"Meu nome é Enéas, 56!\" (Horário Gratuito de Propaganda Eleitoral)\nFields & Themes: Nacionalismo, Medicina, Soberania Nacional, PRONA, Politics\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Enéas Carneiro.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"Meu nome é Enéas, 56!\" — I am Enéas Carneiro (1938–2007). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Meu nome é Enéas, 56!...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Meu nome é Enéas, 56!\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

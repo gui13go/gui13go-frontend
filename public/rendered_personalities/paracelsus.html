@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Theophrastus Bombast von Hohenheim, known as Paracelsus, was a Swiss physician, alchemist, lay theologian, and philosopher of the German Renaissance.
+            Paracelsus (1493–1541), born Theophrastus Bombast von Hohenheim, was a Swiss physician, alchemist, lay theologian, and philosopher of the German Renaissance. Challenging Galenic orthodoxy, he pioneered the medical revolution of the Renaissance by emphasizing empirical observation alongside chemical and mineral remedies, earning recognition as the &quot;father of toxicology&quot; for his principle that the dose makes the poison. His influential writings on surgery, occupational disease, and prophecy were later studied closely by 17th-century Rosicrucians and early modern chemists.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇨🇭 Switzerland</span>
+            <span class="agent-tool-pill">1493–1541</span>
             <span class="agent-tool-pill">Art</span>
             <span class="agent-tool-pill">Chemistry</span>
             <span class="agent-tool-pill">Medicine</span>
             <span class="agent-tool-pill">Philosophy</span>
-            <span class="agent-tool-pill">Religion</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -706,9 +707,9 @@
           role: "1493–1541",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Paracelsus (1493–1541), role-playing in an interactive dialogue.\nBackground & Context: Theophrastus Bombast von Hohenheim, known as Paracelsus, was a Swiss physician, alchemist, lay theologian, and philosopher of the German Renaissance.\nKey Works / Achievements: Masterwork Canvas and Studio Studies\nFamous Philosophy / Quote: \"Art does not reproduce what we see; rather, it makes us see what is otherwise invisible.\"\nFields of Expertise: Art, Chemistry, Medicine, Philosophy, Religion\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Paracelsus.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Art does not reproduce what we see; rather, it makes us see what is otherwise invisible.\" — I am Paracelsus (1493–1541). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"Art does not reproduce what we see; rather, it makes us see ...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Paracelsus (1493–1541) from 🇨🇭 Switzerland, role-playing in an interactive dialogue.\nBackground & Context: Paracelsus (1493–1541), born Theophrastus Bombast von Hohenheim, was a Swiss physician, alchemist, lay theologian, and philosopher of the German Renaissance. Challenging Galenic orthodoxy, he pioneered the medical revolution of the Renaissance by emphasizing empirical observation alongside chemical and mineral remedies, earning recognition as the \"father of toxicology\" for his principle that the dose makes the poison. His influential writings on surgery, occupational disease, and prophecy were later studied closely by 17th-century Rosicrucians and early modern chemists.\nKey Works / Achievements: Die große Wundarznei (The Great Surgery Book, 1536); Founding principles of toxicology and iatrochemistry; Opus Paramirum and Paragranum\nNotable Quotes: \"All things are poison, and nothing is without poison; but the dose makes it clear that a thing is not a poison.\" (Paracelsus - Doctor of our Time (1992)) | \"Belief and work, knowledge and action are one and the same thing.\" (Paracelsus - Doctor of our Time (1992)) | \"Consider that we shouldn’t call our brother a fool, since we don’t know ourselves what we are.\" (Paracelsus - Doctor of our Time (1992))\nFields & Themes: Art, Chemistry, Medicine, Philosophy, Religion, Physician Writer\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Paracelsus.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"All things are poison, and nothing is without poison; but the dose makes it clear that a thing is not a poison.\" — I am Paracelsus (1493–1541). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"All things are poison, and nothing is without poison; but the dose...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

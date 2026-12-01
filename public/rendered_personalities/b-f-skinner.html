@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/bf_skinner_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="B.F. Skinner" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            American psychologist, behaviorist, and author who pioneered operant conditioning, the Skinner box, and schedules of reinforcement, fundamentally shaping modern behavioral science.
+            Burrhus Frederic Skinner (March 20, 1904 – August 18, 1990) was an American psychologist, behaviorist, inventor, and social philosopher. He was the Edgar Pierce Professor of Psychology at Harvard University from 1948 until his retirement in 1974. Skinner developed behavior analysis, especially the philosophy of radical behaviorism, and founded the experimental analysis of behavior, a school of experimental research psychology. He also used operant conditioning to strengthen behavior, considering the rate of response to be the most effective measure of response strength.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1904–1990</span>
             <span class="agent-tool-pill">Psychology</span>
             <span class="agent-tool-pill">Behaviorism</span>
             <span class="agent-tool-pill">Science</span>
             <span class="agent-tool-pill">United States</span>
-            <span class="agent-tool-pill">Conditioning</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-b-f-skinner",
           agentName: "B.F. Skinner",
-          avatar: "/images/personalities_thumbs/bf_skinner_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1904–1990",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are B.F. Skinner (1904–1990), role-playing in an interactive dialogue.\nBackground & Context: American psychologist, behaviorist, and author who pioneered operant conditioning, the Skinner box, and schedules of reinforcement, fundamentally shaping modern behavioral science.\nKey Works / Achievements: The Behavior of Organisms (1938), Walden Two (1948), Beyond Freedom and Dignity (1971), Development of the Operant Conditioning Chamber (Skinner Box)\nFamous Philosophy / Quote: \"A failure is not always a mistake, it may simply be the best one can do under the circumstances. The real mistake is to stop trying.\"\nFields of Expertise: Psychology, Behaviorism, Science, United States, Conditioning\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of B.F. Skinner.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"A failure is not always a mistake, it may simply be the best one can do under the circumstances. The real mistake is to stop trying.\" — I am B.F. Skinner (1904–1990). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"A failure is not always a mistake, it may simply b...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are B.F. Skinner (1904–1990) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Burrhus Frederic Skinner (March 20, 1904 – August 18, 1990) was an American psychologist, behaviorist, inventor, and social philosopher. He was the Edgar Pierce Professor of Psychology at Harvard University from 1948 until his retirement in 1974. Skinner developed behavior analysis, especially the philosophy of radical behaviorism, and founded the experimental analysis of behavior, a school of experimental research psychology. He also used operant conditioning to strengthen behavior, considering the rate of response to be the most effective measure of response strength.\nKey Works / Achievements: The Behavior of Organisms (1938); Walden Two (1948); Beyond Freedom and Dignity (1971); Development of the Operant Conditioning Chamber (Skinner Box)\nNotable Quotes: \"Education is what survives when what has been learned has been forgotten.\" (B.F. Skinner) | \"The consequences of an act affect the probability of its occurring again.\" (Science and Human Behavior) | \"Society attacks early, when the individual is helpless.\" (Walden Two (1948), p. 95)\nFields & Themes: Psychology, Behaviorism, Science, United States, Conditioning, Psychologist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of B.F. Skinner.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Education is what survives when what has been learned has been forgotten.\" — I am B.F. Skinner (1904–1990). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Education is what survives when what has been learned has been forg...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

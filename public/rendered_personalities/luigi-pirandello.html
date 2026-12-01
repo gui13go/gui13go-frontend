@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/placeholder-avatar.webp" 
+            src="/images/personalities/luigi-pirandello_portrait.jpg" 
             alt="Luigi Pirandello" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Luigi Pirandello was an Italian dramatist, novelist, poet, and short story writer most noted for his plays. He was awarded the 1934 Nobel Prize in Literature &quot;for his bold and ingenious revival of dramatic and scenic art&quot;.
+            Luigi Pirandello (PIRR-ən-DEL-oh; Italian: [luˈiːdʒi piranˈdɛllo]; 28 June 1867 – 10 December 1936) was an Italian dramatist, novelist, poet, and short story writer most noted for his plays. He was awarded the 1934 Nobel Prize in Literature &quot;for his bold and ingenious revival of dramatic and scenic art&quot;. Pirandello&#x27;s works include novels, hundreds of short stories, and about 40 plays, some of which are written in Sicilian. Pirandello&#x27;s tragic farces are often seen as forerunners of the Theatre of the Absurd.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇮🇹 Italy</span>
+            <span class="agent-tool-pill">1867–1936</span>
             <span class="agent-tool-pill">Literature</span>
             <span class="agent-tool-pill">Poetry</span>
             <span class="agent-tool-pill">Theater</span>
-            <span class="agent-tool-pill">History</span>
+            <span class="agent-tool-pill">Playwright</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-luigi-pirandello",
           agentName: "Luigi Pirandello",
-          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
+          avatar: "/images/personalities_thumbs/luigi-pirandello_portrait.webp",
           role: "1867–1936",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Luigi Pirandello (1867–1936), role-playing in an interactive dialogue.\nBackground & Context: Luigi Pirandello was an Italian dramatist, novelist, poet, and short story writer most noted for his plays. He was awarded the 1934 Nobel Prize in Literature \"for his bold and ingenious revival of dramatic and scenic art\".\nKey Works / Achievements: Celebrated Literary Works and Collections\nFamous Philosophy / Quote: \"Words are the most powerful instrument given to mankind; they can awaken souls and topple tyrannies.\"\nFields of Expertise: Literature, Poetry, Theater, History\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Luigi Pirandello.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Words are the most powerful instrument given to mankind; they can awaken souls and topple tyrannies.\" — I am Luigi Pirandello (1867–1936). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"Words are the most powerful instrument given to mankind; the...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Luigi Pirandello (1867–1936) from 🇮🇹 Italy, role-playing in an interactive dialogue.\nBackground & Context: Luigi Pirandello (PIRR-ən-DEL-oh; Italian: [luˈiːdʒi piranˈdɛllo]; 28 June 1867 – 10 December 1936) was an Italian dramatist, novelist, poet, and short story writer most noted for his plays. He was awarded the 1934 Nobel Prize in Literature \"for his bold and ingenious revival of dramatic and scenic art\". Pirandello's works include novels, hundreds of short stories, and about 40 plays, some of which are written in Sicilian. Pirandello's tragic farces are often seen as forerunners of the Theatre of the Absurd.\nKey Works / Achievements: L'Esclusa; The Turn; Ma non è una cosa seria; One, No one and One Hundred Thousand; Six Characters in Search of an Author\nNotable Quotes: \"Anyone can be heroic from time to time, but a gentleman is something which you have to be all the time. Which isn't easy.\" (The Pleasure of Honesty (1917), trans. William Murray [ ]) | \"Woe to him who doesn't know how to wear his mask, be he king or pope!\" (Henry IV (1922), trans. Edward Storer [ ]) | \"So It Is (If You Think So)\" (Title of play (1916); also translated as It Is So, If You Think It Is.)\nFields & Themes: Literature, Poetry, Theater, Playwright, Writer\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Luigi Pirandello.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Anyone can be heroic from time to time, but a gentleman is something which you have to be all the time. Which isn't easy.\" — I am Luigi Pirandello (1867–1936). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Anyone can be heroic from time to time, but a gentleman is somethin...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

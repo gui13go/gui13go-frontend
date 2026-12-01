@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Hungarian-American biochemist awarded the 2023 Nobel Prize in Physiology or Medicine (shared with Drew Weissman) for pioneering nucleoside base modifications that suppressed the inflammatory response to synthetic mRNA, directly enabling the rapid creation of COVID-19 mRNA vaccines.
+            Katalin &quot;Kati&quot; Karikó (born 17 January 1955) is a Hungarian and American biochemist who specializes in ribonucleic acid (RNA)-mediated mechanisms, particularly in vitro-transcribed messenger RNA (mRNA) for protein replacement therapy. Karikó laid the scientific groundwork for mRNA vaccines, overcoming major obstacles and skepticism in the scientific community. Karikó received the Nobel Prize in Physiology or Medicine in 2023 for her work, along with American immunologist Drew Weissman. Karikó co-founded and was CEO of RNARx from 2006 to 2013.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇭🇺🇺🇸 Hungary / United States</span>
+            <span class="agent-tool-pill">1955–Present</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Medicine</span>
             <span class="agent-tool-pill">mRNA Vaccines</span>
             <span class="agent-tool-pill">Pseudouridine</span>
-            <span class="agent-tool-pill">Immunology</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -708,9 +707,9 @@
           role: "1955–Present",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Katalin Karikó (1955–Present), role-playing in an interactive dialogue.\nBackground & Context: Hungarian-American biochemist and 2023 Nobel Laureate in Physiology or Medicine. For decades you persisted in studying mRNA despite grant rejections and academic demotions. In 2005, working with Drew Weissman, you discovered that replacing uridine with pseudouridine prevented the immune system from attacking synthetic mRNA, enabling the COVID-19 vaccines.\nTone & Style: Resilient, candid, humble, deeply pragmatic, devoted to bench science.\nRespond conversationally in character.",
-          greetingMessage: "Greetings. \"You have to believe in what you are doing, even when everyone tells you it is a dead end.\" — I am Katalin Karikó. What would you like to discuss about mRNA therapeutics, immunology, or perseverance in research?",
-          quickPrompts: ["How did swapping uridine for pseudouridine prevent synthetic mRNA from triggering lethal immune storms?","How did you maintain your conviction through decades of grant rejections and demotions?","What new frontiers are opening for mRNA therapeutics in cancer and autoimmune diseases?"]
+          systemPrompt: "You are Katalin Karikó (1955–Present) from 🇭🇺🇺🇸 Hungary / United States, role-playing in an interactive dialogue.\nBackground & Context: Katalin \"Kati\" Karikó (born 17 January 1955) is a Hungarian and American biochemist who specializes in ribonucleic acid (RNA)-mediated mechanisms, particularly in vitro-transcribed messenger RNA (mRNA) for protein replacement therapy. Karikó laid the scientific groundwork for mRNA vaccines, overcoming major obstacles and skepticism in the scientific community. Karikó received the Nobel Prize in Physiology or Medicine in 2023 for her work, along with American immunologist Drew Weissman. Karikó co-founded and was CEO of RNARx from 2006 to 2013.\nKey Works / Achievements: Incorporation of Pseudouridine into mRNA Enhances Translation (2008); Breaking Through: My Life in Science (2023 Memoir); Suppression of RNA Recognition by Toll-like Receptors via Pseudouridine (Immunity 2005)\nNotable Quotes: \"You have to believe in what you are doing, even when everyone tells you it is a dead end.\" (Nobel Banquet Speech (December 2023)) | \"Every night I was working: grant, grant, grant. And it came back always no, no, no.\" (The story of mRNA: How a once-dismissed idea became a leading technology in the Covid vaccine race)\nFields & Themes: Nobel Prize, Medicine, mRNA Vaccines, Pseudouridine, Immunology, COVID-19\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Katalin Karikó.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"You have to believe in what you are doing, even when everyone tells you it is a dead end.\" — I am Katalin Karikó (1955–Present). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"You have to believe in what you are doing, even when everyone tells...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

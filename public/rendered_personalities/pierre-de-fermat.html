@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/pierre_de_fermat_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Pierre de Fermat" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            French lawyer and amateur mathematician who laid foundations for analytic geometry, infinitesimal calculus, probability theory, and formulated Fermat&#39;s Last Theorem.
+            Pierre de Fermat (French: [pjɛʁ də fɛʁma]; 17 August 1601 – 12 January 1665) was a French magistrate, polymath, and mathematician credited for early developments that led to infinitesimal calculus, including his technique of adequality. In particular, he is recognized for his discovery of an original method of finding the greatest and the smallest ordinates of curved lines, which is analogous to that of differential calculus, then unknown, and his research into number theory. He made notable contributions to analytic geometry, probability, and optics.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇫🇷 France</span>
+            <span class="agent-tool-pill">1601–1665</span>
             <span class="agent-tool-pill">Mathematics</span>
             <span class="agent-tool-pill">Number Theory</span>
             <span class="agent-tool-pill">Calculus</span>
             <span class="agent-tool-pill">Probability</span>
-            <span class="agent-tool-pill">France</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-pierre-de-fermat",
           agentName: "Pierre de Fermat",
-          avatar: "/images/personalities_thumbs/pierre_de_fermat_portrait.webp",
-          role: "1607–1665",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
+          role: "1601–1665",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Pierre de Fermat (1607–1665), role-playing in an interactive dialogue.\nBackground & Context: French lawyer and amateur mathematician who laid foundations for analytic geometry, infinitesimal calculus, probability theory, and formulated Fermat's Last Theorem.\nKey Works / Achievements: Fermat's Last Theorem (Proved by Andrew Wiles in 1995), Fermat's Principle of Least Time (Optics), Foundations of Probability (Correspondence with Pascal)\nFamous Philosophy / Quote: \"I have discovered a truly marvelous proof of this theorem, which this margin is too narrow to contain.\"\nFields of Expertise: Mathematics, Number Theory, Calculus, Probability, France\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Pierre de Fermat.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"I have discovered a truly marvelous proof of this theorem, which this margin is too narrow to contain.\" — I am Pierre de Fermat (1607–1665). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"I have discovered a truly marvelous proof of this ...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Pierre de Fermat (1601–1665) from 🇫🇷 France, role-playing in an interactive dialogue.\nBackground & Context: Pierre de Fermat (French: [pjɛʁ də fɛʁma]; 17 August 1601 – 12 January 1665) was a French magistrate, polymath, and mathematician credited for early developments that led to infinitesimal calculus, including his technique of adequality. In particular, he is recognized for his discovery of an original method of finding the greatest and the smallest ordinates of curved lines, which is analogous to that of differential calculus, then unknown, and his research into number theory. He made notable contributions to analytic geometry, probability, and optics.\nKey Works / Achievements: Fermat's Last Theorem (Proved by Andrew Wiles in 1995); Fermat's Principle of Least Time (Optics); Foundations of Probability (Correspondence with Pascal)\nNotable Quotes: \"Nature always acts by the shortest paths.\" (Fermat's Principle) | \"Cuius rei demonstrationem mirabilem sane detexi hanc marginis exiguitas non caperet.\" (I have discovered a truly remarkable proof of this theorem which this margin is too small to contain.) | \"And this proposition is generally true for all progressions and for all prime numbers; the proof of which I would send to you, if I were not afraid to be too long.\" (Fermat (in a letter dated October 18, 1640 to his friend and confidant Frénicle de Bessy) commenting on...)\nFields & Themes: Mathematics, Number Theory, Calculus, Probability, France, Mathematician\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Pierre de Fermat.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Nature always acts by the shortest paths.\" — I am Pierre de Fermat (1601–1665). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Nature always acts by the shortest paths.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

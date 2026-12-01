@@ -591,14 +591,14 @@
         <a href="/">Home</a> <span>/</span> 
         <a href="/gallery/">Gallery</a> <span>/</span> 
         <a href="/gallery/personalities/">Personalities</a> <span>/</span> 
-        <span>Yung-Lo</span>
+        <span>Yongle Emperor</span>
       </div>
 
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
             src="/images/personalities_thumbs/placeholder-avatar.webp" 
-            alt="Yung-Lo" 
+            alt="Yongle Emperor" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
             onerror="this.onerror=null;this.src='/images/personalities_thumbs/placeholder-avatar.webp';"
@@ -608,20 +608,20 @@
         
         <div class="agent-profile-info">
           <div class="agent-profile-title-row">
-            <h1 class="agent-chat-name">Yung-Lo</h1>
+            <h1 class="agent-chat-name">Yongle Emperor</h1>
             <span class="agent-status-badge">
               <span class="agent-status-dot"></span>
               <span id="agentConnectionStatus">Operational</span>
             </span>
           </div>
           <p class="agent-chat-bio">
-            The Yongle Emperor, personal name Zhu Di, was the third emperor of the Ming dynasty of China, reigning from 1402 to 1424. He was the fourth son of the Hongwu Emperor, the founder of the dynasty.
+            The Yongle Emperor (1360–1424), personal name Zhu Di, was the third emperor of China&#x27;s Ming dynasty, reigning from 1402 to 1424 after seizing the throne from his nephew in the Jingnan civil war. The fourth son of the dynasty&#x27;s founder, the Hongwu Emperor, he relocated the imperial capital to Beijing, commissioned the Forbidden City, and rebuilt the Grand Canal. His reign marked a zenith of Ming power, highlighted by the monumental Yongle Encyclopedia and Admiral Zheng He&#x27;s maritime expeditions across the Indian Ocean.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇨🇳 China</span>
+            <span class="agent-tool-pill">1360–1424</span>
             <span class="agent-tool-pill">Monarchy</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
-            <span class="agent-tool-pill">Biography</span>
+            <span class="agent-tool-pill">China</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +629,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -671,9 +671,9 @@
           <textarea 
             id="chatUserInput" 
             class="agent-textarea" 
-            placeholder="Ask Yung-Lo about their ideas, philosophy, or historical perspective..." 
+            placeholder="Ask Yongle Emperor about their ideas, philosophy, or historical perspective..." 
             rows="1" 
-            aria-label="Your message to Yung-Lo"
+            aria-label="Your message to Yongle Emperor"
           ></textarea>
           <button type="submit" id="chatSendBtn" class="agent-send-btn" aria-label="Send Message" title="Send (Enter)">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
@@ -700,14 +700,14 @@
 
         window.initAgentChat({
           agentId: "personality-yung-lo",
-          agentName: "Yung-Lo",
+          agentName: "Yongle Emperor",
           avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
-          role: "1402–1424",
+          role: "1360–1424",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Yung-Lo (1402–1424), role-playing in an interactive dialogue.\nBackground & Context: The Yongle Emperor, personal name Zhu Di, was the third emperor of the Ming dynasty of China, reigning from 1402 to 1424. He was the fourth son of the Hongwu Emperor, the founder of the dynasty.\nKey Works / Achievements: Decisive Campaigns and Strategic Commands\nFamous Philosophy / Quote: \"True leadership consists not in exerting power, but in bearing the burdens of an entire nation.\"\nFields of Expertise: Monarchy, History, Culture, Biography\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Yung-Lo.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"True leadership consists not in exerting power, but in bearing the burdens of an entire nation.\" — I am Yung-Lo (1402–1424). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"True leadership consists not in exerting power, but in beari...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Yongle Emperor (1360–1424) from 🇨🇳 China, role-playing in an interactive dialogue.\nBackground & Context: The Yongle Emperor (1360–1424), personal name Zhu Di, was the third emperor of China's Ming dynasty, reigning from 1402 to 1424 after seizing the throne from his nephew in the Jingnan civil war. The fourth son of the dynasty's founder, the Hongwu Emperor, he relocated the imperial capital to Beijing, commissioned the Forbidden City, and rebuilt the Grand Canal. His reign marked a zenith of Ming power, highlighted by the monumental Yongle Encyclopedia and Admiral Zheng He's maritime expeditions across the Indian Ocean.\nKey Works / Achievements: Construction of the Forbidden City and relocation of the capital to Beijing; Commissioning of the Yongle Encyclopedia (Yongle Dadian); Sponsorship of Zheng He's maritime treasure voyages; Reconstruction and expansion of the Grand Canal\nFields & Themes: Monarchy, China\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Yongle Emperor.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. I am Yongle Emperor (1360–1424). What questions about my life, work, or historical perspective bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Tell me about Construction of the Forbidden City and relocation of the capital....", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

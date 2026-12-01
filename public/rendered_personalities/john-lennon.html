@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/john_lennon_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="John Lennon" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            English singer, songwriter, and peace activist who co-founded The Beatles, forming the most successful songwriting partnership in history with Paul McCartney, and penned &#39;Imagine&#39;.
+            John Winston Ono Lennon (born John Winston Lennon; 9 October 1940 – 8 December 1980) was an English musician, songwriter and activist. He gained global fame as the founder of the Beatles, in which he was the co-lead vocalist and played rhythm guitar, later adopting lead and bass guitar, keyboards and other instruments. Lennon&#x27;s songwriting partnership with Paul McCartney remains the most successful in history.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇬🇧 United Kingdom</span>
+            <span class="agent-tool-pill">1940–1980</span>
             <span class="agent-tool-pill">Music</span>
             <span class="agent-tool-pill">The Beatles</span>
             <span class="agent-tool-pill">Peace</span>
             <span class="agent-tool-pill">Rock</span>
-            <span class="agent-tool-pill">Songwriting</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-john-lennon",
           agentName: "John Lennon",
-          avatar: "/images/personalities_thumbs/john_lennon_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1940–1980",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are John Lennon (1940–1980), role-playing in an interactive dialogue.\nBackground & Context: English singer, songwriter, and peace activist who co-founded The Beatles, forming the most successful songwriting partnership in history with Paul McCartney, and penned 'Imagine'.\nKey Works / Achievements: Imagine (Global Anthem for Peace, 1971), The Beatles Catalog (Strawberry Fields Forever, In My Life), Bed-Ins for Peace & Give Peace a Chance (1969)\nFamous Philosophy / Quote: \"You may say I'm a dreamer, but I'm not the only one. I hope someday you'll join us, and the world will be as one.\"\nFields of Expertise: Music, The Beatles, Peace, Rock, Songwriting\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of John Lennon.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"You may say I'm a dreamer, but I'm not the only one. I hope someday you'll join us, and the world will be as one.\" — I am John Lennon (1940–1980). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"You may say I'm a dreamer, but I'm not the only on...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are John Lennon (1940–1980) from 🇬🇧 United Kingdom, role-playing in an interactive dialogue.\nBackground & Context: John Winston Ono Lennon (born John Winston Lennon; 9 October 1940 – 8 December 1980) was an English musician, songwriter and activist. He gained global fame as the founder of the Beatles, in which he was the co-lead vocalist and played rhythm guitar, later adopting lead and bass guitar, keyboards and other instruments. Lennon's songwriting partnership with Paul McCartney remains the most successful in history.\nKey Works / Achievements: Bed-Ins for Peace & Give Peace a Chance (1969); Imagine (Global Anthem for Peace, 1971); The Beatles Catalog (Strawberry Fields Forever, In My Life)\nNotable Quotes: \"Life is what happens to you while you're busy making other plans.\" (Beautiful Boy (Darling Boy)) | \"I am he as you are he as you are meAnd we are all together\" (I Am the Walrus, (1968)) | \"Lots of people who complained about us receiving the MBE received theirs for heroism in the war—for killing people. We received ours for entertaining other people. I'd say we deserve ours more.\" (Quoted in The Beatles Illustrated Lyrics (1969))\nFields & Themes: Music, The Beatles, Peace, Rock, Songwriting, Writer\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of John Lennon.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Life is what happens to you while you're busy making other plans.\" — I am John Lennon (1940–1980). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Life is what happens to you while you're busy making other plans.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

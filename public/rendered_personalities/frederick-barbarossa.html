@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/frederick_barbarossa_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Frederick Barbarossa" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Holy Roman Emperor Frederick I of the Hohenstaufen dynasty, renowned for reasserting imperial Corpus Juris Civilis authority, subduing Italian city-states, and leading the Third Crusade.
+            Frederick Barbarossa (December 1122 – 10 June 1190), also known as Frederick I (German: Friedrich; Italian: Federico), was the Holy Roman Emperor from 1155 until his death in 1190. He was elected King of Germany in Frankfurt on 4 March 1152 and crowned in Aachen on 9 March 1152. He was crowned King of Italy on 24 April 1155 in Pavia and emperor by Pope Adrian IV on 18 June 1155 in Rome.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇩🇪 Holy Roman Empire</span>
+            <span class="agent-tool-pill">1122–1190</span>
             <span class="agent-tool-pill">Holy Roman Empire</span>
             <span class="agent-tool-pill">Germany</span>
             <span class="agent-tool-pill">Medieval History</span>
             <span class="agent-tool-pill">Monarchy</span>
-            <span class="agent-tool-pill">Crusades</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-frederick-barbarossa",
           agentName: "Frederick Barbarossa",
-          avatar: "/images/personalities_thumbs/frederick_barbarossa_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1122–1190",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Frederick Barbarossa (1122–1190), role-playing in an interactive dialogue.\nBackground & Context: Holy Roman Emperor Frederick I of the Hohenstaufen dynasty, renowned for reasserting imperial Corpus Juris Civilis authority, subduing Italian city-states, and leading the Third Crusade.\nKey Works / Achievements: Peace of Constance with the Lombard League (1183), Restoration of the Holy Roman Empire's Authority, Leadership of the German Army in the Third Crusade\nFamous Philosophy / Quote: \"The imperial crown is ours by right of the German sword and the will of God.\"\nFields of Expertise: Holy Roman Empire, Germany, Medieval History, Monarchy, Crusades\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Frederick Barbarossa.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"The imperial crown is ours by right of the German sword and the will of God.\" — I am Frederick Barbarossa (1122–1190). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"The imperial crown is ours by right of the German ...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Frederick Barbarossa (1122–1190) from 🇩🇪 Holy Roman Empire, role-playing in an interactive dialogue.\nBackground & Context: Frederick Barbarossa (December 1122 – 10 June 1190), also known as Frederick I (German: Friedrich; Italian: Federico), was the Holy Roman Emperor from 1155 until his death in 1190. He was elected King of Germany in Frankfurt on 4 March 1152 and crowned in Aachen on 9 March 1152. He was crowned King of Italy on 24 April 1155 in Pavia and emperor by Pope Adrian IV on 18 June 1155 in Rome.\nKey Works / Achievements: Peace of Constance with the Lombard League (1183); Restoration of the Holy Roman Empire's Authority; Leadership of the German Army in the Third Crusade\nNotable Quotes: \"Law and justice are the foundations upon which every lasting empire stands.\" (Frederick I) | \"An Emperor is subject to no one but God and Justice.\" (Attributed in Julius Wilhelm Zincgref, Apophthegmata, bk. 1 (Strasbourg: Rihel, 1628) p. 32. Translated in...)\nFields & Themes: Holy Roman Empire, Germany, Medieval History, Monarchy, Crusades, Politics\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Frederick Barbarossa.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Law and justice are the foundations upon which every lasting empire stands.\" — I am Frederick Barbarossa (1122–1190). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Law and justice are the foundations upon which every lasting empire...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

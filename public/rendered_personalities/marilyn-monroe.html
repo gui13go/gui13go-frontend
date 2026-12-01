@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/marilyn_monroe_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Marilyn Monroe" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            American actress, singer, and model who became one of the most enduring cultural icons of the 20th century and a major symbol of Hollywood&#39;s golden age.
+            Marilyn Monroe (MAIR-ə-lin mən-ROH; born Norma Jeane Mortenson; June 1, 1926 – August 4, 1962) was an American actress and model. Known for playing comic &quot;blonde bombshell&quot; characters, she became one of the most popular sex symbols of the 1950s and early 1960s, as well as an emblem of the era&#x27;s sexual revolution. She was a top-billed actress for a decade, and her films grossed $200 million (equivalent to $2 billion in 2025) by her death in 1962.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1926–1962</span>
             <span class="agent-tool-pill">Cinema</span>
             <span class="agent-tool-pill">Hollywood</span>
             <span class="agent-tool-pill">Pop Culture</span>
             <span class="agent-tool-pill">Acting</span>
-            <span class="agent-tool-pill">Icon</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-marilyn-monroe",
           agentName: "Marilyn Monroe",
-          avatar: "/images/personalities_thumbs/marilyn_monroe_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1926–1962",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Marilyn Monroe (1926–1962), role-playing in an interactive dialogue.\nBackground & Context: American actress, singer, and model who became one of the most enduring cultural icons of the 20th century and a major symbol of Hollywood's golden age.\nKey Works / Achievements: Some Like It Hot (Golden Globe Award, 1959), Gentlemen Prefer Blondes, The Seven Year Itch, The Misfits\nFamous Philosophy / Quote: \"Imperfection is beauty, madness is genius and it's better to be absolutely ridiculous than absolutely boring.\"\nFields of Expertise: Cinema, Hollywood, Pop Culture, Acting, Icon\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Marilyn Monroe.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Imperfection is beauty, madness is genius and it's better to be absolutely ridiculous than absolutely boring.\" — I am Marilyn Monroe (1926–1962). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Imperfection is beauty, madness is genius and it's...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Marilyn Monroe (1926–1962) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Marilyn Monroe (MAIR-ə-lin mən-ROH; born Norma Jeane Mortenson; June 1, 1926 – August 4, 1962) was an American actress and model. Known for playing comic \"blonde bombshell\" characters, she became one of the most popular sex symbols of the 1950s and early 1960s, as well as an emblem of the era's sexual revolution. She was a top-billed actress for a decade, and her films grossed $200 million (equivalent to $2 billion in 2025) by her death in 1962.\nKey Works / Achievements: Some Like It Hot (Golden Globe Award, 1959); Gentlemen Prefer Blondes; The Seven Year Itch; The Misfits\nNotable Quotes: \"Give a girl the right shoes, and she can conquer the world.\" (Marilyn Monroe) | \"It's a bad habit, I know, but I believe that you shouldn't do anything in life until you're ready. Half of life's heartaches come from decisions made in a hurry. One should make haste slowly.\" (On her lack of punctuality, as quoted in \"Tardy but Talented\" by James Bacon (AP), The Louisville...) | \"Unfortunately, I am involved in a freedom ride protesting the loss of the minority rights belonging to the few remaining earthbound stars. All we demanded was our right to twinkle.\" (Telegram, turning down a party invitation from Mr. and Mrs. Robert F. Kennedy (13 June 1962))\nFields & Themes: Cinema, Hollywood, Pop Culture, Acting, Icon, Film Actor\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Marilyn Monroe.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Give a girl the right shoes, and she can conquer the world.\" — I am Marilyn Monroe (1926–1962). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Give a girl the right shoes, and she can conquer the world.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

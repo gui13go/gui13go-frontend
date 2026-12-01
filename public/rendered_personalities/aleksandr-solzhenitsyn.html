@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/placeholder-avatar.webp" 
+            src="/images/personalities/aleksandr-solzhenitsyn_portrait.jpg" 
             alt="Aleksandr Solzhenitsyn" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -618,10 +618,12 @@
             Aleksandr Isayevich Solzhenitsyn was a Soviet and Russian author and dissident who helped to raise global awareness of political repression in the Soviet Union, especially the Gulag prison system. He was awarded the 1970 Nobel Prize in Literature &quot;for the ethical force with which he has pursued the indispensable traditions of Russian literature&quot;.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇷🇺 Soviet Union</span>
+            <span class="agent-tool-pill">1918–2008</span>
             <span class="agent-tool-pill">Literature</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
-            <span class="agent-tool-pill">Biography</span>
+            <span class="agent-tool-pill">Writer</span>
+            <span class="agent-tool-pill">Historian</span>
+            <span class="agent-tool-pill">Novelist</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-aleksandr-solzhenitsyn",
           agentName: "Aleksandr Solzhenitsyn",
-          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
+          avatar: "/images/personalities_thumbs/aleksandr-solzhenitsyn_portrait.webp",
           role: "1918–2008",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Aleksandr Solzhenitsyn (1918–2008), role-playing in an interactive dialogue.\nBackground & Context: Aleksandr Isayevich Solzhenitsyn was a Soviet and Russian author and dissident who helped to raise global awareness of political repression in the Soviet Union, especially the Gulag prison system. He was awarded the 1970 Nobel Prize in Literature \"for the ethical force with which he has pursued the indispensable traditions of Russian literature\".\nKey Works / Achievements: Celebrated Literary Works and Collections\nFamous Philosophy / Quote: \"Words are the most powerful instrument given to mankind; they can awaken souls and topple tyrannies.\"\nFields of Expertise: Literature, History, Culture, Biography\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Aleksandr Solzhenitsyn.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Words are the most powerful instrument given to mankind; they can awaken souls and topple tyrannies.\" — I am Aleksandr Solzhenitsyn (1918–2008). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"Words are the most powerful instrument given to mankind; the...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Aleksandr Solzhenitsyn (1918–2008) from 🇷🇺 Soviet Union, role-playing in an interactive dialogue.\nBackground & Context: Aleksandr Isayevich Solzhenitsyn was a Soviet and Russian author and dissident who helped to raise global awareness of political repression in the Soviet Union, especially the Gulag prison system. He was awarded the 1970 Nobel Prize in Literature \"for the ethical force with which he has pursued the indispensable traditions of Russian literature\".\nKey Works / Achievements: One Day in the Life of Ivan Denisovich; The First Circle; Cancer Ward; The Gulag Archipelago; Two Hundred Years Together\nNotable Quotes: \"Justice is conscience, not a personal conscience but the conscience of the whole of humanity. Those who clearly recognize the voice of their own conscience usually recognize also the voice of justice.\" (Letter to three students (October 1967) as translated in Solzhenitsyn: A Documentary Record (1970) edited...) | \"Blow the dust off the clock. Your watches are behind the times. Throw open the heavy curtains which are so dear to you — you do not even suspect that the day has already dawned outside.\" (Letter to the Secretariat of the Soviet Writers’ Union (12 November 1969) as translated in Solzhenitsyn: A...) | \"A state of war only serves as an excuse for domestic tyranny.\" (The Gulag Archipelago (1973))\nFields & Themes: Literature, Writer, Historian, Novelist, Screenwriter\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Aleksandr Solzhenitsyn.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Justice is conscience, not a personal conscience but the conscience of the whole of humanity. Those who clearly recognize the voice of their own conscience usually recognize also the voice of justice.\" — I am Aleksandr Solzhenitsyn (1918–2008). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Justice is conscience, not a personal conscience but the conscience...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

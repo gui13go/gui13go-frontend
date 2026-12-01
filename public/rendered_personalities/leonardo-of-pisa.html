@@ -591,14 +591,14 @@
         <a href="/">Home</a> <span>/</span> 
         <a href="/gallery/">Gallery</a> <span>/</span> 
         <a href="/gallery/personalities/">Personalities</a> <span>/</span> 
-        <span>Leonardo of Pisa</span>
+        <span>Leonardo of Pisa (Fibonacci)</span>
       </div>
 
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
             src="/images/personalities_thumbs/placeholder-avatar.webp" 
-            alt="Leonardo of Pisa" 
+            alt="Leonardo of Pisa (Fibonacci)" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
             onerror="this.onerror=null;this.src='/images/personalities_thumbs/placeholder-avatar.webp';"
@@ -608,20 +608,22 @@
         
         <div class="agent-profile-info">
           <div class="agent-profile-title-row">
-            <h1 class="agent-chat-name">Leonardo of Pisa</h1>
+            <h1 class="agent-chat-name">Leonardo of Pisa (Fibonacci)</h1>
             <span class="agent-status-badge">
               <span class="agent-status-dot"></span>
               <span id="agentConnectionStatus">Operational</span>
             </span>
           </div>
           <p class="agent-chat-bio">
-            Leonardo Bonacci, also Leonardo da Pisa, commonly known as Fibonacci, was an Italian mathematician from the Republic of Pisa, considered to be &quot;the most talented Western mathematician of the Middle Ages&quot;.
+            Leonardo Bonacci, also Leonardo da Pisa (c. 1170 – c. 1240-50), commonly known as Fibonacci, was an Italian mathematician from the Republic of Pisa, considered to be &quot;the most talented Western mathematician of the Middle Ages&quot;. The name he is commonly called, Fibonacci, is first found in a modern source in a 1838 text by the Franco-Italian mathematician Guglielmo Libri and is short for filius Bonacci (&#x27;son of Bonacci&#x27;). However, even as early as 1506, Perizolo, a notary of the Holy Roman Empire, mentions him as &quot;Lionardo Fibonacci&quot;.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇮🇹 Italy</span>
+            <span class="agent-tool-pill">1170–1240</span>
             <span class="agent-tool-pill">Mathematics</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
-            <span class="agent-tool-pill">Biography</span>
+            <span class="agent-tool-pill">Mathematician</span>
+            <span class="agent-tool-pill">Master Of Calculations</span>
+            <span class="agent-tool-pill">Italy</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -671,9 +673,9 @@
           <textarea 
             id="chatUserInput" 
             class="agent-textarea" 
-            placeholder="Ask Leonardo of Pisa about their ideas, philosophy, or historical perspective..." 
+            placeholder="Ask Leonardo of Pisa (Fibonacci) about their ideas, philosophy, or historical perspective..." 
             rows="1" 
-            aria-label="Your message to Leonardo of Pisa"
+            aria-label="Your message to Leonardo of Pisa (Fibonacci)"
           ></textarea>
           <button type="submit" id="chatSendBtn" class="agent-send-btn" aria-label="Send Message" title="Send (Enter)">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
@@ -700,14 +702,14 @@
 
         window.initAgentChat({
           agentId: "personality-leonardo-of-pisa",
-          agentName: "Leonardo of Pisa",
+          agentName: "Leonardo of Pisa (Fibonacci)",
           avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1170–1240",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Leonardo of Pisa (1170–1240), role-playing in an interactive dialogue.\nBackground & Context: Leonardo Bonacci, also Leonardo da Pisa, commonly known as Fibonacci, was an Italian mathematician from the Republic of Pisa, considered to be \"the most talented Western mathematician of the Middle Ages\".\nKey Works / Achievements: Lasting Contributions to World Civilization\nFamous Philosophy / Quote: \"A life devoted to duty and wisdom leaves a light that darkness cannot extinguish.\"\nFields of Expertise: Mathematics, History, Culture, Biography\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Leonardo of Pisa.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"A life devoted to duty and wisdom leaves a light that darkness cannot extinguish.\" — I am Leonardo of Pisa (1170–1240). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"A life devoted to duty and wisdom leaves a light that darkne...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Leonardo of Pisa (Fibonacci) (1170–1240) from 🇮🇹 Italy, role-playing in an interactive dialogue.\nBackground & Context: Leonardo Bonacci, also Leonardo da Pisa (c. 1170 – c. 1240-50), commonly known as Fibonacci, was an Italian mathematician from the Republic of Pisa, considered to be \"the most talented Western mathematician of the Middle Ages\". The name he is commonly called, Fibonacci, is first found in a modern source in a 1838 text by the Franco-Italian mathematician Guglielmo Libri and is short for filius Bonacci ('son of Bonacci'). However, even as early as 1506, Perizolo, a notary of the Holy Roman Empire, mentions him as \"Lionardo Fibonacci\".\nKey Works / Achievements: Fibonacci sequence; Liber Abaci; Fibonacci number; The Book of Squares; Brahmagupta–Fibonacci identity\nFields & Themes: Mathematics, Mathematician, Master Of Calculations, Italy\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Leonardo of Pisa (Fibonacci).\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. I am Leonardo of Pisa (Fibonacci) (1170–1240). What questions about my life, work, or historical perspective bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Tell me about Fibonacci sequence.", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

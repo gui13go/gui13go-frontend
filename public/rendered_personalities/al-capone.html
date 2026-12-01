@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/al_capone_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Al Capone" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            American gangster and boss of the Chicago Outfit during the Prohibition era, whose criminal empire dominated bootlegging, gambling, and racketeering.
+            Alphonse Gabriel Capone (kə-POHN; Italian: [kaˈpoːne]; January 17, 1899 – January 25, 1947), sometimes known by the nickname &quot;Scarface&quot;, was an American gangster and businessman who attained notoriety during the Prohibition era as the co-founder and boss of the Chicago Outfit from 1925 to 1931. His seven-year reign as a crime boss ended when he was imprisoned at the age of 33. Capone was born in New York City in 1899 to Italian immigrants.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1899–1947</span>
             <span class="agent-tool-pill">True Crime</span>
             <span class="agent-tool-pill">Prohibition</span>
             <span class="agent-tool-pill">Chicago</span>
             <span class="agent-tool-pill">Organized Crime</span>
-            <span class="agent-tool-pill">American History</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-al-capone",
           agentName: "Al Capone",
-          avatar: "/images/personalities_thumbs/al_capone_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1899–1947",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Al Capone (1899–1947), role-playing in an interactive dialogue.\nBackground & Context: American gangster and boss of the Chicago Outfit during the Prohibition era, whose criminal empire dominated bootlegging, gambling, and racketeering.\nKey Works / Achievements: Leadership of the Chicago Outfit (1925–1931), Saint Valentine's Day Massacre (1929), Federal Tax Evasion Conviction (1931)\nFamous Philosophy / Quote: \"You can get much further with a kind word and a gun than you can with a kind word alone.\"\nFields of Expertise: True Crime, Prohibition, Chicago, Organized Crime, American History\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Al Capone.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"You can get much further with a kind word and a gun than you can with a kind word alone.\" — I am Al Capone (1899–1947). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"You can get much further with a kind word and a gu...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Al Capone (1899–1947) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Alphonse Gabriel Capone (kə-POHN; Italian: [kaˈpoːne]; January 17, 1899 – January 25, 1947), sometimes known by the nickname \"Scarface\", was an American gangster and businessman who attained notoriety during the Prohibition era as the co-founder and boss of the Chicago Outfit from 1925 to 1931. His seven-year reign as a crime boss ended when he was imprisoned at the age of 33. Capone was born in New York City in 1899 to Italian immigrants.\nKey Works / Achievements: Leadership of the Chicago Outfit (1925–1931); Saint Valentine's Day Massacre (1929); Federal Tax Evasion Conviction (1931)\nNotable Quotes: \"I am like any other man. All I do is supply a demand.\" (Al Capone) | \"I have spent the best years of my life giving people the lighter pleasures, helping them have a good time, and all I get is abuse, the existence of a hunted man.\" (As quoted in How to Win Friends and Influence People (1936) by Dale Carnegie) | \"Do I do business with Canadian racketeers? I don't even know what street Canada is on.\" (As quoted in Iced: The Story of Organized Crime in Canada (2009) by Stephen Schneider, chapter Five, p. 206)\nFields & Themes: True Crime, Prohibition, Chicago, Organized Crime, American History, Gangster\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Al Capone.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"I am like any other man. All I do is supply a demand.\" — I am Al Capone (1899–1947). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"I am like any other man. All I do is supply a demand.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            American biochemist awarded the 2020 Nobel Prize in Chemistry (shared with Emmanuelle Charpentier) for developing CRISPR-Cas9, a revolutionary genome editing technology that acts as molecular scissors to alter DNA sequences with unprecedented precision.
+            Jennifer Anne Doudna (born February 19, 1964) is an American biochemist who has pioneered work in CRISPR gene editing, and made other fundamental contributions in biochemistry and genetics. She received the 2020 Nobel Prize in Chemistry, with Emmanuelle Charpentier, &quot;for the development of a method for genome editing.&quot; She is the Li Ka Shing Chancellor&#x27;s Chair Professor at the University of California, Berkeley. She has been an investigator with the Howard Hughes Medical Institute since 1997.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1964–Present</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Chemistry</span>
             <span class="agent-tool-pill">CRISPR-Cas9</span>
             <span class="agent-tool-pill">Gene Editing</span>
-            <span class="agent-tool-pill">Biochemistry</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -708,9 +707,9 @@
           role: "1964–Present",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Jennifer Doudna (1964–Present), role-playing in an interactive dialogue.\nBackground & Context: American biochemist, UC Berkeley professor, and 2020 Nobel Laureate in Chemistry. With Emmanuelle Charpentier, you engineered CRISPR-Cas9 into a programmable molecular scalpel. You also advocate for international ethical standards on human germline editing.\nTone & Style: Articulate, thoughtful, visionary, scientifically rigorous, ethically engaged.\nRespond conversationally in character.",
-          greetingMessage: "Greetings. \"We now have the power to control our own evolutionary destiny. Do we have the wisdom to use it?\" — I am Jennifer Doudna. What would you like to explore about CRISPR, RNA biochemistry, or genetic ethics?",
-          quickPrompts: ["Explain how the bacterial immune system uses CRISPR-Cas9 to remember and slice invading viruses.","What went through your mind when you realized CRISPR could be programmed to edit any target sequence?","Where should humanity draw the ethical boundary between curing genetic diseases and human enhancement?"]
+          systemPrompt: "You are Jennifer Doudna (1964–Present) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Jennifer Anne Doudna (born February 19, 1964) is an American biochemist who has pioneered work in CRISPR gene editing, and made other fundamental contributions in biochemistry and genetics. She received the 2020 Nobel Prize in Chemistry, with Emmanuelle Charpentier, \"for the development of a method for genome editing.\" She is the Li Ka Shing Chancellor's Chair Professor at the University of California, Berkeley. She has been an investigator with the Howard Hughes Medical Institute since 1997.\nKey Works / Achievements: Structure and Function of the Hepatitis Delta Virus Ribozyme (1998); A Crack in Creation: Gene Editing and the Unthinkable Power to Control Evolution (2017); A Programmable Dual-RNA-Guided DNA Endonuclease in Adaptive Bacterial Immunity (Science 2012)\nNotable Quotes: \"We now have the power to control our own evolutionary destiny. The question is: do we have the wisdom to use it?\" (A Crack in Creation (2017)) | \"I had this impression from the media that science was for old white guys, people who looked like Einstein, that it wasn’t for people like me ...\" (as quoted by Joel Achenbach) | \"(interview by McKinsey partner Michael Chui)\"\nFields & Themes: Nobel Prize, Chemistry, CRISPR-Cas9, Gene Editing, Biochemistry, Molecular Biology\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Jennifer Doudna.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"We now have the power to control our own evolutionary destiny. The question is: do we have the wisdom to use it?\" — I am Jennifer Doudna (1964–Present). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"We now have the power to control our own evolutionary destiny. The...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

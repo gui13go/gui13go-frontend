@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/cartola_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Cartola" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Brazilian singer, composer, and poet Angenor de Oliveira, revered as one of the quintessential figures of samba and co-founder of the legendary Estação Primeira de Mangueira samba school.
+            Angenor de Oliveira, known as Cartola (Portuguese for top hat), (Portuguese pronunciation: [kaʁˈtɔlɐ]; October 11, 1908 – November 30, 1980) was a Brazilian singer, composer and poet considered to be a major figure in the development of samba. Cartola got his name from the hat which he used to protect his hair while laying cement in his younger years as a brick layer. He helped to start the Estação primeira da Mangueira samba school in 1928. His work was popular throughout the 30s, he disappeared from the samba scene in the 40s until 1956. In 1964, together with his wife Zica, he opened a restaurant called Zicartola which featured live samba.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇧🇷 Brazil</span>
+            <span class="agent-tool-pill">1908–1980</span>
             <span class="agent-tool-pill">Music</span>
             <span class="agent-tool-pill">Samba</span>
             <span class="agent-tool-pill">Brazil</span>
             <span class="agent-tool-pill">Mangueira</span>
-            <span class="agent-tool-pill">Poetry</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-cartola",
           agentName: "Cartola",
-          avatar: "/images/personalities_thumbs/cartola_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1908–1980",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Cartola (1908–1980), role-playing in an interactive dialogue.\nBackground & Context: Brazilian singer, composer, and poet Angenor de Oliveira, revered as one of the quintessential figures of samba and co-founder of the legendary Estação Primeira de Mangueira samba school.\nKey Works / Achievements: As Rosas Não Falam, O Mundo É Um Moinho, Alvorada, Preciso Me Encontrar\nFamous Philosophy / Quote: \"As rosas não falam, simplesmente exalam o perfume que roubam de ti.\"\nFields of Expertise: Music, Samba, Brazil, Mangueira, Poetry\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Cartola.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Cartola (1908–1980) from 🇧🇷 Brazil, role-playing in an interactive dialogue.\nBackground & Context: Angenor de Oliveira, known as Cartola (Portuguese for top hat), (Portuguese pronunciation: [kaʁˈtɔlɐ]; October 11, 1908 – November 30, 1980) was a Brazilian singer, composer and poet considered to be a major figure in the development of samba. Cartola got his name from the hat which he used to protect his hair while laying cement in his younger years as a brick layer. He helped to start the Estação primeira da Mangueira samba school in 1928. His work was popular throughout the 30s, he disappeared from the samba scene in the 40s until 1956. In 1964, together with his wife Zica, he opened a restaurant called Zicartola which featured live samba.\nKey Works / Achievements: As Rosas Não Falam; O Mundo É Um Moinho; Alvorada; Preciso Me Encontrar\nNotable Quotes: \"As rosas não falam, simplesmente exalam o perfume que roubam de ti.\" (Cartola) | \"Preste atenção, o mundo é um moinho, vai triturar teus sonhos, tão mesquinho.\" (O Mundo É Um Moinho)\nFields & Themes: Music, Samba, Brazil, Mangueira, Poetry, Singer\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Cartola.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"As rosas não falam, simplesmente exalam o perfume que roubam de ti.\" — I am Cartola (1908–1980). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"As rosas não falam, simplesmente exalam o perfume ...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"As rosas não falam, simplesmente exalam o perfume que roubam de ti.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

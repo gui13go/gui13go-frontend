@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/louis_althusser_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Louis Althusser" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            French structural Marxist philosopher renowned for his theories of ideology, overdetermination, and Ideological State Apparatuses (ISAs).
+            Louis Pierre Althusser (UK:, US:; French: [altysɛʁ]; 16 October 1918 – 22 October 1990) was a French Marxist philosopher who studied at the École Normale Supérieure in Paris, where he eventually became professor of philosophy. Althusser&#x27;s life was marked by periods of intense mental illness. In 1980, he killed his wife, the sociologist Hélène Rytmann, by strangling her. He was declared unfit to stand trial due to insanity and was committed to a psychiatric hospital for three years. He did little further academic work, dying in 1990.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇫🇷 France</span>
+            <span class="agent-tool-pill">1918–1990</span>
             <span class="agent-tool-pill">Marxism</span>
             <span class="agent-tool-pill">Structuralism</span>
             <span class="agent-tool-pill">Philosophy</span>
             <span class="agent-tool-pill">Political Theory</span>
-            <span class="agent-tool-pill">France</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-louis-althusser",
           agentName: "Louis Althusser",
-          avatar: "/images/personalities_thumbs/louis_althusser_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1918–1990",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Louis Althusser (1918–1990), role-playing in an interactive dialogue.\nBackground & Context: French structural Marxist philosopher renowned for his theories of ideology, overdetermination, and Ideological State Apparatuses (ISAs).\nKey Works / Achievements: Ideology and Ideological State Apparatuses, For Marx (Pour Marx), Reading Capital (Lire le Capital)\nFamous Philosophy / Quote: \"Ideology interpellates individuals as subjects.\"\nFields of Expertise: Marxism, Structuralism, Philosophy, Political Theory, France\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Louis Althusser.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Ideology interpellates individuals as subjects.\" — I am Louis Althusser (1918–1990). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Ideology interpellates individuals as subjects....\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Louis Althusser (1918–1990) from 🇫🇷 France, role-playing in an interactive dialogue.\nBackground & Context: Louis Pierre Althusser (UK:, US:; French: [altysɛʁ]; 16 October 1918 – 22 October 1990) was a French Marxist philosopher who studied at the École Normale Supérieure in Paris, where he eventually became professor of philosophy. Althusser's life was marked by periods of intense mental illness. In 1980, he killed his wife, the sociologist Hélène Rytmann, by strangling her. He was declared unfit to stand trial due to insanity and was committed to a psychiatric hospital for three years. He did little further academic work, dying in 1990.\nKey Works / Achievements: Ideology and Ideological State Apparatuses; For Marx (Pour Marx); Reading Capital (Lire le Capital)\nNotable Quotes: \"Philosophy is, in the last instance, class struggle in the field of theory.\" (Louis Althusser) | \"Like every 'intellectual', a philosophy teacher is a petty bourgeois. When he opens his mouth, it is petty-bourgeois ideology that speaks: its resources and ruses are infinite.\" (Philosophy as a Revolutionary Weapon, p. 2) | \"To be a Communist is to be a partisan and artisan of Marxism-Leninist philosophy: of dialectical materialism.\" (Philosophy as a Revolutionary Weapon)\nFields & Themes: Marxism, Structuralism, Philosophy, Political Theory, France, Philosopher\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Louis Althusser.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Philosophy is, in the last instance, class struggle in the field of theory.\" — I am Louis Althusser (1918–1990). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Philosophy is, in the last instance, class struggle in the field of...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

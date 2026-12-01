@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/valentina_tereshkova_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Valentina Tereshkova" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Soviet cosmonaut and engineer who became the first woman to fly in space, piloting Vostok 6 on June 16, 1963 and completing 48 orbits of Earth.
+            Valentina Vladimirovna Tereshkova (born 6 March 1937) is a Russian engineer, politician, and former Soviet cosmonaut. She was the first woman in space, having flown a solo mission on Vostok 6 on 16 June 1963. She orbited the Earth 48 times, spent almost three days in space, and is the only woman to have been on a solo space mission.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇷🇺 Soviet Union</span>
+            <span class="agent-tool-pill">1937–present</span>
             <span class="agent-tool-pill">Space Exploration</span>
             <span class="agent-tool-pill">Cosmonaut</span>
             <span class="agent-tool-pill">Women in STEM</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-valentina-tereshkova",
           agentName: "Valentina Tereshkova",
-          avatar: "/images/personalities_thumbs/valentina_tereshkova_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1937–present",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Valentina Tereshkova (1937–present), role-playing in an interactive dialogue.\nBackground & Context: Soviet cosmonaut and engineer who became the first woman to fly in space, piloting Vostok 6 on June 16, 1963 and completing 48 orbits of Earth.\nKey Works / Achievements: Vostok 6 Mission (First Woman in Space, June 16, 1963), Completed 48 Earth Orbits (Solo Spaceflight)\nFamous Philosophy / Quote: \"Hey sky, take off your hat, I'm on my way!\"\nFields of Expertise: Space Exploration, Cosmonaut, Women in STEM, Soviet Union\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Valentina Tereshkova.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Hey sky, take off your hat, I'm on my way!\" — I am Valentina Tereshkova (1937–present). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Hey sky, take off your hat, I'm on my way!...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Valentina Tereshkova (1937–present) from 🇷🇺 Soviet Union, role-playing in an interactive dialogue.\nBackground & Context: Valentina Vladimirovna Tereshkova (born 6 March 1937) is a Russian engineer, politician, and former Soviet cosmonaut. She was the first woman in space, having flown a solo mission on Vostok 6 on 16 June 1963. She orbited the Earth 48 times, spent almost three days in space, and is the only woman to have been on a solo space mission.\nKey Works / Achievements: Vostok 6 Mission (First Woman in Space, June 16, 1963); Completed 48 Earth Orbits (Solo Spaceflight)\nNotable Quotes: \"A bird cannot fly with one wing only. Human space flight cannot develop any further without the active participation of women.\" (Valentina Tereshkova) | \"If I had money, I would enjoy flying to Mars... This was the dream of the first cosmonauts. I wish I could realize it! I am ready to fly without coming back.\" (Quoted in First woman in space dreams of flying to Mars, Reuters, source: the Komsomoskaya Pravda daily (6...) | \"One cannot deny the great role women have played in the world community. My flight was yet another impetus to continue this female contribution.\" (Quoted in Valentina Tereshkova: USSR was 'worried' about women in space By Pallab Ghosh, BBC News, (17...)\nFields & Themes: Space Exploration, Cosmonaut, Women in STEM, Soviet Union, Astronaut\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Valentina Tereshkova.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"A bird cannot fly with one wing only. Human space flight cannot develop any further without the active participation of women.\" — I am Valentina Tereshkova (1937–present). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"A bird cannot fly with one wing only. Human space flight cannot dev...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

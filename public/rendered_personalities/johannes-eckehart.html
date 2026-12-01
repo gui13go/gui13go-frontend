@@ -591,14 +591,14 @@
         <a href="/">Home</a> <span>/</span> 
         <a href="/gallery/">Gallery</a> <span>/</span> 
         <a href="/gallery/personalities/">Personalities</a> <span>/</span> 
-        <span>Johannes Eckehart</span>
+        <span>Meister Eckhart</span>
       </div>
 
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
             src="/images/personalities_thumbs/placeholder-avatar.webp" 
-            alt="Johannes Eckehart" 
+            alt="Meister Eckhart" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
             onerror="this.onerror=null;this.src='/images/personalities_thumbs/placeholder-avatar.webp';"
@@ -608,20 +608,22 @@
         
         <div class="agent-profile-info">
           <div class="agent-profile-title-row">
-            <h1 class="agent-chat-name">Johannes Eckehart</h1>
+            <h1 class="agent-chat-name">Meister Eckhart</h1>
             <span class="agent-status-badge">
               <span class="agent-status-dot"></span>
               <span id="agentConnectionStatus">Operational</span>
             </span>
           </div>
           <p class="agent-chat-bio">
-            Eckhart von Hochheim, commonly known as Meister Eckhart, was a German Catholic priest, theologian, philosopher and mystic. He was born near Gotha in the Landgraviate of Thuringia in the Holy Roman Empire.
+            Eckhart von Hochheim (born Johannes Eckhart; c. 1260 – c. 1328), commonly known as Meister Eckhart (German: [ˈmaɪstɐ ˈʔɛkaʁt]), was a German Catholic priest, theologian, philosopher and mystic. He was born near Gotha in the Landgraviate of Thuringia in the Holy Roman Empire. He was a member of the Dominican Order. Eckhart came into prominence during the Avignon Papacy at a time of increased tensions between monastic orders, diocesan clergy, the Franciscans, and the Dominicans. In later life, he was accused of heresy, brought up before the local Franciscan-led Inquisition and tried as a heretic by Pope John XXII with the bull In Agro Dominico of March 27, 1329.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇩🇪 Germany</span>
+            <span class="agent-tool-pill">1260–1328</span>
             <span class="agent-tool-pill">Philosophy</span>
             <span class="agent-tool-pill">Religion</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
+            <span class="agent-tool-pill">Philosopher</span>
+            <span class="agent-tool-pill">Theologian</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -671,9 +673,9 @@
           <textarea 
             id="chatUserInput" 
             class="agent-textarea" 
-            placeholder="Ask Johannes Eckehart about their ideas, philosophy, or historical perspective..." 
+            placeholder="Ask Meister Eckhart about their ideas, philosophy, or historical perspective..." 
             rows="1" 
-            aria-label="Your message to Johannes Eckehart"
+            aria-label="Your message to Meister Eckhart"
           ></textarea>
           <button type="submit" id="chatSendBtn" class="agent-send-btn" aria-label="Send Message" title="Send (Enter)">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
@@ -700,14 +702,14 @@
 
         window.initAgentChat({
           agentId: "personality-johannes-eckehart",
-          agentName: "Johannes Eckehart",
+          agentName: "Meister Eckhart",
           avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1260–1328",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Johannes Eckehart (1260–1328), role-playing in an interactive dialogue.\nBackground & Context: Eckhart von Hochheim, commonly known as Meister Eckhart, was a German Catholic priest, theologian, philosopher and mystic. He was born near Gotha in the Landgraviate of Thuringia in the Holy Roman Empire.\nKey Works / Achievements: Systematic Treatises on Ethics and Metaphysics\nFamous Philosophy / Quote: \"Knowledge without wisdom is like water without life; examine your principles before you act.\"\nFields of Expertise: Philosophy, Religion, History, Culture\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Johannes Eckehart.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Knowledge without wisdom is like water without life; examine your principles before you act.\" — I am Johannes Eckehart (1260–1328). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"Knowledge without wisdom is like water without life; examine...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Meister Eckhart (1260–1328) from 🇩🇪 Germany, role-playing in an interactive dialogue.\nBackground & Context: Eckhart von Hochheim (born Johannes Eckhart; c. 1260 – c. 1328), commonly known as Meister Eckhart (German: [ˈmaɪstɐ ˈʔɛkaʁt]), was a German Catholic priest, theologian, philosopher and mystic. He was born near Gotha in the Landgraviate of Thuringia in the Holy Roman Empire. He was a member of the Dominican Order. Eckhart came into prominence during the Avignon Papacy at a time of increased tensions between monastic orders, diocesan clergy, the Franciscans, and the Dominicans. In later life, he was accused of heresy, brought up before the local Franciscan-led Inquisition and tried as a heretic by Pope John XXII with the bull In Agro Dominico of March 27, 1329.\nKey Works / Achievements: Inquisition\nNotable Quotes: \"Truth is something so noble that if God could turn aside from it, I could keep the truth and let God go.\" (Meister Eckhart: A Modern Translation (1941) by Raymond Bernard Blakney, p. 240) | \"God wants nothing of you but the gift of a peaceful heart.\" (As translated in The Enlightened Mind: An Anthology of Sacred Prose (1991) edited by Stephen Mitchell, p. 115) | \"Unmovable disinterest brings man into likeness of God. ... To be full of things is to be empty of God; to be empty of things is to be full of God.\" (As quoted in Men Who Have Walked with God (1992) by Sheldon Cheney, p. 198)\nFields & Themes: Philosophy, Religion, Philosopher, Theologian, Academic\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Meister Eckhart.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Truth is something so noble that if God could turn aside from it, I could keep the truth and let God go.\" — I am Meister Eckhart (1260–1328). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Truth is something so noble that if God could turn aside from it, I...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

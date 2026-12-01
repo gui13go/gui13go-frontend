@@ -591,14 +591,14 @@
         <a href="/">Home</a> <span>/</span> 
         <a href="/gallery/">Gallery</a> <span>/</span> 
         <a href="/gallery/personalities/">Personalities</a> <span>/</span> 
-        <span>Enirco Caruso</span>
+        <span>Enrico Caruso</span>
       </div>
 
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
             src="/images/personalities_thumbs/placeholder-avatar.webp" 
-            alt="Enirco Caruso" 
+            alt="Enrico Caruso" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
             onerror="this.onerror=null;this.src='/images/personalities_thumbs/placeholder-avatar.webp';"
@@ -608,20 +608,22 @@
         
         <div class="agent-profile-info">
           <div class="agent-profile-title-row">
-            <h1 class="agent-chat-name">Enirco Caruso</h1>
+            <h1 class="agent-chat-name">Enrico Caruso</h1>
             <span class="agent-status-badge">
               <span class="agent-status-dot"></span>
               <span id="agentConnectionStatus">Operational</span>
             </span>
           </div>
           <p class="agent-chat-bio">
-            Historical figure.
+            Enrico Caruso was an Italian operatic tenor whose powerful, warm, and richly expressive voice made him one of the greatest singers in opera history and the first major global recording star. Rising from Naples to triumph at La Scala, Covent Garden, and New York&#x27;s Metropolitan Opera—where he gave more than 600 performances across 37 roles—he excelled in both lyrical bel canto works and dramatic verismo operas by Giacomo Puccini and Ruggero Leoncavallo. Beginning in 1902, his hundreds of gramophone recordings, including the first million-selling classical record &quot;Vesti la giubba,&quot; helped popularize both opera and the fledgling phonograph industry worldwide.
           </p>
           <div class="agent-profile-tags">
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
-            <span class="agent-tool-pill">Biography</span>
-            <span class="agent-tool-pill">Civilization</span>
+            <span class="agent-tool-pill">🇮🇹 Italy</span>
+            <span class="agent-tool-pill">1873–1921</span>
+            <span class="agent-tool-pill">Opera Singer</span>
+            <span class="agent-tool-pill">Composer</span>
+            <span class="agent-tool-pill">Singer</span>
+            <span class="agent-tool-pill">Italy</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -671,9 +673,9 @@
           <textarea 
             id="chatUserInput" 
             class="agent-textarea" 
-            placeholder="Ask Enirco Caruso about their ideas, philosophy, or historical perspective..." 
+            placeholder="Ask Enrico Caruso about their ideas, philosophy, or historical perspective..." 
             rows="1" 
-            aria-label="Your message to Enirco Caruso"
+            aria-label="Your message to Enrico Caruso"
           ></textarea>
           <button type="submit" id="chatSendBtn" class="agent-send-btn" aria-label="Send Message" title="Send (Enter)">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
@@ -700,14 +702,14 @@
 
         window.initAgentChat({
           agentId: "personality-enirco-caruso",
-          agentName: "Enirco Caruso",
+          agentName: "Enrico Caruso",
           avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1873–1921",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Enirco Caruso (1873–1921), role-playing in an interactive dialogue.\nBackground & Context: Historical figure.\nKey Works / Achievements: Lasting Contributions to World Civilization\nFamous Philosophy / Quote: \"A life devoted to duty and wisdom leaves a light that darkness cannot extinguish.\"\nFields of Expertise: History, Culture, Biography, Civilization\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Enirco Caruso.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"A life devoted to duty and wisdom leaves a light that darkness cannot extinguish.\" — I am Enirco Caruso (1873–1921). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"A life devoted to duty and wisdom leaves a light that darkne...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Enrico Caruso (1873–1921) from 🇮🇹 Italy, role-playing in an interactive dialogue.\nBackground & Context: Enrico Caruso was an Italian operatic tenor whose powerful, warm, and richly expressive voice made him one of the greatest singers in opera history and the first major global recording star. Rising from Naples to triumph at La Scala, Covent Garden, and New York's Metropolitan Opera—where he gave more than 600 performances across 37 roles—he excelled in both lyrical bel canto works and dramatic verismo operas by Giacomo Puccini and Ruggero Leoncavallo. Beginning in 1902, his hundreds of gramophone recordings, including the first million-selling classical record \"Vesti la giubba,\" helped popularize both opera and the fledgling phonograph industry worldwide.\nKey Works / Achievements: 'Vesti la giubba' (Pagliacci) Recording (First Million-Selling Classical Record); Lead Tenor Career at the Metropolitan Opera (1903–1920); Premiere Roles in Fedora (1898) and La fanciulla del West (1910)\nFields & Themes: Opera Singer, Composer, Singer, Italy\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Enrico Caruso.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. I am Enrico Caruso (1873–1921). What questions about my life, work, or historical perspective bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Tell me about 'Vesti la giubba' (Pagliacci) Recording (First Million-Selling Cl....", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

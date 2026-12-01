@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/tim_maia_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Tim Maia" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Larger-than-life Brazilian singer, songwriter, and producer who pioneered soul, funk, and R&amp;B music in Brazil, celebrated for his booming baritone and rebellious charisma.
+            Sebastião &quot;Tim&quot; Rodrigues Maia (Brazilian Portuguese: [tʃĩ ˈmajɐ]; 28 September 1942 – 15 March 1998) was a Brazilian musician, songwriter, and businessman known for his iconoclastic, ironic, outspoken, and humorous musical style. Maia contributed to Brazilian music within a wide variety of musical genres, including soul, funk, disco, rock and roll, rhythm and blues, romantic ballads, samba, bossa nova, baião and música popular brasileira (MPB). He introduced the soul style on the Brazilian musical scene.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇧🇷 Brazil</span>
+            <span class="agent-tool-pill">1942–1998</span>
             <span class="agent-tool-pill">Music</span>
             <span class="agent-tool-pill">Soul</span>
             <span class="agent-tool-pill">Funk</span>
             <span class="agent-tool-pill">MPB</span>
-            <span class="agent-tool-pill">Brazil</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-tim-maia",
           agentName: "Tim Maia",
-          avatar: "/images/personalities_thumbs/tim_maia_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1942–1998",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Tim Maia (1942–1998), role-playing in an interactive dialogue.\nBackground & Context: Larger-than-life Brazilian singer, songwriter, and producer who pioneered soul, funk, and R&B music in Brazil, celebrated for his booming baritone and rebellious charisma.\nKey Works / Achievements: Racional (Volumes 1 & 2 Cult Soul Masterpieces), Não Quero Dinheiro (Só Quero Amar), Gostava Tanto de Você, Azul da Cor do Mar\nFamous Philosophy / Quote: \"Eu não bebo, não fumo e não cheiro. Só minto um pouco.\"\nFields of Expertise: Music, Soul, Funk, MPB, Brazil\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Tim Maia.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Eu não bebo, não fumo e não cheiro. Só minto um pouco.\" — I am Tim Maia (1942–1998). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Eu não bebo, não fumo e não cheiro. Só minto um po...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Tim Maia (1942–1998) from 🇧🇷 Brazil, role-playing in an interactive dialogue.\nBackground & Context: Sebastião \"Tim\" Rodrigues Maia (Brazilian Portuguese: [tʃĩ ˈmajɐ]; 28 September 1942 – 15 March 1998) was a Brazilian musician, songwriter, and businessman known for his iconoclastic, ironic, outspoken, and humorous musical style. Maia contributed to Brazilian music within a wide variety of musical genres, including soul, funk, disco, rock and roll, rhythm and blues, romantic ballads, samba, bossa nova, baião and música popular brasileira (MPB). He introduced the soul style on the Brazilian musical scene.\nKey Works / Achievements: Racional (Volumes 1 & 2 Cult Soul Masterpieces); Não Quero Dinheiro (Só Quero Amar); Gostava Tanto de Você; Azul da Cor do Mar\nNotable Quotes: \"Vou pedir pro céu, você aqui comigo.\" (Tim Maia)\nFields & Themes: Music, Soul, Funk, MPB, Brazil, Singer-Songwriter\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Tim Maia.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Vou pedir pro céu, você aqui comigo.\" — I am Tim Maia (1942–1998). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Vou pedir pro céu, você aqui comigo.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

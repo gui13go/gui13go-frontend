@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Ulysses S. Grant was the 18th president of the United States, serving from 1869 to 1877, and was the Commanding General of the Union Army.
+            Ulysses S. Grant (born Hiram Ulysses Grant) was an American military commander and statesman who led the Union Army to victory in the American Civil War and served as the 18th President of the United States from 1869 to 1877. After graduating from West Point and fighting in the Mexican–American War, he rose to prominence through Civil War victories in the western theater—most decisively capturing Vicksburg in 1863—before Abraham Lincoln promoted him to command all Union armies, culminating in Robert E. Lee&#x27;s surrender at Appomattox in 1865. As president, Grant championed Reconstruction, suppressed the Ku Klux Klan, and established the Department of Justice, though his administration suffered from high-profile corruption scandals; while dying of throat cancer, he completed his acclaimed Personal Memoirs.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1822–1885</span>
             <span class="agent-tool-pill">Politics</span>
             <span class="agent-tool-pill">Military</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
+            <span class="agent-tool-pill">Explorer</span>
+            <span class="agent-tool-pill">Writer</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-ulysses-s-grant",
           agentName: "Ulysses S. Grant",
-          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
-          role: "1869–1877",
+          avatar: "/images/personalities_thumbs/ulysses_s_grant_portrait.webp",
+          role: "1822–1885",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Ulysses S. Grant (1869–1877), role-playing in an interactive dialogue.\nBackground & Context: Ulysses S. Grant was the 18th president of the United States, serving from 1869 to 1877, and was the Commanding General of the Union Army.\nKey Works / Achievements: Decisive Campaigns and Strategic Commands\nFamous Philosophy / Quote: \"True leadership consists not in exerting power, but in bearing the burdens of an entire nation.\"\nFields of Expertise: Politics, Military, History, Culture\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Ulysses S. Grant.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"True leadership consists not in exerting power, but in bearing the burdens of an entire nation.\" — I am Ulysses S. Grant (1869–1877). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"True leadership consists not in exerting power, but in beari...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Ulysses S. Grant (1822–1885) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Ulysses S. Grant (born Hiram Ulysses Grant) was an American military commander and statesman who led the Union Army to victory in the American Civil War and served as the 18th President of the United States from 1869 to 1877. After graduating from West Point and fighting in the Mexican–American War, he rose to prominence through Civil War victories in the western theater—most decisively capturing Vicksburg in 1863—before Abraham Lincoln promoted him to command all Union armies, culminating in Robert E. Lee's surrender at Appomattox in 1865. As president, Grant championed Reconstruction, suppressed the Ku Klux Klan, and established the Department of Justice, though his administration suffered from high-profile corruption scandals; while dying of throat cancer, he completed his acclaimed Personal Memoirs.\nKey Works / Achievements: Vicksburg Campaign (1863) and Overland Campaign (1864–1865); 18th Presidency of the United States (1869–1877); Enforcement Acts and Department of Justice Creation; Personal Memoirs of U.S. Grant (1885)\nNotable Quotes: \"My lord, I have heard that your father was a military man. Was that the case?\" (To Arthur Richard Wellesley, 2nd Duke of Wellington, son of Field Marshal Arthur Wellesley, 1st Duke of...) | \"I don't underrate the value of military knowledge, but if men make war in slavish obedience to rules, they will fail.\" (As quoted in A History of Militarism: Romance and Realities of a Profession (1937) by Alfred Vagts, p. 27) | \"I only know two tunes. One is Yankee Doodle, and the other one isn't.\" (Quoted by Robert C. Winthrop in a letter to George W. Childs (c. 1889))\nFields & Themes: Politics, Military, Explorer, Writer, Statesperson\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Ulysses S. Grant.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"My lord, I have heard that your father was a military man. Was that the case?\" — I am Ulysses S. Grant (1822–1885). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"My lord, I have heard that your father was a military man. Was that...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

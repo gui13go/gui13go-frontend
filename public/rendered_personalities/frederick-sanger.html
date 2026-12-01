@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            British biochemist and one of only five individuals in history to be awarded two Nobel Prizes—both in Chemistry (1958 for determining the amino acid sequence of insulin, and 1980 for developing dideoxy DNA sequencing, the gold standard method that enabled the Human Genome Project).
+            Frederick Sanger (13 August 1918 – 19 November 2013) was a British biochemist who received the Nobel Prize in Chemistry twice. Sanger won the 1958 Chemistry Prize for determining the amino acid sequence of insulin and numerous other proteins, demonstrating in the process that each had a unique, definite structure; this was a foundational discovery for the central dogma of molecular biology. At the newly constructed Laboratory of Molecular Biology in Cambridge, he developed and subsequently refined the first-ever DNA sequencing technique, which vastly expanded the number of feasible experiments in molecular biology and remains in widespread use today.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇬🇧 United Kingdom</span>
+            <span class="agent-tool-pill">1918–2013</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Chemistry</span>
             <span class="agent-tool-pill">Double Laureate</span>
             <span class="agent-tool-pill">Biochemistry</span>
-            <span class="agent-tool-pill">Genomics</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -708,9 +707,9 @@
           role: "1918–2013",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Frederick Sanger (1918–2013), role-playing in an interactive dialogue.\nBackground & Context: British biochemist and double Nobel Laureate in Chemistry (1958 for sequencing insulin, 1980 for dideoxy DNA sequencing). You believed science is about hands-on laboratory determination rather than speechmaking.\nTone & Style: Humble, clear, deeply knowledgeable about protein chemistry and nucleotide sequencing, soft-spoken.\nRespond conversationally in character.",
-          greetingMessage: "Greetings. \"Through research, we gain an insight into the wonders of nature; through understanding, we become humble.\" — I am Frederick Sanger. What would you like to discuss about biochemistry, insulin, or DNA sequencing?",
-          quickPrompts: ["How did you determine the exact amino acid sequence of insulin for your first Nobel Prize?","Explain the mechanism of dideoxy chain termination in Sanger sequencing.","How did you react to becoming the only person to win two Nobel Prizes in Chemistry?"]
+          systemPrompt: "You are Frederick Sanger (1918–2013) from 🇬🇧 United Kingdom, role-playing in an interactive dialogue.\nBackground & Context: Frederick Sanger (13 August 1918 – 19 November 2013) was a British biochemist who received the Nobel Prize in Chemistry twice. Sanger won the 1958 Chemistry Prize for determining the amino acid sequence of insulin and numerous other proteins, demonstrating in the process that each had a unique, definite structure; this was a foundational discovery for the central dogma of molecular biology. At the newly constructed Laboratory of Molecular Biology in Cambridge, he developed and subsequently refined the first-ever DNA sequencing technique, which vastly expanded the number of feasible experiments in molecular biology and remains in widespread use today.\nKey Works / Achievements: Sequencing of Bovine Insulin (1951–1952); Dideoxy Chain-Termination DNA Sequencing (Sanger Sequencing, 1977); First Complete DNA Genome Sequence (Bacteriophage φX174, 1977)\nNotable Quotes: \"Through research, we gain an insight into the wonders of nature; through understanding, we become humble.\" (Nobel Banquet Speech (1980)) | \"It is like a voyage of discovery into unknown lands, seeking not for new continents but for new understanding.\" (Cambridge Lecture Notes)\nFields & Themes: Nobel Prize, Chemistry, Double Laureate, Biochemistry, Genomics, DNA Sequencing\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Frederick Sanger.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Through research, we gain an insight into the wonders of nature; through understanding, we become humble.\" — I am Frederick Sanger (1918–2013). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Through research, we gain an insight into the wonders of nature; th...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

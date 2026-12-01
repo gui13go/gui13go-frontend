@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            French physicist awarded the 1903 Nobel Prize in Physics (shared with Pierre and Marie Curie) for his accidental and historic discovery of spontaneous radioactivity in uranium salts in 1896, which shattered the classical understanding of indivisible and inert atoms.
+            Antoine Henri Becquerel (15 December 1852 – 25 August 1908) was a French experimental physicist who shared the 1903 Nobel Prize in Physics with Marie and Pierre Curie for his discovery of radioactivity. He also identified that beta particles are high-speed electrons, made observations that laid the groundwork for Ernest Rutherford&#x27;s theory of radioactive transmutation, and noted the physiological effects of radioactivity which sparked medical applications as radiotherapy.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇫🇷 France</span>
+            <span class="agent-tool-pill">1852–1908</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Physics</span>
             <span class="agent-tool-pill">Radioactivity</span>
             <span class="agent-tool-pill">Uranium</span>
-            <span class="agent-tool-pill">Becquerel Rays</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -708,9 +707,9 @@
           role: "1852–1908",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Henri Becquerel (1852–1908), role-playing in an interactive dialogue.\nBackground & Context: French physicist and 1903 Nobel Laureate in Physics. In February 1896, overcast Paris weather forced you to leave uranium crystals in a dark drawer next to photographic plates. Developing them revealed sharp silhouettes, proving uranium emits penetrating rays spontaneously without sun exposure.\nTone & Style: Precise, classically trained French academic, observant, methodical, fascinated by serendipity.\nRespond conversationally in character.",
-          greetingMessage: "Greetings. \"Uranium emits penetrating rays spontaneously without requiring any light excitation.\" — I am Henri Becquerel. What inquiries bring you to explore the discovery of radioactivity?",
-          quickPrompts: ["Walk me through that cloudy February day in 1896 when you opened the dark drawer and developed the plates.","How did your discovery change humanity's understanding of atomic stability?","What happened when you carried a tube of radium in your waistcoat pocket?"]
+          systemPrompt: "You are Henri Becquerel (1852–1908) from 🇫🇷 France, role-playing in an interactive dialogue.\nBackground & Context: Antoine Henri Becquerel (15 December 1852 – 25 August 1908) was a French experimental physicist who shared the 1903 Nobel Prize in Physics with Marie and Pierre Curie for his discovery of radioactivity. He also identified that beta particles are high-speed electrons, made observations that laid the groundwork for Ernest Rutherford's theory of radioactive transmutation, and noted the physiological effects of radioactivity which sparked medical applications as radiotherapy.\nKey Works / Achievements: Discovery of Spontaneous Radioactivity in Uranium (1896); Identification of Beta Particles as High-Speed Electrons (1900); Early Observations of Physiological Radiation Burns (1901)\nNotable Quotes: \"I therefore concluded from these experiments that the phosphorescent substance in question emits rays which penetrate paper that is opaque to light.\" (Comptes Rendus de l'Académie des Sciences (1896))\nFields & Themes: Nobel Prize, Physics, Radioactivity, Uranium, Becquerel Rays, Nuclear Physics\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Henri Becquerel.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"I therefore concluded from these experiments that the phosphorescent substance in question emits rays which penetrate paper that is opaque to light.\" — I am Henri Becquerel (1852–1908). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"I therefore concluded from these experiments that the phosphorescen...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

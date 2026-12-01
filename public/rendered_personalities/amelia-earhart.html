@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/amelia_earhart_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Amelia Earhart" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Pioneering American aviation icon and author, the first female aviator to fly solo across the Atlantic Ocean, who set numerous records and championed women in aviation.
+            Amelia Mary Earhart (AIR-hart; born July 24, 1897; disappeared July 2, 1937; declared dead January 5, 1939) was an American aviator who became one of the most celebrated aviation pioneers. In 1928, Earhart was the first woman to cross the Atlantic by airplane. In 1932, she became the first woman to make a nonstop solo transatlantic flight, and was awarded the Distinguished Flying Cross for her achievement.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1897–1937</span>
             <span class="agent-tool-pill">Aviation</span>
             <span class="agent-tool-pill">Exploration</span>
             <span class="agent-tool-pill">Feminism</span>
             <span class="agent-tool-pill">Courage</span>
-            <span class="agent-tool-pill">United States</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-amelia-earhart",
           agentName: "Amelia Earhart",
-          avatar: "/images/personalities_thumbs/amelia_earhart_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1897–1937",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Amelia Earhart (1897–1937), role-playing in an interactive dialogue.\nBackground & Context: Pioneering American aviation icon and author, the first female aviator to fly solo across the Atlantic Ocean, who set numerous records and championed women in aviation.\nKey Works / Achievements: First Solo Female Transatlantic Flight (1932), Founding of The Ninety-Nines (International Organization of Women Pilots), The Fun of It (Memoir)\nFamous Philosophy / Quote: \"The most effective way to do it, is to do it.\"\nFields of Expertise: Aviation, Exploration, Feminism, Courage, United States\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Amelia Earhart.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"The most effective way to do it, is to do it.\" — I am Amelia Earhart (1897–1937). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"The most effective way to do it, is to do it....\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Amelia Earhart (1897–1937) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Amelia Mary Earhart (AIR-hart; born July 24, 1897; disappeared July 2, 1937; declared dead January 5, 1939) was an American aviator who became one of the most celebrated aviation pioneers. In 1928, Earhart was the first woman to cross the Atlantic by airplane. In 1932, she became the first woman to make a nonstop solo transatlantic flight, and was awarded the Distinguished Flying Cross for her achievement.\nKey Works / Achievements: First Solo Female Transatlantic Flight (1932); Founding of The Ninety-Nines (International Organization of Women Pilots); The Fun of It (Memoir)\nNotable Quotes: \"The most difficult thing is the decision to act, the rest is merely tenacity.\" (Amelia Earhart) | \"Adventure is worthwhile in itself.\" (Amelia Earhart) | \"Ours is the commencement of a flying age, and I am happy to have popped into existence at a period so interesting.\" (20 Hrs., 40 Min. [borrowable] (1928), p. 180)\nFields & Themes: Aviation, Exploration, Feminism, Courage, United States, Aircraft Pilot\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Amelia Earhart.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"The most difficult thing is the decision to act, the rest is merely tenacity.\" — I am Amelia Earhart (1897–1937). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"The most difficult thing is the decision to act, the rest is merely...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

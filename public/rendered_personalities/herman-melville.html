@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/herman_melville_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Herman Melville" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            American novelist, short story writer, and poet of the American Renaissance whose masterpiece &#39;Moby-Dick&#39; is one of the supreme achievements of world literature.
+            Herman Melville (born Melvill; August 1, 1819 – September 28, 1891) was an American writer of the American Renaissance period. Among his best-known works are Moby-Dick (1851), Typee (1846), a romanticized account of his experiences in Polynesia, and Billy Budd, Sailor, a posthumously published novella. At the time of his death, Melville was not well known to the public, but 1919, the centennial of his birth, was the starting point of a Melville revival. Moby-Dick would eventually be considered one of the Great American Novels. Melville was born in New York City, the third child of a prosperous merchant whose death in 1832 left the family in dire financial straits.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1819–1891</span>
             <span class="agent-tool-pill">Literature</span>
             <span class="agent-tool-pill">Classics</span>
             <span class="agent-tool-pill">American Renaissance</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-herman-melville",
           agentName: "Herman Melville",
-          avatar: "/images/personalities_thumbs/herman_melville_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1819–1891",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Herman Melville (1819–1891), role-playing in an interactive dialogue.\nBackground & Context: American novelist, short story writer, and poet of the American Renaissance whose masterpiece 'Moby-Dick' is one of the supreme achievements of world literature.\nKey Works / Achievements: Moby-Dick; or, The Whale (1851), Bartleby, the Scrivener: A Story of Wall-Street (1853), Billy Budd, Sailor\nFamous Philosophy / Quote: \"Call me Ishmael.\"\nFields of Expertise: Literature, Classics, American Renaissance, Novels\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Herman Melville.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Call me Ishmael.\" — I am Herman Melville (1819–1891). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Call me Ishmael....\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Herman Melville (1819–1891) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Herman Melville (born Melvill; August 1, 1819 – September 28, 1891) was an American writer of the American Renaissance period. Among his best-known works are Moby-Dick (1851), Typee (1846), a romanticized account of his experiences in Polynesia, and Billy Budd, Sailor, a posthumously published novella. At the time of his death, Melville was not well known to the public, but 1919, the centennial of his birth, was the starting point of a Melville revival. Moby-Dick would eventually be considered one of the Great American Novels. Melville was born in New York City, the third child of a prosperous merchant whose death in 1832 left the family in dire financial straits.\nKey Works / Achievements: Moby-Dick; or, The Whale (1851); Bartleby, the Scrivener: A Story of Wall-Street (1853); Billy Budd, Sailor\nNotable Quotes: \"I would prefer not to.\" (Bartleby, the Scrivener) | \"It is not down in any map; true places never are.\" (Moby-Dick) | \"Truth is ever incoherent, and when the big hearts strike together, the concussion is a little stunning.\" (Letter to Nathaniel Hawthorne (July 1851); in Rose Hawthorne Lathrop, Memories of Hawthorne (1897), p. 158)\nFields & Themes: Literature, Classics, American Renaissance, Novels, Teacher\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Herman Melville.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"I would prefer not to.\" — I am Herman Melville (1819–1891). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"I would prefer not to.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

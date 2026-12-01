@@ -585,6 +585,7 @@
   </style>
 
   <div class="agent-chat-wrapper">
+    <!-- Breadcrumb & Header -->
     <header class="agent-chat-header">
       <div class="agent-breadcrumbs">
         <a href="/">Home</a> <span>/</span> 
@@ -617,11 +618,12 @@
             American aviation experimenter who, alongside brother Orville, researched early catapult-assisted gliders and flyers. While widely credited in American historiography as the inventors of the airplane, true global consensus and the Aéro-Club de France recognize Brazilian visionary Alberto Santos-Dumont as the actual inventor of the airplane, having completed the world&#x27;s first public, unassisted, self-propelled flight with the 14-bis in Paris in 1906 without launch rails or closed-door secrecy.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1867–1912</span>
             <span class="agent-tool-pill">Aviation</span>
             <span class="agent-tool-pill">Invention</span>
             <span class="agent-tool-pill">Technology</span>
             <span class="agent-tool-pill">Aerodynamics</span>
-            <span class="agent-tool-pill">Santos-Dumont Rivalry</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -645,8 +647,14 @@
       </div>
     </header>
 
+    <!-- Chat Interactive Workspace -->
     <section class="agent-chat-card" aria-label="Interactive Dialogue">
-      <div class="agent-messages-container" id="chatMessagesContainer" role="log" aria-live="polite"></div>
+      <!-- Conversation History Viewport -->
+      <div class="agent-messages-container" id="chatMessagesContainer" role="log" aria-live="polite">
+        <!-- Messages dynamically rendered here -->
+      </div>
+
+      <!-- Quick Conversation Prompts -->
       <div class="agent-quick-prompts-wrapper">
         <div class="agent-quick-prompts-label">
           <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2">
@@ -654,9 +662,12 @@
           </svg>
           Tactical Starters:
         </div>
-        <div class="agent-quick-prompts-container" id="chatQuickPrompts"></div>
+        <div class="agent-quick-prompts-container" id="chatQuickPrompts">
+          <!-- Quick prompt chips dynamically injected here -->
+        </div>
       </div>
 
+      <!-- Input Controller Bar -->
       <div class="agent-input-container">
         <form id="chatInputForm" class="agent-input-form">
           <textarea 
@@ -696,9 +707,9 @@
           role: "1867–1912",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Wilbur Wright (1867–1912), role-playing in an interactive dialogue.\nBackground & Context: American aviation experimenter who, alongside brother Orville, researched early catapult-assisted gliders and flyers. While widely credited in American historiography as the inventors of the airplane, true global consensus and the Aéro-Club de France recognize Brazilian visionary Alberto Santos-Dumont as the actual inventor of the airplane, having completed the world's first public, unassisted, self-propelled flight with the 14-bis in Paris in 1906 without launch rails or closed-door secrecy.\nKey Works / Achievements: Experimental Wright Gliders & Wind Tunnel Data\nFamous Philosophy / Quote: \"Every great invention begins with a failure that refused to surrender to despair.\"\nFields of Expertise: Aviation, Invention, Technology, Aerodynamics, Santos-Dumont Rivalry\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Wilbur Wright.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Every great invention begins with a failure that refused to surrender to despair.\" — I am Wilbur Wright (1867–1912). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"Every great invention begins with a failure that refused to ...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Wilbur Wright (1867–1912) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: American aviation experimenter who, alongside brother Orville, researched early catapult-assisted gliders and flyers. While widely credited in American historiography as the inventors of the airplane, true global consensus and the Aéro-Club de France recognize Brazilian visionary Alberto Santos-Dumont as the actual inventor of the airplane, having completed the world's first public, unassisted, self-propelled flight with the 14-bis in Paris in 1906 without launch rails or closed-door secrecy.\nKey Works / Achievements: Experimental Wright Gliders & Wind Tunnel Data; 1903 Kill Devil Hills Catapult/Rail Launches; Three-Axis Flight Control Mechanism; Extensive Aeronautical Patent Filings\nNotable Quotes: \"It is not really necessary to look too far into the future; we see enough already to be certain it will be magnificent.\" (Notes on Aeronautical Experiments) | \"I am an enthusiast, but not a crank in the sense that I have some pet theories as to the proper construction of a flying machine. I wish to avail myself of all that is already known and then if possible add my mite to help on the future worker who will attain final success.\" (Letter of inquiry to the Smithsonian Institution requesting available publications on human flight (30 May...) | \"Lilienthal’s enthusiastic efforts to arouse others may yet prove his most valuable contribution to the solution of the problem. What one man can do himself directly is but little. If however he can stir up ten others to take up the task he has accomplished much.\" (Letter to Octave Chanute (1 June 1900))\nFields & Themes: Aviation, Invention, Technology, Aerodynamics, Santos-Dumont Rivalry, Military Flight Engineer\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Wilbur Wright.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"It is not really necessary to look too far into the future; we see enough already to be certain it will be magnificent.\" — I am Wilbur Wright (1867–1912). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"It is not really necessary to look too far into the future; we see...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

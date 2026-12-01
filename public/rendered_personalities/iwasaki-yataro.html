@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Iwasaki Yatarō was a Japanese industrialist and financier known as the founder of Mitsubishi, one of Japan&#x27;s largest conglomerates.
+            Iwasaki Yatarō was a Japanese industrialist and financier best known as the founder of Mitsubishi, one of Japan&#x27;s largest conglomerates. Beginning in 1870 with the Tsukumo Shokai shipping firm in Tosa, he leveraged Meiji-era government contracts, military transport, and strategic investments in coal mining and shipbuilding to build a dominant maritime empire. His enterprises laid the foundation for Mitsubishi&#x27;s expansion into banking, insurance, heavy industry, and modern Japanese capitalism.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇯🇵 Japan</span>
+            <span class="agent-tool-pill">1835–1885</span>
             <span class="agent-tool-pill">Economics</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
-            <span class="agent-tool-pill">Biography</span>
+            <span class="agent-tool-pill">Entrepreneur</span>
+            <span class="agent-tool-pill">Factory Owner</span>
+            <span class="agent-tool-pill">Japan</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1835–1885",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Iwasaki Yataro (1835–1885), role-playing in an interactive dialogue.\nBackground & Context: Iwasaki Yatarō was a Japanese industrialist and financier known as the founder of Mitsubishi, one of Japan's largest conglomerates.\nKey Works / Achievements: Lasting Contributions to World Civilization\nFamous Philosophy / Quote: \"A life devoted to duty and wisdom leaves a light that darkness cannot extinguish.\"\nFields of Expertise: Economics, History, Culture, Biography\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Iwasaki Yataro.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"A life devoted to duty and wisdom leaves a light that darkness cannot extinguish.\" — I am Iwasaki Yataro (1835–1885). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"A life devoted to duty and wisdom leaves a light that darkne...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Iwasaki Yataro (1835–1885) from 🇯🇵 Japan, role-playing in an interactive dialogue.\nBackground & Context: Iwasaki Yatarō was a Japanese industrialist and financier best known as the founder of Mitsubishi, one of Japan's largest conglomerates. Beginning in 1870 with the Tsukumo Shokai shipping firm in Tosa, he leveraged Meiji-era government contracts, military transport, and strategic investments in coal mining and shipbuilding to build a dominant maritime empire. His enterprises laid the foundation for Mitsubishi's expansion into banking, insurance, heavy industry, and modern Japanese capitalism.\nKey Works / Achievements: Founding of Mitsubishi (1870–1873); Mitsubishi Mail Steamship Company; Nagasaki Shipyard and Coal Mining Expansion\nFields & Themes: Economics, Entrepreneur, Factory Owner, Japan\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Iwasaki Yataro.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. I am Iwasaki Yataro (1835–1885). What questions about my life, work, or historical perspective bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Tell me about Founding of Mitsubishi (1870–1873).", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

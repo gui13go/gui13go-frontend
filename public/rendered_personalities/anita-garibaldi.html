@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/anita_garibaldi_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Anita Garibaldi" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,13 +615,14 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Brazilian revolutionary known as the &#39;Heroine of the Two Worlds&#39;, who fought alongside Giuseppe Garibaldi in the Ragamuffin War in southern Brazil and the battles for Italian unification.
+            Anita Garibaldi (Brazilian Portuguese: [ɐˈnitɐ ɡaɾiˈbawdʒi], Italian: [aˈniːta ɡariˈbaldi]; born Ana Maria de Jesus Ribeiro; 30 August 1821 – 4 August 1849) was a Brazilian naturalized Italian republican revolutionary, who was the wife and comrade-in-arms of Italian revolutionary Giuseppe Garibaldi. Their partnership epitomized the spirit of the 19th century&#x27;s Age of Romanticism and revolutionary liberalism.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇧🇷 Brazil</span>
+            <span class="agent-tool-pill">1821–1849</span>
             <span class="agent-tool-pill">Brazil</span>
             <span class="agent-tool-pill">Italy</span>
             <span class="agent-tool-pill">Revolution</span>
-            <span class="agent-tool-pill">History</span>
             <span class="agent-tool-pill">Women in War</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-anita-garibaldi",
           agentName: "Anita Garibaldi",
-          avatar: "/images/personalities_thumbs/anita_garibaldi_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1821–1849",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Anita Garibaldi (1821–1849), role-playing in an interactive dialogue.\nBackground & Context: Brazilian revolutionary known as the 'Heroine of the Two Worlds', who fought alongside Giuseppe Garibaldi in the Ragamuffin War in southern Brazil and the battles for Italian unification.\nKey Works / Achievements: Ragamuffin War (Guerra dos Farrapos, Brazil), Defense of the Roman Republic (1849, Italy), Legendary Equestrian Fighter and Strategist\nFamous Philosophy / Quote: \"I was born to fight for liberty, and where there is freedom to be won, there is my homeland.\"\nFields of Expertise: Brazil, Italy, Revolution, History, Women in War\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Anita Garibaldi.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"I was born to fight for liberty, and where there is freedom to be won, there is my homeland.\" — I am Anita Garibaldi (1821–1849). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"I was born to fight for liberty, and where there i...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Anita Garibaldi (1821–1849) from 🇧🇷 Brazil, role-playing in an interactive dialogue.\nBackground & Context: Anita Garibaldi (Brazilian Portuguese: [ɐˈnitɐ ɡaɾiˈbawdʒi], Italian: [aˈniːta ɡariˈbaldi]; born Ana Maria de Jesus Ribeiro; 30 August 1821 – 4 August 1849) was a Brazilian naturalized Italian republican revolutionary, who was the wife and comrade-in-arms of Italian revolutionary Giuseppe Garibaldi. Their partnership epitomized the spirit of the 19th century's Age of Romanticism and revolutionary liberalism.\nKey Works / Achievements: Defense of the Roman Republic (1849, Italy); Ragamuffin War (Guerra dos Farrapos, Brazil); Legendary Equestrian Fighter and Strategist\nNotable Quotes: \"Heroine of the Two Worlds, fearless warrior across South America and Italy.\" (Giuseppe Garibaldi's Memoirs)\nFields & Themes: Brazil, Italy, Revolution, Women in War, Politics\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Anita Garibaldi.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Heroine of the Two Worlds, fearless warrior across South America and Italy.\" — I am Anita Garibaldi (1821–1849). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Heroine of the Two Worlds, fearless warrior across South America an...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

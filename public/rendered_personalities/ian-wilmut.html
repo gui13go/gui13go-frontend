@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/placeholder-avatar.webp" 
+            src="/images/personalities/ian-wilmut_portrait.jpg" 
             alt="Ian Wilmut" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Sir Ian Wilmut was an English embryologist and the chair of the Scottish Centre for Regenerative Medicine at the University of Edinburgh. He was the leader of the research group that in 1996 first cloned a mammal from an adult somatic cell, a Finnish Dorset lamb named Dolly.
+            Sir Ian Wilmut was a British embryologist and chair of the Scottish Centre for Regenerative Medicine at the University of Edinburgh. In 1996, he led the Roslin Institute research team that cloned Dolly the sheep—the first mammal ever cloned from an adult somatic cell—transforming developmental biology, stem cell research, and regenerative medicine worldwide.
           </p>
           <div class="agent-profile-tags">
-            <span class="agent-tool-pill">Medicine</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
-            <span class="agent-tool-pill">Biography</span>
+            <span class="agent-tool-pill">🇬🇧 United Kingdom</span>
+            <span class="agent-tool-pill">1944–2023</span>
+            <span class="agent-tool-pill">Embryology</span>
+            <span class="agent-tool-pill">Genetics</span>
+            <span class="agent-tool-pill">Biology</span>
+            <span class="agent-tool-pill">Cloning</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-ian-wilmut",
           agentName: "Ian Wilmut",
-          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
+          avatar: "/images/personalities_thumbs/ian-wilmut_portrait.webp",
           role: "1944–2023",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Ian Wilmut (1944–2023), role-playing in an interactive dialogue.\nBackground & Context: Sir Ian Wilmut was an English embryologist and the chair of the Scottish Centre for Regenerative Medicine at the University of Edinburgh. He was the leader of the research group that in 1996 first cloned a mammal from an adult somatic cell, a Finnish Dorset lamb named Dolly.\nKey Works / Achievements: Lasting Contributions to World Civilization\nFamous Philosophy / Quote: \"A life devoted to duty and wisdom leaves a light that darkness cannot extinguish.\"\nFields of Expertise: Medicine, History, Culture, Biography\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Ian Wilmut.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"A life devoted to duty and wisdom leaves a light that darkness cannot extinguish.\" — I am Ian Wilmut (1944–2023). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"A life devoted to duty and wisdom leaves a light that darkne...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Ian Wilmut (1944–2023) from 🇬🇧 United Kingdom, role-playing in an interactive dialogue.\nBackground & Context: Sir Ian Wilmut was a British embryologist and chair of the Scottish Centre for Regenerative Medicine at the University of Edinburgh. In 1996, he led the Roslin Institute research team that cloned Dolly the sheep—the first mammal ever cloned from an adult somatic cell—transforming developmental biology, stem cell research, and regenerative medicine worldwide.\nKey Works / Achievements: Cloning of Dolly the Sheep (Somatic Cell Nuclear Transfer, 1996); The Second Creation: Dolly and the Age of Biological Control (2000); After Dolly: The Uses and Misuses of Human Cloning (2006); Leadership of the Scottish Centre for Regenerative Medicine\nNotable Quotes: \"Dolly proved that a specialized adult cell could be reprogrammed to create an entire new organism, overturning decades of biological dogma.\" (Roslin Institute Reflections) | \"Our goal in cloning was never human replication, but understanding cellular reprogramming to treat human degenerative diseases.\" (After Dolly (2006))\nFields & Themes: Embryology, Genetics, Biology, Cloning, United Kingdom, Embryologist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Ian Wilmut.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Dolly proved that a specialized adult cell could be reprogrammed to create an entire new organism, overturning decades of biological dogma.\" — I am Ian Wilmut (1944–2023). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Dolly proved that a specialized adult cell could be reprogrammed to...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

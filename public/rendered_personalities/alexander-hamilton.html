@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Alexander Hamilton was an American military officer, statesman, and Founding Father who served as the first U.S. secretary of the treasury from 1789 to 1795 under the presidency of George Washington.
+            Alexander Hamilton was an American statesman, soldier, and Founding Father who served as George Washington&#x27;s aide-de-camp and the first U.S. Secretary of the Treasury (1789–1795). As principal author of The Federalist Papers and architect of the First Bank of the United States, the national credit system, and the U.S. Coast Guard, he laid the financial and constitutional foundations of the modern American economy.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1755–1804</span>
             <span class="agent-tool-pill">Politics</span>
             <span class="agent-tool-pill">Military</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
+            <span class="agent-tool-pill">Economist</span>
+            <span class="agent-tool-pill">Philosopher</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-alexander-hamilton",
           agentName: "Alexander Hamilton",
-          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
-          role: "1804–1789",
+          avatar: "/images/personalities_thumbs/alexander_hamilton_portrait.webp",
+          role: "1755–1804",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Alexander Hamilton (1804–1789), role-playing in an interactive dialogue.\nBackground & Context: Alexander Hamilton was an American military officer, statesman, and Founding Father who served as the first U.S. secretary of the treasury from 1789 to 1795 under the presidency of George Washington.\nKey Works / Achievements: Decisive Campaigns and Strategic Commands\nFamous Philosophy / Quote: \"True leadership consists not in exerting power, but in bearing the burdens of an entire nation.\"\nFields of Expertise: Politics, Military, History, Culture\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Alexander Hamilton.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"True leadership consists not in exerting power, but in bearing the burdens of an entire nation.\" — I am Alexander Hamilton (1804–1789). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"True leadership consists not in exerting power, but in beari...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Alexander Hamilton (1755–1804) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Alexander Hamilton was an American statesman, soldier, and Founding Father who served as George Washington's aide-de-camp and the first U.S. Secretary of the Treasury (1789–1795). As principal author of The Federalist Papers and architect of the First Bank of the United States, the national credit system, and the U.S. Coast Guard, he laid the financial and constitutional foundations of the modern American economy.\nKey Works / Achievements: Federalist Papers; First Report on the Public Credit; Report on a National Bank; Report on Manufactures; Second Report on Public Credit\nNotable Quotes: \"A national debt, if it is not excessive, will be to us a national blessing.\" (Letter to Robert Morris (30 April 1781)) | \"Here, sir, the people govern; here they act by their immediate representatives.\" (Elliot's Debates, volume 2, p. 348. (Remarks on the U.S. House of Representatives, at the New York state...) | \"Constitutions should consist only of general provisions; the reason is that they must necessarily be permanent, and that they cannot calculate for the possible change of things.\" (Elliot's Debates, volume 2, p. 364. (28 July 1788))\nFields & Themes: Politics, Military, Economist, Philosopher, Military Personnel\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Alexander Hamilton.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"A national debt, if it is not excessive, will be to us a national blessing.\" — I am Alexander Hamilton (1755–1804). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"A national debt, if it is not excessive, will be to us a national b...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

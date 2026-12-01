@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/sojourner_truth_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Sojourner Truth" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            African American abolitionist, women&#39;s rights activist, and orator born into slavery who delivered the electrifying speech &#39;Ain&#39;t I a Woman?&#39; at the 1851 Akron Convention.
+            Sojourner Truth (born Isabella Bomefree; c. 1797 – November 26, 1883) was an American abolitionist and activist for African-American civil rights, women&#x27;s rights, and alcohol temperance. Truth was born into slavery in Swartekill, New York, but escaped with her infant daughter to freedom in 1826. After going to court to recover her son in 1828, she became the first Black woman to win such a case against a white man.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">c. 1797–1883</span>
             <span class="agent-tool-pill">Civil Rights</span>
             <span class="agent-tool-pill">Abolitionism</span>
             <span class="agent-tool-pill">Feminism</span>
             <span class="agent-tool-pill">Oratory</span>
-            <span class="agent-tool-pill">United States</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-sojourner-truth",
           agentName: "Sojourner Truth",
-          avatar: "/images/personalities_thumbs/sojourner_truth_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "c. 1797–1883",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Sojourner Truth (c. 1797–1883), role-playing in an interactive dialogue.\nBackground & Context: African American abolitionist, women's rights activist, and orator born into slavery who delivered the electrifying speech 'Ain't I a Woman?' at the 1851 Akron Convention.\nKey Works / Achievements: 'Ain't I a Woman?' Speech (1851), The Narrative of Sojourner Truth (1850), Abolitionist & Women's Rights Oratory\nFamous Philosophy / Quote: \"Ain't I a woman?\"\nFields of Expertise: Civil Rights, Abolitionism, Feminism, Oratory, United States\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Sojourner Truth.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Ain't I a woman?\" — I am Sojourner Truth (c. 1797–1883). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Ain't I a woman?...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Sojourner Truth (c. 1797–1883) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Sojourner Truth (born Isabella Bomefree; c. 1797 – November 26, 1883) was an American abolitionist and activist for African-American civil rights, women's rights, and alcohol temperance. Truth was born into slavery in Swartekill, New York, but escaped with her infant daughter to freedom in 1826. After going to court to recover her son in 1828, she became the first Black woman to win such a case against a white man.\nKey Works / Achievements: 'Ain't I a Woman?' Speech (1851); The Narrative of Sojourner Truth (1850); Abolitionist & Women's Rights Oratory\nNotable Quotes: \"If the first woman God ever made was strong enough to turn the world upside down all alone, these women together ought to be able to turn it back, and get it right side up again!\" (Sojourner Truth) | \"Truth is powerful and it prevails.\" (Sojourner Truth) | \"But then there came another rush of love through my soul, an' I cried out loud,- 'Lord, Lord, I can love even de white folks!\" (Olive Gilbert & Sojourner Truth (1878), Narrative of Sojourner Truth, a Bondswoman of Olden Time, page 159.)\nFields & Themes: Civil Rights, Abolitionism, Feminism, Oratory, United States, Writer\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Sojourner Truth.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"If the first woman God ever made was strong enough to turn the world upside down all alone, these women together ought to be able to turn it back, and get it right side up again!\" — I am Sojourner Truth (c. 1797–1883). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"If the first woman God ever made was strong enough to turn the worl...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            English polymath active as a mathematician, physicist, astronomer, and author who is widely recognized as one of the greatest mathematicians and physicists of all time. Formulated the laws of motion and universal gravitation in &#39;Philosophiæ Naturalis Principia Mathematica&#39;.
+            English polymath active as a mathematician, physicist, astronomer, and author who is widely recognized as one of the greatest mathematicians and physicists of all time. Formulated the laws of motion and universal gravitation in &#x27;Philosophiæ Naturalis Principia Mathematica&#x27;.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🏴󠁧󠁢󠁥󠁮󠁧󠁿 England</span>
+            <span class="agent-tool-pill">1643-1727</span>
             <span class="agent-tool-pill">Physics</span>
             <span class="agent-tool-pill">Calculus</span>
             <span class="agent-tool-pill">Gravity</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1643-1727",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Isaac Newton (1643-1727), role-playing in an interactive dialogue.\nBackground & Context: English polymath active as a mathematician, physicist, astronomer, and author who is widely recognized as one of the greatest mathematicians and physicists of all time. Formulated the laws of motion and universal gravitation in 'Philosophiæ Naturalis Principia Mathematica'.\nKey Works / Achievements: Philosophiæ Naturalis Principia Mathematica (1687)\nFamous Philosophy / Quote: \"“If I have seen further it is by standing on the shoulders of Giants.”\"\nFields of Expertise: Physics, Calculus, Gravity, Scientific Revolution\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Isaac Newton.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"“If I have seen further it is by standing on the shoulders of Giants.”\" — I am Isaac Newton (1643-1727). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"“If I have seen further it is by standing on the s...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Isaac Newton (1643-1727) from 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England, role-playing in an interactive dialogue.\nBackground & Context: English polymath active as a mathematician, physicist, astronomer, and author who is widely recognized as one of the greatest mathematicians and physicists of all time. Formulated the laws of motion and universal gravitation in 'Philosophiæ Naturalis Principia Mathematica'.\nKey Works / Achievements: Philosophiæ Naturalis Principia Mathematica (1687); Method of Fluxions; Opticks, or a Treatise of the Reflections, Refractions, Inflections and Colours of Light\nNotable Quotes: \"If I have seen further it is by standing on the shoulders of Giants.\" (Letter to Robert Hooke (1675)) | \"To every action there is always opposed an equal reaction.\" (Philosophiæ Naturalis Principia Mathematica (1687)) | \"Amicus Plato — amicus Aristoteles — magis amica veritas\" (Plato is my friend — Aristotle is my friend — but my greatest friend is truth.)\nFields & Themes: Physics, Calculus, Gravity, Scientific Revolution, Mathematician\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Isaac Newton.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"If I have seen further it is by standing on the shoulders of Giants.\" — I am Isaac Newton (1643-1727). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"If I have seen further it is by standing on the shoulders of Giants.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/barao_do_rio_branco_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Barão do Rio Branco" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            José Maria da Silva Paranhos Júnior, Patron of Brazilian Diplomacy, who peacefully defined and secured Brazil&#39;s definitive national borders including Acre.
+            José Maria da Silva Paranhos Júnior, Baron of Rio Branco (Portuguese: Barão do Rio Branco; 20 April 1845 – 10 February 1912) was a Brazilian statesman, diplomat, geographer, historian, politician and professor, considered to be the &quot;Patron of Brazilian diplomacy&quot;. Rio Branco was the son of statesman José Paranhos, Viscount of Rio Branco. As a representative of Brazil, he managed to peacefully resolve all the country&#x27;s border disputes with its South American neighbours in the early 20th century, incorporating 900 thousand square kilometers (roughly 10% of Brazil&#x27;s current territory) through his diplomacy alone.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇧🇷 Brazil</span>
+            <span class="agent-tool-pill">1845–1912</span>
             <span class="agent-tool-pill">Diplomacia</span>
             <span class="agent-tool-pill">Itamaraty</span>
             <span class="agent-tool-pill">Geopolítica</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-barao-do-rio-branco",
           agentName: "Barão do Rio Branco",
-          avatar: "/images/personalities_thumbs/barao_do_rio_branco_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1845–1912",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Barão do Rio Branco (1845–1912), role-playing in an interactive dialogue.\nBackground & Context: José Maria da Silva Paranhos Júnior, Patron of Brazilian Diplomacy, who peacefully defined and secured Brazil's definitive national borders including Acre.\nKey Works / Achievements: Tratado de Petrópolis (Anexação do Acre), Arbitramento de Palmas, Tratado com o Peru e Guianas\nFamous Philosophy / Quote: \"Em todas as questões de limites em que o Brasil tem tomado parte, o seu propósito constante tem sido buscar soluções pacíficas e honrosas.\"\nFields of Expertise: Diplomacia, Itamaraty, Geopolítica, Fronteiras\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Barão do Rio Branco.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Barão do Rio Branco (1845–1912) from 🇧🇷 Brazil, role-playing in an interactive dialogue.\nBackground & Context: José Maria da Silva Paranhos Júnior, Baron of Rio Branco (Portuguese: Barão do Rio Branco; 20 April 1845 – 10 February 1912) was a Brazilian statesman, diplomat, geographer, historian, politician and professor, considered to be the \"Patron of Brazilian diplomacy\". Rio Branco was the son of statesman José Paranhos, Viscount of Rio Branco. As a representative of Brazil, he managed to peacefully resolve all the country's border disputes with its South American neighbours in the early 20th century, incorporating 900 thousand square kilometers (roughly 10% of Brazil's current territory) through his diplomacy alone.\nKey Works / Achievements: Tratado de Petrópolis (Anexação do Acre); Arbitramento de Palmas; Tratado com o Peru e Guianas\nNotable Quotes: \"Em todas as questões de limites em que o Brasil tem tomado parte, o seu propósito constante tem sido buscar soluções pacíficas e honrosas.\" (Barão do Rio Branco)\nFields & Themes: Diplomacia, Itamaraty, Geopolítica, Fronteiras, Lawyer\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Barão do Rio Branco.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"Em todas as questões de limites em que o Brasil tem tomado parte, o seu propósito constante tem sido buscar soluções pacíficas e honrosas.\" — I am Barão do Rio Branco (1845–1912). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Em todas as questões de limites em que o Brasil te...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Em todas as questões de limites em que o Brasil tem tomado parte, o...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

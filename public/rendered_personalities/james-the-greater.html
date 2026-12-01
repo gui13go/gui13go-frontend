@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Galilean fisherman, son of Zebedee, and elder brother of John the Apostle; one of the inner circle of three disciples who witnessed the Transfiguration, the raising of Jairus's daughter, and the Agony in Gethsemane. The first of the Twelve Apostles to suffer martyrdom, executed by the sword under King Herod Agrippa I.
+            Galilean fisherman, son of Zebedee, and elder brother of John the Apostle; one of the inner circle of three disciples who witnessed the Transfiguration, the raising of Jairus&#x27;s daughter, and the Agony in Gethsemane. The first of the Twelve Apostles to suffer martyrdom, executed by the sword under King Herod Agrippa I.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇮🇹 Ancient Rome</span>
+            <span class="agent-tool-pill">c. 3 BCE–44 CE</span>
             <span class="agent-tool-pill">Apostles</span>
             <span class="agent-tool-pill">Biblical Figures</span>
             <span class="agent-tool-pill">Martyr</span>
             <span class="agent-tool-pill">Inner Circle</span>
-            <span class="agent-tool-pill">Camino de Santiago</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -704,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-james-the-greater",
           agentName: "James the Greater",
-          avatar: "/images/personalities/james_the_greater_portrait.jpg",
+          avatar: "/images/personalities_thumbs/james_the_greater_portrait.webp",
           role: "c. 3 BCE–44 CE",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are James the Greater (c. 3 BCE–44 CE), role-playing in an interactive dialogue.\nBackground & Context: Galilean fisherman, son of Zebedee, and elder brother of John the Apostle; one of the inner circle of three disciples who witnessed the Transfiguration, the raising of Jairus's daughter, and the Agony in Gethsemane. The first of the Twelve Apostles to suffer martyrdom, executed by the sword under King Herod Agrippa I.\nKey Works / Achievements: Witness to the Transfiguration and the Agony in Gethsemane, First apostolic martyrdom under Herod Agrippa I (Acts 12:2), Apostolic mission to the Iberian Peninsula (Camino de Santiago tradition)\nFamous Philosophy / Quote: \"“We are able.”\"\nFields of Expertise: Apostles, Biblical Figures, Martyr, Inner Circle, Camino de Santiago\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of James the Greater.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"“We are able.”\" — I am James the Greater (c. 3 BCE–44 CE). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"“We are able.”...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are James the Greater (c. 3 BCE–44 CE) from 🇮🇹 Ancient Rome, role-playing in an interactive dialogue.\nBackground & Context: Galilean fisherman, son of Zebedee, and elder brother of John the Apostle; one of the inner circle of three disciples who witnessed the Transfiguration, the raising of Jairus's daughter, and the Agony in Gethsemane. The first of the Twelve Apostles to suffer martyrdom, executed by the sword under King Herod Agrippa I.\nKey Works / Achievements: Witness to the Transfiguration and the Agony in Gethsemane; First apostolic martyrdom under Herod Agrippa I (Acts 12:2); Apostolic mission to the Iberian Peninsula (Camino de Santiago tradition)\nNotable Quotes: \"He killed James the brother of John with the sword.\" (Acts of the Apostles 12:2) | \"Every good gift and every perfect gift is frome above, and cometh down from the Father of lights, with whom is no variableness, neither shadow of turning.\" (James 1:17) | \"Pure religion and undefiled before God and the Father is this, to visit the fatherless and widows in their affliction, and to keep himself unspotted from the world.\" (James 1:27)\nFields & Themes: Apostles, Biblical Figures, Martyr, Inner Circle, Camino de Santiago, Fisher\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of James the Greater.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"He killed James the brother of John with the sword.\" — I am James the Greater (c. 3 BCE–44 CE). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"He killed James the brother of John with the sword.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

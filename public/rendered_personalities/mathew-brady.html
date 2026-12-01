@@ -615,13 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Mathew B. Brady was an American photographer. Known as one of the earliest and most famous photographers in American history, he is best known for his scenes of the American Civil War.
+            Mathew B. Brady was an American photographer widely regarded as the father of photojournalism. Having learned the daguerreotype technique from Samuel Morse before opening his New York studio in 1844, he captured iconic portraits of national leaders including Abraham Lincoln, John Quincy Adams, and Ulysses S. Grant. During the American Civil War, Brady financed and directed a team of field photographers whose stark images brought the realities of modern warfare to the public for the first time.
           </p>
           <div class="agent-profile-tags">
-            <span class="agent-tool-pill">History</span>
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1822–1896</span>
             <span class="agent-tool-pill">Military</span>
-            <span class="agent-tool-pill">Culture</span>
-            <span class="agent-tool-pill">Biography</span>
+            <span class="agent-tool-pill">Photographer</span>
+            <span class="agent-tool-pill">War Photographer</span>
+            <span class="agent-tool-pill">Photojournalist</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1822–1896",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Mathew Brady (1822–1896), role-playing in an interactive dialogue.\nBackground & Context: Mathew B. Brady was an American photographer. Known as one of the earliest and most famous photographers in American history, he is best known for his scenes of the American Civil War.\nKey Works / Achievements: Decisive Campaigns and Strategic Commands\nFamous Philosophy / Quote: \"True leadership consists not in exerting power, but in bearing the burdens of an entire nation.\"\nFields of Expertise: History, Military, Culture, Biography\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Mathew Brady.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"True leadership consists not in exerting power, but in bearing the burdens of an entire nation.\" — I am Mathew Brady (1822–1896). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"True leadership consists not in exerting power, but in beari...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Mathew Brady (1822–1896) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Mathew B. Brady was an American photographer widely regarded as the father of photojournalism. Having learned the daguerreotype technique from Samuel Morse before opening his New York studio in 1844, he captured iconic portraits of national leaders including Abraham Lincoln, John Quincy Adams, and Ulysses S. Grant. During the American Civil War, Brady financed and directed a team of field photographers whose stark images brought the realities of modern warfare to the public for the first time.\nKey Works / Achievements: Photographic documentation of the American Civil War (1861–1865); Cooper Union portrait of Abraham Lincoln (1860); The Gallery of Illustrious Americans (1850)\nFields & Themes: Military, Photographer, War Photographer, Photojournalist, Journalist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Mathew Brady.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. I am Mathew Brady (1822–1896). What questions about my life, work, or historical perspective bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Tell me about Photographic documentation of the American Civil War (1861–1865).", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

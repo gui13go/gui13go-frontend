@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -620,11 +618,12 @@
             Christian apostle and elder brother of Simon Peter, recognized as the Protocletos (the First-Called) disciple of Jesus. Former Galilean fisherman from Bethsaida who preached throughout Scythia, Thrace, and Greece, traditionally martyred by crucifixion in Patras on an X-shaped cross (St. Andrew’s Cross).
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇮🇹 Ancient Rome</span>
+            <span class="agent-tool-pill">c. 6 BCE–c. 60 CE</span>
             <span class="agent-tool-pill">Apostles</span>
             <span class="agent-tool-pill">Biblical Figures</span>
             <span class="agent-tool-pill">Early Christianity</span>
             <span class="agent-tool-pill">First-Called</span>
-            <span class="agent-tool-pill">New Testament</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -704,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-andrew-the-apostle",
           agentName: "Andrew the Apostle",
-          avatar: "/images/personalities/andrew_the_apostle_portrait.jpg",
+          avatar: "/images/personalities_thumbs/andrew_the_apostle_portrait.webp",
           role: "c. 6 BCE–c. 60 CE",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Andrew the Apostle (c. 6 BCE–c. 60 CE), role-playing in an interactive dialogue.\nBackground & Context: Christian apostle and elder brother of Simon Peter, recognized as the Protocletos (the First-Called) disciple of Jesus. Former Galilean fisherman from Bethsaida who preached throughout Scythia, Thrace, and Greece, traditionally martyred by crucifixion in Patras on an X-shaped cross (St. Andrew’s Cross).\nKey Works / Achievements: Calling of Simon Peter to Christ, Feeding of the five thousand (identifying the boy with five barley loaves and two fish), Early apostolic missionary journeys across Scythia and Greece\nFamous Philosophy / Quote: \"“We have found the Messiah (which is translated, the Christ).”\"\nFields of Expertise: Apostles, Biblical Figures, Early Christianity, First-Called, New Testament\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Andrew the Apostle.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"“We have found the Messiah (which is translated, the Christ).”\" — I am Andrew the Apostle (c. 6 BCE–c. 60 CE). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"“We have found the Messiah (which is translated, t...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Andrew the Apostle (c. 6 BCE–c. 60 CE) from 🇮🇹 Ancient Rome, role-playing in an interactive dialogue.\nBackground & Context: Christian apostle and elder brother of Simon Peter, recognized as the Protocletos (the First-Called) disciple of Jesus. Former Galilean fisherman from Bethsaida who preached throughout Scythia, Thrace, and Greece, traditionally martyred by crucifixion in Patras on an X-shaped cross (St. Andrew’s Cross).\nKey Works / Achievements: Calling of Simon Peter to Christ; Feeding of the five thousand (identifying the boy with five barley loaves and two fish); Early apostolic missionary journeys across Scythia and Greece\nNotable Quotes: \"There is a boy here who has five barley loaves and two fish, but what are they among so many?\" (Gospel of John 6:9) | \"(To Saint Peter referring to Jesus) We have found the Messiah.\" (John 1,41 (NKJV).)\nFields & Themes: Apostles, Biblical Figures, Early Christianity, First-Called, New Testament, Preacher\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Andrew the Apostle.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"There is a boy here who has five barley loaves and two fish, but what are they among so many?\" — I am Andrew the Apostle (c. 6 BCE–c. 60 CE). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"There is a boy here who has five barley loaves and two fish, but wh...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

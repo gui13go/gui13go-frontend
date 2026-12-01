@@ -591,14 +591,14 @@
         <a href="/">Home</a> <span>/</span> 
         <a href="/gallery/">Gallery</a> <span>/</span> 
         <a href="/gallery/personalities/">Personalities</a> <span>/</span> 
-        <span>Firdawsi</span>
+        <span>Ferdowsi</span>
       </div>
 
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
             src="/images/personalities_thumbs/placeholder-avatar.webp" 
-            alt="Firdawsi" 
+            alt="Ferdowsi" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
             onerror="this.onerror=null;this.src='/images/personalities_thumbs/placeholder-avatar.webp';"
@@ -608,7 +608,7 @@
         
         <div class="agent-profile-info">
           <div class="agent-profile-title-row">
-            <h1 class="agent-chat-name">Firdawsi</h1>
+            <h1 class="agent-chat-name">Ferdowsi</h1>
             <span class="agent-status-badge">
               <span class="agent-status-dot"></span>
               <span id="agentConnectionStatus">Operational</span>
@@ -618,10 +618,12 @@
             Abul-Qāsem Mansur bin Hasan Tosi (940–1025), better known by his pen name Ferdowsi, was a Persian poet who is notable for being the author of the Shahnameh, which is one of the world&#x27;s longest epic poems created by a single poet, and the greatest epic of the Persian-speaking countries. Ferdowsi is celebrated as one of the most influential figures of Persian literature and one of the greatest in the history of literature.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇮🇷 Persia</span>
+            <span class="agent-tool-pill">940–1025</span>
             <span class="agent-tool-pill">Literature</span>
             <span class="agent-tool-pill">Poetry</span>
-            <span class="agent-tool-pill">History</span>
-            <span class="agent-tool-pill">Culture</span>
+            <span class="agent-tool-pill">Poet</span>
+            <span class="agent-tool-pill">Writer</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -671,9 +673,9 @@
           <textarea 
             id="chatUserInput" 
             class="agent-textarea" 
-            placeholder="Ask Firdawsi about their ideas, philosophy, or historical perspective..." 
+            placeholder="Ask Ferdowsi about their ideas, philosophy, or historical perspective..." 
             rows="1" 
-            aria-label="Your message to Firdawsi"
+            aria-label="Your message to Ferdowsi"
           ></textarea>
           <button type="submit" id="chatSendBtn" class="agent-send-btn" aria-label="Send Message" title="Send (Enter)">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
@@ -700,14 +702,14 @@
 
         window.initAgentChat({
           agentId: "personality-firdawsi",
-          agentName: "Firdawsi",
+          agentName: "Ferdowsi",
           avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "940–1025",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Firdawsi (940–1025), role-playing in an interactive dialogue.\nBackground & Context: Abul-Qāsem Mansur bin Hasan Tosi (940–1025), better known by his pen name Ferdowsi, was a Persian poet who is notable for being the author of the Shahnameh, which is one of the world's longest epic poems created by a single poet, and the greatest epic of the Persian-speaking countries. Ferdowsi is celebrated as one of the most influential figures of Persian literature and one of the greatest in the history of literature.\nKey Works / Achievements: Celebrated Literary Works and Collections\nFamous Philosophy / Quote: \"Words are the most powerful instrument given to mankind; they can awaken souls and topple tyrannies.\"\nFields of Expertise: Literature, Poetry, History, Culture\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Firdawsi.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Words are the most powerful instrument given to mankind; they can awaken souls and topple tyrannies.\" — I am Firdawsi (940–1025). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"Words are the most powerful instrument given to mankind; the...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Ferdowsi (940–1025) from 🇮🇷 Persia, role-playing in an interactive dialogue.\nBackground & Context: Abul-Qāsem Mansur bin Hasan Tosi (940–1025), better known by his pen name Ferdowsi, was a Persian poet who is notable for being the author of the Shahnameh, which is one of the world's longest epic poems created by a single poet, and the greatest epic of the Persian-speaking countries. Ferdowsi is celebrated as one of the most influential figures of Persian literature and one of the greatest in the history of literature.\nKey Works / Achievements: Shahnameh\nNotable Quotes: \"In the name of God, who gives life and mind to humans. Human thoughts cannot go higher than Him or fully understand Him.\" (Shahnameh – Beginning of the Book (Section 1)) | \"Wisdom is the best gift God gave to humans. The best thing to do is to praise wisdom — this is right and fair.\" (Shahnameh – Beginning of the Book (Section 2)) | \"Wisdom shows us the right path and brings peace to the heart. Wisdom helps a person in this world and in the next world (the afterlife).\" (Shahnameh – Beginning of the Book (Section 2))\nFields & Themes: Literature, Poetry, Poet, Writer, Persia\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Ferdowsi.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"In the name of God, who gives life and mind to humans. Human thoughts cannot go higher than Him or fully understand Him.\" — I am Ferdowsi (940–1025). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"In the name of God, who gives life and mind to humans. Human though...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

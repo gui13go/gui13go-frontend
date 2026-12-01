@@ -4,9 +4,10 @@ npm run dev
 
 
 Timelines:
-China history: ancient, tier cities, presidents, wars, ...
-Brazilian History: Discovery, presidents, revolutions
 
+
+
+Zip bomb
 
 Nobel prizes;
 Math problems fixed and not fixed
@@ -27,8 +28,8 @@ Precise anchoring: negotiation psycology
 Robert Greene - The 46 of Power - Law 46: Never Appear Too Perfect
 Robert Greene’s book The 48 Laws of Power
 
+# Personalities
 Replace the image for "[NAME]" personality.
-
 A distinguished environmental artistic portrait of [NAME] in an expressive semi-realistic oil painting style, 1:1 square aspect ratio. Upper-body to medium environmental composition capturing their essence, persona, and era with a distinctive pose and characteristic elements. Set in a moody, atmospheric scenery with visible painterly brushstrokes, subtle textural canvas grit, rich chiaroscuro lighting, and artistic interpretation that balances likeness with painterly flair.
 
 
@@ -47,6 +48,7 @@ China x Japan
 
 
 Personalities:
+Archduke Franz Ferdinand
 (All previously listed personalities have been added to the Personalities gallery and database)
 
 

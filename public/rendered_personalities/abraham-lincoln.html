@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            The 16th president of the United States, who preserved the Union during the American Civil War, abolished slavery through the Emancipation Proclamation, and bolstered the federal government.
+            Abraham Lincoln (February 12, 1809 – April 15, 1865) was the 16th president of the United States, from 1861 until his assassination in 1865. He led the United States through the American Civil War, defeating the Confederacy and playing a major role in the abolition of slavery. Born in a one-room log cabin in Kentucky, Lincoln was raised on the frontier. He was self-educated and became a lawyer, Illinois state legislator, and U.S. representative. Angered by the Kansas–Nebraska Act of 1854, which opened the territories to slavery, he became a leader of the new Republican Party.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1809-1865</span>
             <span class="agent-tool-pill">Civil War</span>
             <span class="agent-tool-pill">Emancipation</span>
             <span class="agent-tool-pill">Presidency</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1809-1865",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Abraham Lincoln (1809-1865), role-playing in an interactive dialogue.\nBackground & Context: The 16th president of the United States, who preserved the Union during the American Civil War, abolished slavery through the Emancipation Proclamation, and bolstered the federal government.\nKey Works / Achievements: Gettysburg Address (1863), Emancipation Proclamation (1863), Second Inaugural Address (1865)\nFamous Philosophy / Quote: \"“Government of the people, by the people, for the people, shall not perish from the earth.”\"\nFields of Expertise: Civil War, Emancipation, Presidency, Union\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Abraham Lincoln.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"“Government of the people, by the people, for the people, shall not perish from the earth.”\" — I am Abraham Lincoln (1809-1865). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"“Government of the people, by the people, for the ...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Abraham Lincoln (1809-1865) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Abraham Lincoln (February 12, 1809 – April 15, 1865) was the 16th president of the United States, from 1861 until his assassination in 1865. He led the United States through the American Civil War, defeating the Confederacy and playing a major role in the abolition of slavery. Born in a one-room log cabin in Kentucky, Lincoln was raised on the frontier. He was self-educated and became a lawyer, Illinois state legislator, and U.S. representative. Angered by the Kansas–Nebraska Act of 1854, which opened the territories to slavery, he became a leader of the new Republican Party.\nKey Works / Achievements: Gettysburg Address (1863); Emancipation Proclamation (1863); Second Inaugural Address (1865)\nNotable Quotes: \"Government of the people, by the people, for the people, shall not perish from the earth.\" (Gettysburg Address (1863)) | \"Abraham Lincoln his hand and pen he will be good but God knows When\" (Manuscript poem, as a teenager (ca. 1824–1826), in \"Lincoln as Poet\" at Library of Congress : Presidents...) | \"Abraham Lincoln is my name And with my pen I wrote the same I wrote in both hast and speed and left it here for fools to read\" (Manuscript poem, as a teenager (ca. 1824–1826), in \"Lincoln as Poet\" at Library of Congress : Presidents...)\nFields & Themes: Civil War, Emancipation, Presidency, Union, Politics\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Abraham Lincoln.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Government of the people, by the people, for the people, shall not perish from the earth.\" — I am Abraham Lincoln (1809-1865). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Government of the people, by the people, for the people, shall not...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

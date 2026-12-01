@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/teresa_of_ávila_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Teresa of Ávila" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Spanish mystic, Carmelite nun, and Doctor of the Church who led the Discalced Carmelite reform and penned profound spiritual classics on contemplative prayer.
+            Teresa of Ávila (born Teresa Sánchez de Cepeda Dávila y Ahumada; 28 March 1515 – 4 or 15 October 1582), religious name Teresa of Jesus, was a Carmelite nun, prominent Spanish mystic and spiritual reformer. Active during the Counter-Reformation, Teresa became the central figure of a movement of spiritual and monastic renewal, reforming the Carmelite orders of both women and men. The movement was later joined by the younger Carmelite friar and mystic Saint John of the Cross, with whom she established the Discalced Carmelites. A formal papal decree adopting the split from the old order was issued in 1580.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇪🇸 Spain</span>
+            <span class="agent-tool-pill">1515–1582</span>
             <span class="agent-tool-pill">Mysticism</span>
             <span class="agent-tool-pill">Doctor of the Church</span>
             <span class="agent-tool-pill">Spain</span>
             <span class="agent-tool-pill">Carmelite</span>
-            <span class="agent-tool-pill">Spirituality</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-teresa-of-avila",
           agentName: "Teresa of Ávila",
-          avatar: "/images/personalities_thumbs/teresa_of_ávila_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1515–1582",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Teresa of Ávila (1515–1582), role-playing in an interactive dialogue.\nBackground & Context: Spanish mystic, Carmelite nun, and Doctor of the Church who led the Discalced Carmelite reform and penned profound spiritual classics on contemplative prayer.\nKey Works / Achievements: The Interior Castle (El Castillo Interior), The Way of Perfection (Camino de Perfección), The Life of Teresa of Jesus (Autobiography)\nFamous Philosophy / Quote: \"Let nothing disturb you, let nothing frighten you, all things are passing away: God never changes.\"\nFields of Expertise: Mysticism, Doctor of the Church, Spain, Carmelite, Spirituality\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Teresa of Ávila.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Let nothing disturb you, let nothing frighten you, all things are passing away: God never changes.\" — I am Teresa of Ávila (1515–1582). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Let nothing disturb you, let nothing frighten you,...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Teresa of Ávila (1515–1582) from 🇪🇸 Spain, role-playing in an interactive dialogue.\nBackground & Context: Teresa of Ávila (born Teresa Sánchez de Cepeda Dávila y Ahumada; 28 March 1515 – 4 or 15 October 1582), religious name Teresa of Jesus, was a Carmelite nun, prominent Spanish mystic and spiritual reformer. Active during the Counter-Reformation, Teresa became the central figure of a movement of spiritual and monastic renewal, reforming the Carmelite orders of both women and men. The movement was later joined by the younger Carmelite friar and mystic Saint John of the Cross, with whom she established the Discalced Carmelites. A formal papal decree adopting the split from the old order was issued in 1580.\nKey Works / Achievements: The Interior Castle (El Castillo Interior); The Way of Perfection (Camino de Perfección); The Life of Teresa of Jesus (Autobiography)\nNotable Quotes: \"Let nothing disturb you, let nothing frighten you, all things are passing away: God never changes. Patience obtains all things.\" (Teresa of Ávila) | \"Christ has no body now but yours, no hands, no feet on earth but yours.\" (St. Teresa of Ávila) | \"Let nothing disturb thee; Let nothing dismay thee: All things pass; God never changes. Patience attains All that it strives for. He who has God Finds he lacks nothing: God alone suffices.\" (Poem IX\", in Complete Works St. Teresa of Avila (1963) edited by E. Allison Peers, Vol. 3, p. 288)\nFields & Themes: Mysticism, Doctor of the Church, Spain, Carmelite, Spirituality, Politics\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Teresa of Ávila.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Let nothing disturb you, let nothing frighten you, all things are passing away: God never changes. Patience obtains all things.\" — I am Teresa of Ávila (1515–1582). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Let nothing disturb you, let nothing frighten you, all things are p...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

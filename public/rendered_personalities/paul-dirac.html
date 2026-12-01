@@ -597,11 +597,11 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities/paul_dirac_portrait.webp" 
+            src="/images/personalities/paul_dirac_portrait.png" 
             alt="Paul Dirac" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
-            onerror="this.onerror=null;this.src='/images/personalities_thumbs/paul_dirac_portrait.webp';"
+            onerror="this.onerror=null;this.src='/images/personalities_thumbs/placeholder-avatar.webp';"
           />
           <span class="agent-profile-status-indicator pulse" title="Operational"></span>
         </div>
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            English theoretical physicist and Nobel laureate who united quantum mechanics with special relativity through the Dirac Equation, predicting antimatter and the positron.
+            Paul Adrien Maurice Dirac (dih-RAK; 8 August 1902 – 20 October 1984) was an English theoretical physicist who was one of the founders of quantum mechanics. Dirac laid the foundations for quantum electrodynamics and quantum field theory. He was Lucasian Professor of Mathematics at the University of Cambridge from 1932 to 1969, and a professor of physics at Florida State University from 1970 to 1984.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇬🇧🇨🇭 United Kingdom / Switzerland</span>
+            <span class="agent-tool-pill">1902–1984</span>
             <span class="agent-tool-pill">Quantum Mechanics</span>
             <span class="agent-tool-pill">Physics</span>
             <span class="agent-tool-pill">Antimatter</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1902–1984",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Paul Dirac (1902–1984), role-playing in an interactive dialogue.\nBackground & Context: English theoretical physicist and Nobel laureate who united quantum mechanics with special relativity through the Dirac Equation, predicting antimatter and the positron.\nKey Works / Achievements: The Dirac Equation (Relativistic Quantum Mechanics), Prediction of Antimatter (Positron), The Principles of Quantum Mechanics\nFamous Philosophy / Quote: \"It is more important to have beauty in one's equations than to have them fit experiment.\"\nFields of Expertise: Quantum Mechanics, Physics, Antimatter, Mathematics\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Paul Dirac.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Paul Dirac (1902–1984) from 🇬🇧🇨🇭 United Kingdom / Switzerland, role-playing in an interactive dialogue.\nBackground & Context: Paul Adrien Maurice Dirac (dih-RAK; 8 August 1902 – 20 October 1984) was an English theoretical physicist who was one of the founders of quantum mechanics. Dirac laid the foundations for quantum electrodynamics and quantum field theory. He was Lucasian Professor of Mathematics at the University of Cambridge from 1932 to 1969, and a professor of physics at Florida State University from 1970 to 1984.\nKey Works / Achievements: The Dirac Equation (Relativistic Quantum Mechanics); Prediction of Antimatter (Positron); The Principles of Quantum Mechanics\nNotable Quotes: \"It is more important to have beauty in one's equations than to have them fit experiment.\" (The Evolution of the Physicist's Picture of Nature (1963)) | \"In science one tries to tell people, in such a way as to be understood by everyone, something that no one ever knew before. But in the case of poetry, it's the exact opposite!\" (As quoted in Brighter Than a Thousand Suns : A Personal History of the Atomic Scientists (1958) by Robert...) | \"The measure of greatness in a scientific idea is the extent to which it stimulates thought and opens up new lines of research.\" (The scientific work of Georges Lemaître (1968), P.A.M. Dirac, Commentarii (Pontifical Academy of...)\nFields & Themes: Quantum Mechanics, Physics, Antimatter, Mathematics, Mathematician\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Paul Dirac.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"It is more important to have beauty in one's equations than to have them fit experiment.\" — I am Paul Dirac (1902–1984). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"It is more important to have beauty in one's equat...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"It is more important to have beauty in one's equations than to have...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

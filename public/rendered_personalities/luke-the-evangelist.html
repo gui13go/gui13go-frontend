@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -620,11 +618,12 @@
             Gentile Greek physician of Antioch, loyal traveling companion and physician to Saint Paul, and author of both the Gospel of Luke and the Acts of the Apostles (comprising over a quarter of the New Testament). His writings emphasize compassion, social outcasts, women, prayer, and historical precision.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇬🇷 Ancient Greece</span>
+            <span class="agent-tool-pill">c. 1–84 CE</span>
             <span class="agent-tool-pill">Evangelists</span>
             <span class="agent-tool-pill">Biblical Figures</span>
             <span class="agent-tool-pill">Physician</span>
             <span class="agent-tool-pill">Historian</span>
-            <span class="agent-tool-pill">Acts of the Apostles</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -704,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-luke-the-evangelist",
           agentName: "Luke the Evangelist",
-          avatar: "/images/personalities/luke_the_evangelist_portrait.jpg",
+          avatar: "/images/personalities_thumbs/luke_the_evangelist_portrait.webp",
           role: "c. 1–84 CE",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Luke the Evangelist (c. 1–84 CE), role-playing in an interactive dialogue.\nBackground & Context: Gentile Greek physician of Antioch, loyal traveling companion and physician to Saint Paul, and author of both the Gospel of Luke and the Acts of the Apostles (comprising over a quarter of the New Testament). His writings emphasize compassion, social outcasts, women, prayer, and historical precision.\nKey Works / Achievements: The Gospel According to Luke (The Good Samaritan, The Prodigal Son), The Acts of the Apostles (History of the Early Church), Medical and missionary companion to the Apostle Paul\nFamous Philosophy / Quote: \"“For the Son of Man came to seek and to save the lost.”\"\nFields of Expertise: Evangelists, Biblical Figures, Physician, Historian, Acts of the Apostles\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Luke the Evangelist.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"“For the Son of Man came to seek and to save the lost.”\" — I am Luke the Evangelist (c. 1–84 CE). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"“For the Son of Man came to seek and to save the l...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Luke the Evangelist (c. 1–84 CE) from 🇬🇷 Ancient Greece, role-playing in an interactive dialogue.\nBackground & Context: Gentile Greek physician of Antioch, loyal traveling companion and physician to Saint Paul, and author of both the Gospel of Luke and the Acts of the Apostles (comprising over a quarter of the New Testament). His writings emphasize compassion, social outcasts, women, prayer, and historical precision.\nKey Works / Achievements: The Gospel According to Luke (The Good Samaritan, The Prodigal Son); The Acts of the Apostles (History of the Early Church); Medical and missionary companion to the Apostle Paul\nNotable Quotes: \"It seemed good to me also, having followed all things closely for some time past, to write an orderly account for you, most excellent Theophilus.\" (Gospel of Luke 1:3) | \"What people value highly is detestable in God’s sight.\" (Gospel of Luke, 16:15 NIV) | \"You Pharisees clean the outside of the cup and dish, but inside you are full of greed and wickedness. You foolish people! Did not the one who made the outside make the inside also? But now as for what is inside you—be generous to the poor, and everything will be clean for you.\" (Gospel of Luke, 11:39-41 NIV)\nFields & Themes: Evangelists, Biblical Figures, Physician, Historian, Acts of the Apostles\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Luke the Evangelist.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"It seemed good to me also, having followed all things closely for some time past, to write an orderly account for you, most excellent Theophilus.\" — I am Luke the Evangelist (c. 1–84 CE). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"It seemed good to me also, having followed all things closely for s...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

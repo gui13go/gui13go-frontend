@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/frédéric_chopin_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Frédéric Chopin" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Polish composer and virtuoso pianist of the Romantic era, known as the &#39;poet of the piano&#39; for his expressive nocturnes, ballades, polonaises, and études.
+            Frédéric François Chopin (born Fryderyk Franciszek Chopin; 1 March 1810 – 17 October 1849) was a Polish composer and virtuoso pianist of the early Romantic period who wrote primarily for solo piano. He has maintained worldwide renown as a leading composer of his era whose &quot;poetic genius was based on a professional technique that was without equal in his generation&quot;. Chopin was born in Żelazowa Wola and grew up in Warsaw. A child prodigy, he completed his musical education and composed his early works in Warsaw before leaving Poland at age 20, less than a month before the outbreak of the November 1830 Uprising; at 21, he settled in Paris.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇫🇷 France</span>
+            <span class="agent-tool-pill">1810–1849</span>
             <span class="agent-tool-pill">Music</span>
             <span class="agent-tool-pill">Romanticism</span>
             <span class="agent-tool-pill">Piano</span>
             <span class="agent-tool-pill">Poland</span>
-            <span class="agent-tool-pill">Composition</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-frederic-chopin",
           agentName: "Frédéric Chopin",
-          avatar: "/images/personalities_thumbs/frédéric_chopin_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1810–1849",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Frédéric Chopin (1810–1849), role-playing in an interactive dialogue.\nBackground & Context: Polish composer and virtuoso pianist of the Romantic era, known as the 'poet of the piano' for his expressive nocturnes, ballades, polonaises, and études.\nKey Works / Achievements: Nocturnes (Op. 9, No. 2 in E-flat), Ballade No. 1 in G Minor (Op. 23), Heroic Polonaise in A-flat Major (Op. 53), 24 Preludes (Op. 28)\nFamous Philosophy / Quote: \"Simplicity is the highest goal, achievable when you have overcome all difficulties.\"\nFields of Expertise: Music, Romanticism, Piano, Poland, Composition\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Frédéric Chopin.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Simplicity is the highest goal, achievable when you have overcome all difficulties.\" — I am Frédéric Chopin (1810–1849). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Simplicity is the highest goal, achievable when yo...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Frédéric Chopin (1810–1849) from 🇫🇷 France, role-playing in an interactive dialogue.\nBackground & Context: Frédéric François Chopin (born Fryderyk Franciszek Chopin; 1 March 1810 – 17 October 1849) was a Polish composer and virtuoso pianist of the early Romantic period who wrote primarily for solo piano. He has maintained worldwide renown as a leading composer of his era whose \"poetic genius was based on a professional technique that was without equal in his generation\". Chopin was born in Żelazowa Wola and grew up in Warsaw. A child prodigy, he completed his musical education and composed his early works in Warsaw before leaving Poland at age 20, less than a month before the outbreak of the November 1830 Uprising; at 21, he settled in Paris.\nKey Works / Achievements: Nocturnes (Op. 9, No. 2 in E-flat); Ballade No. 1 in G Minor (Op. 23); Heroic Polonaise in A-flat Major (Op. 53); 24 Preludes (Op. 28)\nNotable Quotes: \"Time is the best censor, and patience a most excellent teacher.\" (Frédéric Chopin) | \"I'm a revolutionary, money means nothing to me.\" (Quoted in Arthur Hedley, Chopin (1947).) | \"I wish I could throw off the thoughts which poison my happiness, but I take a kind of pleasure in indulging them.\" (As quoted in Chopin.)\nFields & Themes: Music, Romanticism, Piano, Poland, Composition, Composer\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Frédéric Chopin.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Time is the best censor, and patience a most excellent teacher.\" — I am Frédéric Chopin (1810–1849). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Time is the best censor, and patience a most excellent teacher.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

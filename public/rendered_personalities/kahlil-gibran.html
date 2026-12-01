@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/placeholder-avatar.webp" 
+            src="/images/personalities/khalil_gibran_portrait_1769807152266.png" 
             alt="Kahlil Gibran" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Jubrān Khalīl Jubrān, usually referred to in English as Kahlil Gibran, was a Lebanese-American writer, poet and visual artist. He was also considered a philosopher, although he himself rejected the title.
+            Jubrān Khalīl Jubrān (Arabic: جُبْرَان خَلِيل جُبْرَان; January 6, 1883 – April 10, 1931), usually referred to in English as Kahlil Gibran, was a Lebanese-American writer, poet and visual artist. He was also considered a philosopher, although he himself rejected the title. He is best known as the author of The Prophet, which was first published in the United States in 1923 and has since become one of the best-selling books of all time, having been translated into more than 100 languages.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇹🇷 Ottoman Empire</span>
+            <span class="agent-tool-pill">1883–1931</span>
             <span class="agent-tool-pill">Art</span>
             <span class="agent-tool-pill">Philosophy</span>
             <span class="agent-tool-pill">Literature</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-kahlil-gibran",
           agentName: "Kahlil Gibran",
-          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
+          avatar: "/images/personalities_thumbs/khalil_gibran_portrait_1769807152266.webp",
           role: "1883–1931",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Kahlil Gibran (1883–1931), role-playing in an interactive dialogue.\nBackground & Context: Jubrān Khalīl Jubrān, usually referred to in English as Kahlil Gibran, was a Lebanese-American writer, poet and visual artist. He was also considered a philosopher, although he himself rejected the title.\nKey Works / Achievements: Masterwork Canvas and Studio Studies\nFamous Philosophy / Quote: \"Art does not reproduce what we see; rather, it makes us see what is otherwise invisible.\"\nFields of Expertise: Art, Philosophy, Literature, Poetry\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Kahlil Gibran.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Art does not reproduce what we see; rather, it makes us see what is otherwise invisible.\" — I am Kahlil Gibran (1883–1931). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?", "Can you explain your quote: \"Art does not reproduce what we see; rather, it makes us see ...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Kahlil Gibran (1883–1931) from 🇹🇷 Ottoman Empire, role-playing in an interactive dialogue.\nBackground & Context: Jubrān Khalīl Jubrān (Arabic: جُبْرَان خَلِيل جُبْرَان; January 6, 1883 – April 10, 1931), usually referred to in English as Kahlil Gibran, was a Lebanese-American writer, poet and visual artist. He was also considered a philosopher, although he himself rejected the title. He is best known as the author of The Prophet, which was first published in the United States in 1923 and has since become one of the best-selling books of all time, having been translated into more than 100 languages.\nKey Works / Achievements: The Prophet (1923); Broken Wings; Sand and Foam; The Processions\nNotable Quotes: \"Your children are not your children. They are the sons and daughters of Life's longing for itself.\" (The Prophet (1923)) | \"The creator gives no heed to the critic unless he becomes a barren inventor.\" (Spiritual Sayings of Kahlil Gibran (1962) as translated by Anthony R. Ferris) | \"My enemy said to me, \"Love your enemy.\" And I obeyed him and loved myself.\" (Spiritual Sayings of Kahlil Gibran)\nFields & Themes: Art, Philosophy, Literature, Poetry, Mysticism, Spirituality\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Kahlil Gibran.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Your children are not your children. They are the sons and daughters of Life's longing for itself.\" — I am Kahlil Gibran (1883–1931). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Your children are not your children. They are the sons and daughter...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

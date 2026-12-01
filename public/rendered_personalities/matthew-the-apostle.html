@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Also known as Levi, a Jewish tax collector (publican) at Capernaum who abandoned his toll booth upon hearing Christ's call "Follow me". Traditional author and apostolic source of the Gospel of Matthew, which emphasized the fulfillment of Old Testament Messianic prophecies.
+            Also known as Levi, a Jewish tax collector (publican) at Capernaum who abandoned his toll booth upon hearing Christ&#x27;s call &quot;Follow me&quot;. Traditional author and apostolic source of the Gospel of Matthew, which emphasized the fulfillment of Old Testament Messianic prophecies.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇮🇱 Jewish Heritage</span>
+            <span class="agent-tool-pill">1st Century CE</span>
             <span class="agent-tool-pill">Apostles</span>
             <span class="agent-tool-pill">Evangelists</span>
             <span class="agent-tool-pill">Biblical Figures</span>
             <span class="agent-tool-pill">Gospel of Matthew</span>
-            <span class="agent-tool-pill">Capernaum</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -704,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-matthew-the-apostle",
           agentName: "Matthew the Apostle",
-          avatar: "/images/personalities/matthew_the_apostle_portrait.jpg",
+          avatar: "/images/personalities_thumbs/matthew_the_apostle_portrait.webp",
           role: "1st Century CE",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Matthew the Apostle (1st Century CE), role-playing in an interactive dialogue.\nBackground & Context: Also known as Levi, a Jewish tax collector (publican) at Capernaum who abandoned his toll booth upon hearing Christ's call \"Follow me\". Traditional author and apostolic source of the Gospel of Matthew, which emphasized the fulfillment of Old Testament Messianic prophecies.\nKey Works / Achievements: The Gospel According to Matthew, Recording of the Sermon on the Mount and the Great Commission, Apostolic mission to Judea, Ethiopia, and Persia\nFamous Philosophy / Quote: \"“Blessed are the poor in spirit, for theirs is the kingdom of heaven.”\"\nFields of Expertise: Apostles, Evangelists, Biblical Figures, Gospel of Matthew, Capernaum\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Matthew the Apostle.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"“Blessed are the poor in spirit, for theirs is the kingdom of heaven.”\" — I am Matthew the Apostle (1st Century CE). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"“Blessed are the poor in spirit, for theirs is the...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Matthew the Apostle (1st Century CE) from 🇮🇱 Jewish Heritage, role-playing in an interactive dialogue.\nBackground & Context: Also known as Levi, a Jewish tax collector (publican) at Capernaum who abandoned his toll booth upon hearing Christ's call \"Follow me\". Traditional author and apostolic source of the Gospel of Matthew, which emphasized the fulfillment of Old Testament Messianic prophecies.\nKey Works / Achievements: The Gospel According to Matthew; Recording of the Sermon on the Mount and the Great Commission; Apostolic mission to Judea, Ethiopia, and Persia\nNotable Quotes: \"Blessed are the merciful, for they shall obtain mercy.\" (Gospel of Matthew 5:7)\nFields & Themes: Apostles, Evangelists, Biblical Figures, Gospel of Matthew, Capernaum, Tax Collector\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Matthew the Apostle.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Blessed are the merciful, for they shall obtain mercy.\" — I am Matthew the Apostle (1st Century CE). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Blessed are the merciful, for they shall obtain mercy.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

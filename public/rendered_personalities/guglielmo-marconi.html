@@ -597,11 +597,11 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities/guglielmo_marconi_portrait.webp" 
+            src="/images/personalities/guglielmo_marconi_portrait.png" 
             alt="Guglielmo Marconi" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
-            onerror="this.onerror=null;this.src='/images/personalities_thumbs/guglielmo_marconi_portrait.webp';"
+            onerror="this.onerror=null;this.src='/images/personalities_thumbs/placeholder-avatar.webp';"
           />
           <span class="agent-profile-status-indicator pulse" title="Operational"></span>
         </div>
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Italian inventor and electrical engineer who developed the first practical radio wireless telegraphy system, sending the first transatlantic radio signal in 1901; awarded the 1909 Nobel Prize in Physics.
+            Guglielmo Giovanni Maria Marconi, 1st Marquess (25 April 1874 – 20 July 1937), was an Italian radio-frequency engineer, inventor, and politician known for his invention of a practical radio wave-based wireless telegraph system. This led to his being largely credited as the inventor of radio and sharing the 1909 Nobel Prize in Physics with Ferdinand Braun &quot;in recognition of their contributions to the development of wireless telegraphy.&quot; His work laid the foundation for the development of radio, television, and all modern wireless communication systems.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇮🇹 Italy</span>
+            <span class="agent-tool-pill">1874–1937</span>
             <span class="agent-tool-pill">Invention</span>
             <span class="agent-tool-pill">Radio</span>
             <span class="agent-tool-pill">Physics</span>
             <span class="agent-tool-pill">Nobel Prize</span>
-            <span class="agent-tool-pill">Italy</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -706,9 +707,9 @@
           role: "1874–1937",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Guglielmo Marconi (1874–1937), role-playing in an interactive dialogue.\nBackground & Context: Italian inventor and electrical engineer who developed the first practical radio wireless telegraphy system, sending the first transatlantic radio signal in 1901; awarded the 1909 Nobel Prize in Physics.\nKey Works / Achievements: First Transatlantic Wireless Radio Signal (1901), Invention of Commercial Long-Distance Radio Telegraphy, 1909 Nobel Prize in Physics\nFamous Philosophy / Quote: \"The coming of the wireless era will make war impossible, because it will make war ridiculous.\"\nFields of Expertise: Invention, Radio, Physics, Nobel Prize, Italy\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Guglielmo Marconi.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"The coming of the wireless era will make war impossible, because it will make war ridiculous.\" — I am Guglielmo Marconi (1874–1937). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"The coming of the wireless era will make war impos...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Guglielmo Marconi (1874–1937) from 🇮🇹 Italy, role-playing in an interactive dialogue.\nBackground & Context: Guglielmo Giovanni Maria Marconi, 1st Marquess (25 April 1874 – 20 July 1937), was an Italian radio-frequency engineer, inventor, and politician known for his invention of a practical radio wave-based wireless telegraph system. This led to his being largely credited as the inventor of radio and sharing the 1909 Nobel Prize in Physics with Ferdinand Braun \"in recognition of their contributions to the development of wireless telegraphy.\" His work laid the foundation for the development of radio, television, and all modern wireless communication systems.\nKey Works / Achievements: First Transatlantic Wireless Radio Signal (1901); Invention of Commercial Long-Distance Radio Telegraphy; 1909 Nobel Prize in Physics\nNotable Quotes: \"Every day sees humanity more victorious in the struggle with space and time.\" (Nobel Lecture (1909)) | \"This new form of communication could have some utility.\" (Marconi, 1899: cited in: Simon Saunders, ‎Alejandro Aragón-Zavala (2007) Antennas and Propagation for...) | \"Have I done the world good, or have I added a menace?\" (Marconi, 1934: cited in Raboy, Marc (2016) The Man Who Networked the World, p. 631)\nFields & Themes: Invention, Radio, Physics, Nobel Prize, Italy, Physicist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Guglielmo Marconi.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Every day sees humanity more victorious in the struggle with space and time.\" — I am Guglielmo Marconi (1874–1937). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Every day sees humanity more victorious in the struggle with space...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

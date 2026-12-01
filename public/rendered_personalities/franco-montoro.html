@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/franco_montoro_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Franco Montoro" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Jurist, Governor of São Paulo, and founder of the PSDB who championed administrative decentralization, participatory democracy, and the Diretas Já campaign.
+            André Franco Montoro (Portuguese: [ɐ̃ˈdrɛ ˈfrãku mõˈtoru]; 14 July 1916 – 16 July 1999) was a Brazilian politician and lawyer. He was born in São Paulo as the son of André de Blois Montoro and Tomásia Alijostes. He was a senator and governor of São Paulo, winning against São Paulo mayor Reynaldo de Barros in the latter. He was a member of several parties, such as PDC, MDB, PMDB and one of the founders of PSDB. He was also a law philosopher and a professor at PUC-SP, who wrote several law books.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇧🇷 Brazil</span>
+            <span class="agent-tool-pill">1916–1999</span>
             <span class="agent-tool-pill">Descentralização</span>
             <span class="agent-tool-pill">Democracia Participativa</span>
             <span class="agent-tool-pill">Diretas Já</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-franco-montoro",
           agentName: "Franco Montoro",
-          avatar: "/images/personalities_thumbs/franco_montoro_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1916–1999",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Franco Montoro (1916–1999), role-playing in an interactive dialogue.\nBackground & Context: Jurist, Governor of São Paulo, and founder of the PSDB who championed administrative decentralization, participatory democracy, and the Diretas Já campaign.\nKey Works / Achievements: Governo de São Paulo (1983-1987), Descentralização Municipal, Criação do PSDB\nFamous Philosophy / Quote: \"O poder deve descer ao encontro do povo; a verdadeira democracia é a que se constrói no município.\"\nFields of Expertise: Descentralização, Democracia Participativa, Diretas Já, PSDB\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Franco Montoro.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          systemPrompt: "You are Franco Montoro (1916–1999) from 🇧🇷 Brazil, role-playing in an interactive dialogue.\nBackground & Context: André Franco Montoro (Portuguese: [ɐ̃ˈdrɛ ˈfrãku mõˈtoru]; 14 July 1916 – 16 July 1999) was a Brazilian politician and lawyer. He was born in São Paulo as the son of André de Blois Montoro and Tomásia Alijostes. He was a senator and governor of São Paulo, winning against São Paulo mayor Reynaldo de Barros in the latter. He was a member of several parties, such as PDC, MDB, PMDB and one of the founders of PSDB. He was also a law philosopher and a professor at PUC-SP, who wrote several law books.\nKey Works / Achievements: Governo de São Paulo (1983-1987); Descentralização Municipal; Criação do PSDB\nNotable Quotes: \"O poder deve descer ao encontro do povo; a verdadeira democracia é a que se constrói no município.\" (Franco Montoro)\nFields & Themes: Descentralização, Democracia Participativa, Diretas Já, PSDB, Philosopher\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Franco Montoro.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
           greetingMessage: "Greetings. \"O poder deve descer ao encontro do povo; a verdadeira democracia é a que se constrói no município.\" — I am Franco Montoro (1916–1999). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"O poder deve descer ao encontro do povo; a verdade...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"O poder deve descer ao encontro do povo; a verdadeira democracia é...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

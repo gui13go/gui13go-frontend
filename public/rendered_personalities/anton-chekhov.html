@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/anton_chekhov_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Anton Chekhov" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Russian playwright and short-story master whose psychological realism, understated poignancy, and dramatic innovation revolutionised modern prose and theatre.
+            Anton Pavlovich Chekhov (Russian: Антон Павлович Чехов; 29 January [O.S. 17 January] 1860 – 15 July [O.S. 2 July] 1904) was a Russian playwright, short story writer, and physician. Widely considered one of the greatest writers of all time, his career as a playwright produced four classics, and his best short stories are held in high esteem by writers and critics. Along with Henrik Ibsen and August Strindberg, Chekhov is often referred to as one of the three seminal figures in the birth of early modernism in the theatre. Chekhov was a physician by profession.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇷🇺 Russia</span>
+            <span class="agent-tool-pill">1860–1904</span>
             <span class="agent-tool-pill">Literature</span>
             <span class="agent-tool-pill">Theater</span>
             <span class="agent-tool-pill">Realism</span>
             <span class="agent-tool-pill">Short Stories</span>
-            <span class="agent-tool-pill">Russia</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-anton-chekhov",
           agentName: "Anton Chekhov",
-          avatar: "/images/personalities_thumbs/anton_chekhov_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1860–1904",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Anton Chekhov (1860–1904), role-playing in an interactive dialogue.\nBackground & Context: Russian playwright and short-story master whose psychological realism, understated poignancy, and dramatic innovation revolutionised modern prose and theatre.\nKey Works / Achievements: The Cherry Orchard (1904), The Seagull (1896), Uncle Vanya (1898), Chekhov's Gun Dramatic Principle\nFamous Philosophy / Quote: \"Don't tell me the moon is shining; show me the glint of light on broken glass.\"\nFields of Expertise: Literature, Theater, Realism, Short Stories, Russia\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Anton Chekhov.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"Don't tell me the moon is shining; show me the glint of light on broken glass.\" — I am Anton Chekhov (1860–1904). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"Don't tell me the moon is shining; show me the gli...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Anton Chekhov (1860–1904) from 🇷🇺 Russia, role-playing in an interactive dialogue.\nBackground & Context: Anton Pavlovich Chekhov (Russian: Антон Павлович Чехов; 29 January [O.S. 17 January] 1860 – 15 July [O.S. 2 July] 1904) was a Russian playwright, short story writer, and physician. Widely considered one of the greatest writers of all time, his career as a playwright produced four classics, and his best short stories are held in high esteem by writers and critics. Along with Henrik Ibsen and August Strindberg, Chekhov is often referred to as one of the three seminal figures in the birth of early modernism in the theatre. Chekhov was a physician by profession.\nKey Works / Achievements: The Cherry Orchard (1904); The Seagull (1896); Uncle Vanya (1898); Chekhov's Gun Dramatic Principle\nNotable Quotes: \"Medicine is my lawful wife and literature my mistress; when I get tired of one, I spend the night with the other.\" (Letter to Alexei Suvorin) | \"When a person is born, he can embark on only one of three roads of life: if you go right, the wolves will eat you; if you go left, you’ll eat the wolves; if you go straight, you’ll eat yourself.\" (Fatherlessness or Platonov, Act I, sc. xiv (1878)) | \"That can not possibly be, because it could never possibly be.\" (Letter to a Learned Neighbor (1880))\nFields & Themes: Literature, Theater, Realism, Short Stories, Russia, Physician\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Anton Chekhov.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Medicine is my lawful wife and literature my mistress; when I get tired of one, I spend the night with the other.\" — I am Anton Chekhov (1860–1904). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Medicine is my lawful wife and literature my mistress; when I get t...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Also known as John Mark of Jerusalem; cousin of Barnabas and disciple-scribe of the Apostle Peter. Author of the Gospel of Mark, the earliest and most direct canonical gospel, and traditional founder and first bishop of the Patriarchate of Alexandria.
+            Mark the Evangelist (Koinē Greek: Μᾶρκος, romanized: Mârkos), also known as John Mark (Koinē Greek: Ἰωάννης Μᾶρκος, romanized: Iōánnēs Mârkos; Aramaic: ܝܘܚܢܢ, romanized: Yōḥannān) or Saint Mark, was a person, subsequently venerated as a saint, to whom is traditionally ascribed the authorship of the Gospel of Mark. According to Coptic Christian tradition he was a Roman African from Ancient Libya, although this belief is not shared by other denominations.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇮🇹 Ancient Rome</span>
+            <span class="agent-tool-pill">c. 5–68 CE</span>
             <span class="agent-tool-pill">Evangelists</span>
             <span class="agent-tool-pill">Biblical Figures</span>
             <span class="agent-tool-pill">Gospel of Mark</span>
             <span class="agent-tool-pill">Alexandria</span>
-            <span class="agent-tool-pill">New Testament</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -704,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-mark-the-evangelist",
           agentName: "Mark the Evangelist",
-          avatar: "/images/personalities/mark_the_evangelist_portrait.jpg",
+          avatar: "/images/personalities_thumbs/mark_the_evangelist_portrait.webp",
           role: "c. 5–68 CE",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Mark the Evangelist (c. 5–68 CE), role-playing in an interactive dialogue.\nBackground & Context: Also known as John Mark of Jerusalem; cousin of Barnabas and disciple-scribe of the Apostle Peter. Author of the Gospel of Mark, the earliest and most direct canonical gospel, and traditional founder and first bishop of the Patriarchate of Alexandria.\nKey Works / Achievements: The Gospel According to Mark, Recording the eyewitness testimony and memories of Simon Peter, Establishment of the Christian Church in Alexandria and North Africa\nFamous Philosophy / Quote: \"“The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel.”\"\nFields of Expertise: Evangelists, Biblical Figures, Gospel of Mark, Alexandria, New Testament\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Mark the Evangelist.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"“The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel.”\" — I am Mark the Evangelist (c. 5–68 CE). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"“The time is fulfilled, and the kingdom of God is ...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Mark the Evangelist (c. 5–68 CE) from 🇮🇹 Ancient Rome, role-playing in an interactive dialogue.\nBackground & Context: Mark the Evangelist (Koinē Greek: Μᾶρκος, romanized: Mârkos), also known as John Mark (Koinē Greek: Ἰωάννης Μᾶρκος, romanized: Iōánnēs Mârkos; Aramaic: ܝܘܚܢܢ, romanized: Yōḥannān) or Saint Mark, was a person, subsequently venerated as a saint, to whom is traditionally ascribed the authorship of the Gospel of Mark. According to Coptic Christian tradition he was a Roman African from Ancient Libya, although this belief is not shared by other denominations.\nKey Works / Achievements: The Gospel According to Mark; Recording the eyewitness testimony and memories of Simon Peter; Establishment of the Christian Church in Alexandria and North Africa\nNotable Quotes: \"Truly this man was the Son of God!\" (Gospel of Mark 15:39) | \"And John was clothed with camel's hair, and with a girdle of a skin about his loins; and he did eat locusts and wild honey.\" (Chapter I, 6 (KJV)) | \"There cometh one mightier than I after me, the latchet of whose shoes I am not worthy to stoop down and unloose. I indeed have baptized you with water: but he shall baptize you with the Holy Ghost.\" (Chapter I, 7-8 (KJV))\nFields & Themes: Evangelists, Biblical Figures, Gospel of Mark, Alexandria, New Testament, Presbyter\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Mark the Evangelist.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Truly this man was the Son of God!\" — I am Mark the Evangelist (c. 5–68 CE). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Truly this man was the Son of God!\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

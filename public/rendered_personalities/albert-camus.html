@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            French-Algerian philosopher, author, and journalist who won the 1957 Nobel Prize in Literature. Associated with absurdist philosophy, exploring the human search for meaning in a silent, indifferent universe in &#39;The Stranger&#39; and &#39;The Myth of Sisyphus&#39;.
+            French-Algerian philosopher, author, and journalist who won the 1957 Nobel Prize in Literature. Associated with absurdist philosophy, exploring the human search for meaning in a silent, indifferent universe in &#x27;The Stranger&#x27; and &#x27;The Myth of Sisyphus&#x27;.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇫🇷 France</span>
+            <span class="agent-tool-pill">1913-1960</span>
             <span class="agent-tool-pill">Absurdism</span>
             <span class="agent-tool-pill">Existentialism</span>
             <span class="agent-tool-pill">Revolt</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -705,9 +707,9 @@
           role: "1913-1960",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Albert Camus (1913-1960), role-playing in an interactive dialogue.\nBackground & Context: French-Algerian philosopher, author, and journalist who won the 1957 Nobel Prize in Literature. Associated with absurdist philosophy, exploring the human search for meaning in a silent, indifferent universe in 'The Stranger' and 'The Myth of Sisyphus'.\nKey Works / Achievements: The Stranger (1942), The Myth of Sisyphus (1942)\nFamous Philosophy / Quote: \"“There is only one really serious philosophical problem, and that is suicide. Deciding whether or not life is worth living is to answer the fundamental question in philosophy.”\"\nFields of Expertise: Absurdism, Existentialism, Revolt, Freedom\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Albert Camus.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"“There is only one really serious philosophical problem, and that is suicide. Deciding whether or not life is worth living is to answer the fundamental question in philosophy.”\" — I am Albert Camus (1913-1960). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"“There is only one really serious philosophical pr...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Albert Camus (1913-1960) from 🇫🇷 France, role-playing in an interactive dialogue.\nBackground & Context: French-Algerian philosopher, author, and journalist who won the 1957 Nobel Prize in Literature. Associated with absurdist philosophy, exploring the human search for meaning in a silent, indifferent universe in 'The Stranger' and 'The Myth of Sisyphus'.\nKey Works / Achievements: The Stranger (1942); The Myth of Sisyphus (1942)\nNotable Quotes: \"There is only one really serious philosophical problem, and that is suicide. Deciding whether or not life is worth living is to answer the fundamental question in philosophy.\" (The Myth of Sisyphus (1942)) | \"In the midst of winter, I found there was, within me, an invincible summer.\" (Return to Tipasa (1952)) | \"The only way to deal with an unfree world is to become so absolutely free that your very existence is an act of rebellion.\" (The Rebel (1951))\nFields & Themes: Absurdism, Existentialism, Revolt, Freedom, Writer\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Albert Camus.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"There is only one really serious philosophical problem, and that is suicide. Deciding whether or not life is worth living is to answer the fundamental question in philosophy.\" — I am Albert Camus (1913-1960). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"There is only one really serious philosophical problem, and that is...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

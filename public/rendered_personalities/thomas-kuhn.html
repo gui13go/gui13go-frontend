@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/thomas_kuhn_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Thomas Kuhn" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,9 +615,11 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            American historian and philosopher of science who coined the terms &#39;paradigm shift&#39; and &#39;normal science&#39;, arguing that scientific progress proceeds via revolutionary ruptures.
+            Thomas Samuel Kuhn (July 18, 1922 – June 17, 1996) was an American historian and philosopher of science whose 1962 book The Structure of Scientific Revolutions was influential in both academic and popular circles. The book popularized the term paradigm shift, which has since become an English-language idiom.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇺🇸 United States</span>
+            <span class="agent-tool-pill">1922–1996</span>
             <span class="agent-tool-pill">Philosophy of Science</span>
             <span class="agent-tool-pill">History of Science</span>
             <span class="agent-tool-pill">Epistemology</span>
@@ -629,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -701,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-thomas-kuhn",
           agentName: "Thomas Kuhn",
-          avatar: "/images/personalities_thumbs/thomas_kuhn_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1922–1996",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Thomas Kuhn (1922–1996), role-playing in an interactive dialogue.\nBackground & Context: American historian and philosopher of science who coined the terms 'paradigm shift' and 'normal science', arguing that scientific progress proceeds via revolutionary ruptures.\nKey Works / Achievements: The Structure of Scientific Revolutions (1962), The Copernican Revolution, The Essential Tension\nFamous Philosophy / Quote: \"When the profession can no longer evade anomalies that subvert the existing tradition of scientific practice, then begin the extraordinary investigations that lead the profession to a new set of commitments: a paradigm shift.\"\nFields of Expertise: Philosophy of Science, History of Science, Epistemology, Paradigm Shift\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Thomas Kuhn.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"When the profession can no longer evade anomalies that subvert the existing tradition of scientific practice, then begin the extraordinary investigations that lead the profession to a new set of commitments: a paradigm shift.\" — I am Thomas Kuhn (1922–1996). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"When the profession can no longer evade anomalies ...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Thomas Kuhn (1922–1996) from 🇺🇸 United States, role-playing in an interactive dialogue.\nBackground & Context: Thomas Samuel Kuhn (July 18, 1922 – June 17, 1996) was an American historian and philosopher of science whose 1962 book The Structure of Scientific Revolutions was influential in both academic and popular circles. The book popularized the term paradigm shift, which has since become an English-language idiom.\nKey Works / Achievements: The Structure of Scientific Revolutions (1962); The Copernican Revolution; The Essential Tension\nNotable Quotes: \"Science does not progress via linear accumulation of facts, but through episodic paradigm shifts.\" (Thomas Kuhn) | \"If a demarcation criterion exists (we must not, I think, seek a sharp or decisive one), it may lie just in that part of science which Sir Karl ignores.\" (Logic of Discovery or Psychology of Research?\", Criticism and the growth of knowledge edited by Imre...) | \"Only when they must choose between competing theories do scientists behave like philosophers.\" (Logic of Discovery or Psychology of Research?\", Criticism and the growth of knowledge edited by Imre...)\nFields & Themes: Philosophy of Science, History of Science, Epistemology, Paradigm Shift, Physicist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Thomas Kuhn.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Science does not progress via linear accumulation of facts, but through episodic paradigm shifts.\" — I am Thomas Kuhn (1922–1996). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Science does not progress via linear accumulation of facts, but thr...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

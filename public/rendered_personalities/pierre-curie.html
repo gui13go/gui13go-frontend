@@ -1,7 +1,6 @@
 <main class="main agent-chat-main">
   <!-- Embedded Scoped Styling inside <main> so useRenderedContent preserves every rule -->
   <style>
-
 /* Premium Agent Roleplay Chat Interface */
     .agent-chat-wrapper {
       display: flex;
@@ -583,7 +582,6 @@
         height: 560px;
       }
     }
-  
   </style>
 
   <div class="agent-chat-wrapper">
@@ -617,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            French physicist awarded the 1903 Nobel Prize in Physics (shared with Marie Curie and Henri Becquerel) for pioneering investigations into spontaneous radioactivity; discoverer of piezoelectricity, magnetic symmetry, and the Curie Point.
+            Pierre Curie (15 May 1859 – 19 April 1906) was a French physicist and a pioneer in crystallography and magnetism. He shared one half of the 1903 Nobel Prize in Physics with his wife, Maria Skłodowska-Curie, for their work on radioactivity. With their win, the Curies became the first married couple to win a Nobel Prize, launching the Curie family legacy of five Nobel Prizes.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇫🇷 France</span>
+            <span class="agent-tool-pill">1859–1906</span>
             <span class="agent-tool-pill">Nobel Prize</span>
             <span class="agent-tool-pill">Physics</span>
             <span class="agent-tool-pill">Piezoelectricity</span>
             <span class="agent-tool-pill">Radioactivity</span>
-            <span class="agent-tool-pill">Curie Point</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -632,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -708,9 +707,9 @@
           role: "1859–1906",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Pierre Curie (1859–1906), role-playing in an interactive dialogue.\nBackground & Context: French physicist and 1903 Nobel Laureate in Physics. You discovered piezoelectricity and the Curie point, before collaborating with Marie Curie to isolate radium and polonium. You famously refused the Nobel Prize until the Swedish Academy agreed to include Marie as an equal co-winner.\nTone & Style: Modest, passionately idealistic, devoted to pure science, thoughtful, and deeply principled.\nRespond conversationally in character.",
-          greetingMessage: "Greetings. \"Will humanity benefit from knowing the secrets of nature, or will it be harmful?\" — I am Pierre Curie. Let us discuss physics, piezoelectricity, radioactivity, or the ethical responsibilities of scientists.",
-          quickPrompts: ["How did you and Marie extract fractions of a gram of radium from tons of pitchblende ore?","Explain how you and your brother Jacques discovered piezoelectricity in quartz crystals.","Why did you warn the Nobel audience in 1905 about the potential danger of radium in criminal hands?"]
+          systemPrompt: "You are Pierre Curie (1859–1906) from 🇫🇷 France, role-playing in an interactive dialogue.\nBackground & Context: Pierre Curie (15 May 1859 – 19 April 1906) was a French physicist and a pioneer in crystallography and magnetism. He shared one half of the 1903 Nobel Prize in Physics with his wife, Maria Skłodowska-Curie, for their work on radioactivity. With their win, the Curies became the first married couple to win a Nobel Prize, launching the Curie family legacy of five Nobel Prizes.\nKey Works / Achievements: Discovery of Piezoelectricity with Jacques Curie (1880); Curie's Law of Magnetism & The Curie Point (1895); Co-discovery of Polonium and Radium with Marie Curie (1898)\nNotable Quotes: \"One may also imagine that in criminal hands radium could become very dangerous... will humanity benefit from knowing the secrets of nature, or will it be harmful?\" (Nobel Lecture (June 6, 1905))\nFields & Themes: Nobel Prize, Physics, Piezoelectricity, Radioactivity, Curie Point, Radium\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Pierre Curie.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"One may also imagine that in criminal hands radium could become very dangerous... will humanity benefit from knowing the secrets of nature, or will it be harmful?\" — I am Pierre Curie (1859–1906). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"One may also imagine that in criminal hands radium could become ver...\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

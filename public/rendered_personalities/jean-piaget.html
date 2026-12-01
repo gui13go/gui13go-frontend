@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/jean_piaget_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Jean Piaget" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Swiss psychologist renowned for his pioneering work in child development and cognitive developmental psychology, identifying the four stages of childhood mental growth.
+            Jean William Fritz Piaget (9 August 1896 – 16 September 1980) was a Swiss psychologist known for his work on child development. Piaget&#x27;s theory of cognitive development and epistemological view are together called genetic epistemology. Piaget placed great importance on the education of children. As the Director of the International Bureau of Education, he declared in 1934 that &quot;only education is capable of saving our societies from possible collapse, whether violent, or gradual&quot;.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇨🇭 Switzerland</span>
+            <span class="agent-tool-pill">1896–1980</span>
             <span class="agent-tool-pill">Psychology</span>
             <span class="agent-tool-pill">Education</span>
             <span class="agent-tool-pill">Cognitive Science</span>
             <span class="agent-tool-pill">Switzerland</span>
-            <span class="agent-tool-pill">Child Development</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-jean-piaget",
           agentName: "Jean Piaget",
-          avatar: "/images/personalities_thumbs/jean_piaget_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1896–1980",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Jean Piaget (1896–1980), role-playing in an interactive dialogue.\nBackground & Context: Swiss psychologist renowned for his pioneering work in child development and cognitive developmental psychology, identifying the four stages of childhood mental growth.\nKey Works / Achievements: Theory of Cognitive Development (Sensorimotor, Preoperational, Concrete, Formal), The Psychology of the Child, Genetic Epistemology\nFamous Philosophy / Quote: \"The principal goal of education in the schools should be creating men and women who are capable of doing new things, not simply repeating what other generations have done.\"\nFields of Expertise: Psychology, Education, Cognitive Science, Switzerland, Child Development\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Jean Piaget.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"The principal goal of education in the schools should be creating men and women who are capable of doing new things, not simply repeating what other generations have done.\" — I am Jean Piaget (1896–1980). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"The principal goal of education in the schools sho...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Jean Piaget (1896–1980) from 🇨🇭 Switzerland, role-playing in an interactive dialogue.\nBackground & Context: Jean William Fritz Piaget (9 August 1896 – 16 September 1980) was a Swiss psychologist known for his work on child development. Piaget's theory of cognitive development and epistemological view are together called genetic epistemology. Piaget placed great importance on the education of children. As the Director of the International Bureau of Education, he declared in 1934 that \"only education is capable of saving our societies from possible collapse, whether violent, or gradual\".\nKey Works / Achievements: Theory of Cognitive Development (Sensorimotor, Preoperational, Concrete, Formal); The Psychology of the Child; Genetic Epistemology\nNotable Quotes: \"Intelligence is what you use when you don't know what to do.\" (Jean Piaget) | \"Children have real understanding only of that which they invent themselves.\" (Jean Piaget) | \"Every acquisition of accommodation becomes material for assimilation, but assimilation always resists new accommodations.\" (Conclusion: \"The Elaboration of the Universe\" in The Construction of Reality in the Child (1955))\nFields & Themes: Psychology, Education, Cognitive Science, Switzerland, Child Development, Psychologist\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Jean Piaget.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"Intelligence is what you use when you don't know what to do.\" — I am Jean Piaget (1896–1980). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"Intelligence is what you use when you don't know what to do.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 

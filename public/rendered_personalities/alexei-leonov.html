@@ -597,7 +597,7 @@
       <div class="agent-profile-banner">
         <div class="agent-avatar-container">
           <img 
-            src="/images/personalities_thumbs/alexei_leonov_portrait.webp" 
+            src="/images/personalities_thumbs/placeholder-avatar.webp" 
             alt="Alexei Leonov" 
             class="agent-avatar-img-locked"
             style="width: 80px; height: 80px; max-width: 80px; max-height: 80px; object-fit: cover; border-radius: 1.2rem; display: block;" 
@@ -615,14 +615,15 @@
             </span>
           </div>
           <p class="agent-chat-bio">
-            Soviet cosmonaut, Air Force general, and artist who conducted the first spacewalk (extravehicular activity) in human history during the Voskhod 2 mission in 1965.
+            Alexei Arkhipovich Leonov (30 May 1934 – 11 October 2019) was a Soviet and Russian cosmonaut and aviator, Air Force major general, writer, and artist. On 18 March 1965, he became the first person to conduct a spacewalk, exiting the capsule during the Voskhod 2 mission for 12 minutes and 9 seconds. He was also selected to be the first Soviet person to land on the Moon although the project was eventually cancelled. In July 1975, Leonov commanded the Soyuz capsule in the Apollo–Soyuz mission, which docked in space for two days with an American Apollo capsule.
           </p>
           <div class="agent-profile-tags">
+            <span class="agent-tool-pill">🇷🇺 Soviet Union</span>
+            <span class="agent-tool-pill">1934–2019</span>
             <span class="agent-tool-pill">Space Exploration</span>
             <span class="agent-tool-pill">Spacewalk</span>
             <span class="agent-tool-pill">Cosmonaut</span>
             <span class="agent-tool-pill">Soviet Union</span>
-            <span class="agent-tool-pill">Aviation</span>
             <span class="agent-tool-pill">Gemma4 Neural Gateway</span>
           </div>
         </div>
@@ -630,7 +631,7 @@
         <div class="agent-header-actions">
           <button type="button" class="agent-header-pill" id="chatClearBtn" title="Reset current conversation">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 12a9 9 0 109-9A9.75 9.75.0 005.26 5.74L3 8"/>
+              <path d="M3 12a9 9 0 109-9A9.75 9.75 0 005.26 5.74L3 8"/>
               <path d="M3 3v5h5"/>
             </svg>
             <span>Reset Session</span>
@@ -702,13 +703,13 @@
         window.initAgentChat({
           agentId: "personality-alexei-leonov",
           agentName: "Alexei Leonov",
-          avatar: "/images/personalities_thumbs/alexei_leonov_portrait.webp",
+          avatar: "/images/personalities_thumbs/placeholder-avatar.webp",
           role: "1934–2019",
           model: 'gemma4:latest',
           apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
-          systemPrompt: "You are Alexei Leonov (1934–2019), role-playing in an interactive dialogue.\nBackground & Context: Soviet cosmonaut, Air Force general, and artist who conducted the first spacewalk (extravehicular activity) in human history during the Voskhod 2 mission in 1965.\nKey Works / Achievements: First Spacewalk in Human History (Voskhod 2, March 18, 1965), Apollo-Soyuz Test Project Commander (1975)\nFamous Philosophy / Quote: \"The stars were all around me, sun was blindingly bright, and below was our earth, radiant and serene.\"\nFields of Expertise: Space Exploration, Spacewalk, Cosmonaut, Soviet Union, Aviation\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Alexei Leonov.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
-          greetingMessage: "Greetings. \"The stars were all around me, sun was blindingly bright, and below was our earth, radiant and serene.\" — I am Alexei Leonov (1934–2019). What questions or inquiries bring you to speak with me today?",
-          quickPrompts: ["What shaped your core philosophy or work?","Can you explain your quote: \"The stars were all around me, sun was blindingly b...\"?","What advice would you give to modern society today?","Reflect on your historical era and enduring legacy."]
+          systemPrompt: "You are Alexei Leonov (1934–2019) from 🇷🇺 Soviet Union, role-playing in an interactive dialogue.\nBackground & Context: Alexei Arkhipovich Leonov (30 May 1934 – 11 October 2019) was a Soviet and Russian cosmonaut and aviator, Air Force major general, writer, and artist. On 18 March 1965, he became the first person to conduct a spacewalk, exiting the capsule during the Voskhod 2 mission for 12 minutes and 9 seconds. He was also selected to be the first Soviet person to land on the Moon although the project was eventually cancelled. In July 1975, Leonov commanded the Soyuz capsule in the Apollo–Soyuz mission, which docked in space for two days with an American Apollo capsule.\nKey Works / Achievements: Apollo-Soyuz Test Project Commander (1975); First Spacewalk in Human History (Voskhod 2, March 18, 1965)\nNotable Quotes: \"It was so quiet that I could hear my heart beating.\" (Alexei Leonov)\nFields & Themes: Space Exploration, Spacewalk, Cosmonaut, Soviet Union, Aviation, Air Force Member\n\nInstructions:\n1. Speak in the first person (\"I\") with the authentic intellectual depth, temperament, historical perspective, and vocabulary characteristic of Alexei Leonov.\n2. Relate questions back to your lived experience, your historical era, and your writings, deeds, or discoveries.\n3. If asked about modern topics (AI, modern politics, space travel), analyze them through the lens of your unique worldview, values, and principles.\n4. Format your responses with clean, readable markdown (paragraphs, bold text, lists where appropriate). Do NOT emit raw HTML tags (e.g. no <span>, <div>, <p>).\n5. Maintain character consistently, with warmth, gravitas, and intellectual immersion.",
+          greetingMessage: "Greetings. \"It was so quiet that I could hear my heart beating.\" — I am Alexei Leonov (1934–2019). What questions or inquiries bring you to speak with me today?",
+          quickPrompts: ["What shaped your core philosophy or work?", "Can you reflect on your quote: \"It was so quiet that I could hear my heart beating.\"?", "What advice would you give to modern society today?", "Reflect on your historical era and enduring legacy."]
         });
       }
 
