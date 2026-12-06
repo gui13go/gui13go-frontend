@@ -4978,7 +4978,7 @@
     ],
     "slug": "brahmagupta",
     "flag": "🇮🇳 India",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "India"
     ]
@@ -5401,7 +5401,7 @@
     ],
     "slug": "du-fu",
     "flag": "🇨🇳 China",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "China",
       "Tang dynasty"
@@ -5651,7 +5651,7 @@
     ],
     "slug": "adi-shankara",
     "flag": "🇮🇳 India",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "India"
     ]
@@ -5817,7 +5817,7 @@
     ],
     "slug": "al-farabi",
     "flag": "🇮🇶 Abbasid Caliphate",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Abbasid Caliphate",
       "Iraq"
@@ -5960,7 +5960,7 @@
     ],
     "slug": "vladimir-the-great",
     "flag": "🇺🇦 Kievan Rus'",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Kievan Rus'",
       "Ukraine",
@@ -6092,7 +6092,7 @@
     ],
     "slug": "al-biruni",
     "flag": "🇮🇶 Abbasid Caliphate",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Abbasid Caliphate",
       "Iraq"
@@ -6153,7 +6153,7 @@
     ],
     "slug": "murasaki-shikibu",
     "flag": "🇯🇵 Japan",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Japan"
     ]
@@ -6721,7 +6721,7 @@
     ],
     "slug": "ibn-al-haytham",
     "flag": "🇮🇶 Abbasid Caliphate",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Abbasid Caliphate",
       "Iraq",
@@ -6879,7 +6879,7 @@
     ],
     "slug": "omar-khayyam",
     "flag": "🇹🇷 Seljuk Empire",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Seljuk Empire",
       "Turkey",
@@ -61515,7 +61515,7 @@
     ],
     "slug": "anne-frank",
     "flag": "🇩🇪🇳🇱 Germany / Netherlands",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Germany",
       "Netherlands"
@@ -61565,7 +61565,7 @@
     ],
     "slug": "audrey-hepburn",
     "flag": "🇬🇧 United Kingdom",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "United Kingdom"
     ]
@@ -62424,7 +62424,7 @@
     ],
     "slug": "warren-buffett",
     "flag": "🇺🇸 United States",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "United States"
     ]
@@ -62781,7 +62781,7 @@
     ],
     "slug": "andrei-tarkovsky",
     "flag": "🇷🇺🇷🇺🇫🇷 Soviet Union / Russia / France",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Soviet Union",
       "Russia",
@@ -63734,7 +63734,7 @@
     ],
     "slug": "elvis-presley",
     "flag": "🇺🇸 United States",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "United States"
     ]
@@ -64142,7 +64142,7 @@
     ],
     "slug": "fela",
     "flag": "🇳🇬 Nigeria",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Nigeria"
     ]
@@ -64390,7 +64390,7 @@
     ],
     "slug": "al-pacino",
     "flag": "🇺🇸 United States",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "United States"
     ]
@@ -64618,7 +64618,7 @@
     ],
     "slug": "john-lennon",
     "flag": "🇬🇧 United Kingdom",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "United Kingdom"
     ]
@@ -65246,7 +65246,7 @@
     ],
     "slug": "jimi-hendrix",
     "flag": "🇺🇸 United States",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "United States"
     ]
@@ -65475,7 +65475,7 @@
     ],
     "slug": "paul-mccartney",
     "flag": "🇬🇧 United Kingdom",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "United Kingdom"
     ]
@@ -66559,7 +66559,7 @@
     ],
     "slug": "steve-biko",
     "flag": "🇿🇦 South Africa",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "South Africa"
     ]
@@ -68019,7 +68019,7 @@
     ],
     "slug": "oprah-winfrey",
     "flag": "🇺🇸 United States",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "United States"
     ]
@@ -69189,7 +69189,7 @@
     ],
     "slug": "princess-diana",
     "flag": "🇬🇧 United Kingdom",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "United Kingdom"
     ]
@@ -71152,7 +71152,7 @@
     ],
     "slug": "helmut-kohl",
     "flag": "🇩🇪 Germany",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Germany"
     ]
@@ -71669,7 +71669,7 @@
     ],
     "slug": "yasir-arafat",
     "flag": "🇵🇸 Palestine",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Palestine"
     ]

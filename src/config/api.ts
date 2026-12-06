@@ -9,3 +9,8 @@ export const OPEN_WEBUI_URL = (
 
 export const DEFAULT_MODEL = import.meta.env.VITE_DEFAULT_MODEL || 'gemma4:latest'
 export const SITE_TITLE = import.meta.env.VITE_SITE_TITLE || 'Gui13go'
+export const MEDIA_BASE_URL = (
+  import.meta.env.VITE_MEDIA_BASE_URL ||
+  import.meta.env.VITE_API_BASE_URL ||
+  'https://ollama.guilhermeviegas.dev'
+).replace(/\/+$/, '')

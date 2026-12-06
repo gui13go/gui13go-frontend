@@ -3,6 +3,14 @@
 npm run dev
 
 
+
+NoneyPot, SpyWare, Bait file, canary token types, sends email to myself with an IP from the sender, so I know whether I was hacked. 
+
+
+
+
+
+
 Timelines:
 
 
@@ -51,6 +59,9 @@ Personalities:
 Archduke Franz Ferdinand
 (All previously listed personalities have been added to the Personalities gallery and database)
 
+Ibrahim Traoré
+Georgy Zhukov
+
 
 Add all the apostules and other biblical figures
 
@@ -75,3 +86,75 @@ artists
 
 Dictionary:
 REPL
+
+
+Repositories:
+https://github.com/Belluxx/Aleph
+https://github.com/fingerprintjs/fingerprintjs
+
+Laws:
+(lets find a standard for the images)
+Law of the mirror — Your audience is a reflection of who you are. The energy, values, quirks, and standards you project in your content naturally attract viewers who share or aspire to those same traits.
+Law of future self — Create content for the person you are becoming, not just who you were yesterday. Positioning yourself around where you are headed pulls in opportunities and an audience aligned with your next stage of growth.
+Law of messaging — Clarity beats cleverness. People follow creators when they immediately understand what you stand for, what problem you solve, and why your perspective matters.
+Law of the enemy — Defining a clear "enemy" (a bad habit, outdated industry norm, common myth, or flawed mindset—rather than a specific person) unites your audience around a shared struggle and makes your stance memorable.
+Law of before — Document the struggle, rough drafts, and early stages before you achieve the result. People connect far more deeply with a transparent "work in progress" than a polished highlight reel that appears out of nowhere.
+Law of consistency — Repeated, predictable output builds trust with both human viewers and platform algorithms. Showing up reliably over time compounds reach and signals credibility.
+Law of polarity — Having a clear point of view naturally attracts your ideal audience while repelling people who aren't a fit. Trying to please everyone results in generic content that resonates with no one.
+Law of transformation — High-value content moves the viewer from a "before" state to an "after" state—whether that means teaching a skill, shifting a perspective, or sparking an emotional change.
+Law of levels — Different viewers are at different stages of awareness (beginners, intermediates, experts). Structuring content across entry-level hooks and deeper insights lets you capture broad reach while retaining dedicated fans.
+Law of gap — Authority comes from bridging the gap between where your audience currently is and where they want to be, even if you are only a few steps ahead of them on the same path.
+Law of repeated offender — Your best ideas deserve to be repeated, reframed, and remixed. Most of your audience won't see a post the first time, and repeating core themes across different angles is how you become known for something specific.   
+The Swimmers Body Illusion
+
+
+Repositories:
+https://github.com/qybaihe/bla
+https://github.com/userisaziz/google-maps-leads-scraper
+https://github.com/smicallef/spiderfoot
+https://github.com/BaaRai/ARTEX
+https://github.com/sudiptacmd/homedroid
+https://github.com/riccardoalv/omini
+
+[https://github.com/modelcontextprotocol/servers/tree/main/src/github](https://github.com/modelcontextprotocol/servers/tree/main/src/github)
+[https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search)
+[https://github.com/modelcontextprotocol/servers/tree/main/src/postgres](https://github.com/modelcontextprotocol/servers/tree/main/src/postgres)
+[https://github.com/modelcontextprotocol/servers/tree/main/src/slack](https://github.com/modelcontextprotocol/servers/tree/main/src/slack)
+[https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem)
+[https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking)
+[https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer](https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer)
+[https://github.com/modelcontextprotocol/servers/tree/main/src/memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory)
+[https://github.com/modelcontextprotocol/servers/tree/main/src/everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything)
+[https://github.com/modelcontextprotocol/servers/tree/main/src/google-drive](https://github.com/modelcontextprotocol/servers/tree/main/src/google-drive)
+[https://github.com/modelcontextprotocol/servers/tree/main/src/notion](https://github.com/modelcontextprotocol/servers/tree/main/src/notion)
+[https://github.com/modelcontextprotocol/servers/tree/main/src/docker](https://github.com/modelcontextprotocol/servers/tree/main/src/docker)
+[https://github.com/modelcontextprotocol/servers/tree/main/src/gitlab](https://github.com/modelcontextprotocol/servers/tree/main/src/gitlab)
+[https://github.com/modelcontextprotocol/servers/tree/main/src/obsidian](https://github.com/modelcontextprotocol/servers/tree/main/src/obsidian)
+[https://github.com/modelcontextprotocol/servers/tree/main/src/sentry](https://github.com/modelcontextprotocol/servers/tree/main/src/sentry)
+[https://github.com/modelcontextprotocol/servers/tree/main/src/spotify](https://github.com/modelcontextprotocol/servers/tree/main/src/spotify)
+[https://github.com/modelcontextprotocol/servers/tree/main/src/airtable](https://github.com/modelcontextprotocol/servers/tree/main/src/airtable)
+[https://github.com/modelcontextprotocol/servers/tree/main/src/elasticsearch](https://github.com/modelcontextprotocol/servers/tree/main/src/elasticsearch)
+[https://github.com/modelcontextprotocol/servers/tree/main/src/fetch](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch)
+
+Arts:
+Victoria Mortis (1921) by Owe Zerge
+
+
+Projects:
+Remote Gaming: Sunshine - Moonlight
+
+Websites:
+
+
+AI Tools:
+
+Books:
+The Art of Thinking Clearly
+
+Quotes:
+Epicurus - Do not spoil what you have by desiring what you have not; remember that what you now have was once among the things you only hoped for.
+
+
+
+Nice:
+Adversarial Clothing: Clothes that disable Computer Vision

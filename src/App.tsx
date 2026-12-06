@@ -22,6 +22,39 @@ const SwarmRoom = lazy(() =>
 const OpenWebUIPage = lazy(() =>
   import('./pages/OpenWebUIPage').then((m) => ({ default: m.OpenWebUIPage }))
 )
+const AIPromptsPage = lazy(() =>
+  import('./pages/AIPromptsPage').then((m) => ({ default: m.AIPromptsPage }))
+)
+const AlgorithmsPage = lazy(() =>
+  import('./pages/AlgorithmsPage').then((m) => ({ default: m.AlgorithmsPage }))
+)
+const AIToolsPage = lazy(() =>
+  import('./pages/AIToolsPage').then((m) => ({ default: m.AIToolsPage }))
+)
+const WebsitesPage = lazy(() =>
+  import('./pages/WebsitesPage').then((m) => ({ default: m.WebsitesPage }))
+)
+const LearningResourcesPage = lazy(() =>
+  import('./pages/LearningResourcesPage').then((m) => ({ default: m.LearningResourcesPage }))
+)
+const GamesPage = lazy(() =>
+  import('./pages/GamesPage').then((m) => ({ default: m.GamesPage }))
+)
+const TestsPage = lazy(() =>
+  import('./pages/TestsPage').then((m) => ({ default: m.TestsPage }))
+)
+const BrowserEnginesPage = lazy(() =>
+  import('./pages/BrowserEnginesPage').then((m) => ({ default: m.BrowserEnginesPage }))
+)
+const VideosPage = lazy(() =>
+  import('./pages/VideosPage').then((m) => ({ default: m.VideosPage }))
+)
+const PhotosPage = lazy(() =>
+  import('./pages/PhotosPage').then((m) => ({ default: m.PhotosPage }))
+)
+const MusicPage = lazy(() =>
+  import('./pages/MusicPage').then((m) => ({ default: m.MusicPage }))
+)
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -88,6 +121,46 @@ export function App() {
             <Route path="tools/open-webui/" element={<OpenWebUIPage />} />
             <Route path="tools/openwebui" element={<OpenWebUIPage />} />
             <Route path="tools/openwebui/" element={<OpenWebUIPage />} />
+
+            {/* Dedicated AI Prompts Library */}
+            <Route path="gallery/ai-prompts" element={<AIPromptsPage />} />
+            <Route path="gallery/ai-prompts/" element={<AIPromptsPage />} />
+
+            {/* Dedicated Algorithms Reference */}
+            <Route path="gallery/algorithms" element={<AlgorithmsPage />} />
+            <Route path="gallery/algorithms/" element={<AlgorithmsPage />} />
+
+            {/* Dedicated AI Tools Directory */}
+            <Route path="gallery/ai-tools" element={<AIToolsPage />} />
+            <Route path="gallery/ai-tools/" element={<AIToolsPage />} />
+
+            {/* Dedicated Websites Directory */}
+            <Route path="gallery/websites" element={<WebsitesPage />} />
+            <Route path="gallery/websites/" element={<WebsitesPage />} />
+
+            {/* Dedicated Learning Resources Directory */}
+            <Route path="gallery/learning-resources" element={<LearningResourcesPage />} />
+            <Route path="gallery/learning-resources/" element={<LearningResourcesPage />} />
+
+            {/* Dedicated Games Directory */}
+            <Route path="gallery/games" element={<GamesPage />} />
+            <Route path="gallery/games/" element={<GamesPage />} />
+
+            {/* Dedicated Software Testing Guide */}
+            <Route path="gallery/tests" element={<TestsPage />} />
+            <Route path="gallery/tests/" element={<TestsPage />} />
+
+            {/* Dedicated Browser Engines & Web Ecosystem */}
+            <Route path="gallery/browser-engines" element={<BrowserEnginesPage />} />
+            <Route path="gallery/browser-engines/" element={<BrowserEnginesPage />} />
+
+            {/* Backend-Served Media Galleries */}
+            <Route path="gallery/videos" element={<VideosPage />} />
+            <Route path="gallery/videos/" element={<VideosPage />} />
+            <Route path="gallery/photos" element={<PhotosPage />} />
+            <Route path="gallery/photos/" element={<PhotosPage />} />
+            <Route path="gallery/music" element={<MusicPage />} />
+            <Route path="gallery/music/" element={<MusicPage />} />
 
             {/* Individual Interactive Items and Articles */}
             <Route path="agents/:slug" element={<DynamicItemPage section="rendered_agents" />} />
