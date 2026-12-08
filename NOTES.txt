@@ -2,9 +2,14 @@
 
 npm run dev
 
+sudo update-antigravity-ide
 
-
-NoneyPot, SpyWare, Bait file, canary token types, sends email to myself with an IP from the sender, so I know whether I was hacked. 
+NoneyPot, 
+SpyWare, 
+Bait file, 
+canary token types, 
+sends email to myself with an IP from the sender, 
+so I know whether I was hacked. 
 
 
 
@@ -93,9 +98,14 @@ https://github.com/Belluxx/Aleph
 https://github.com/fingerprintjs/fingerprintjs
 
 Laws:
+
+Flat neo-editorial vector illustration in the style of The New Yorker and Kurzgesagt, visualizing the psychological concept known as "[NAME OF THE LAW]" which states that [EXPLANATION OF THE LAW]. 
+
+The illustration should show a minimalist, creative geometric metaphor of this concept, using simple stylized human silhouettes and clean symbolic objects without clutter. Set against a solid deep charcoal-slate background (#181B22) for dark-mode UI. Strictly limited color palette of off-white (#F1F5F9), muted slate gray (#475569), electric sky blue (#38BDF8), and a single warm coral-amber accent (#FB7185) as the glowing focal point. Clean vector shapes, balanced negative space, centered framing, 16:9 aspect ratio, absolutely no text, no letters, no numbers, no labels, no speech bubbles, no borders.
+
 (lets find a standard for the images)
-Law of the mirror — Your audience is a reflection of who you are. The energy, values, quirks, and standards you project in your content naturally attract viewers who share or aspire to those same traits.
-Law of future self — Create content for the person you are becoming, not just who you were yesterday. Positioning yourself around where you are headed pulls in opportunities and an audience aligned with your next stage of growth.
+* Law of the mirror — Your audience is a reflection of who you are. The energy, values, quirks, and standards you project in your content naturally attract viewers who share or aspire to those same traits.
+* Law of future self — Create content for the person you are becoming, not just who you were yesterday. Positioning yourself around where you are headed pulls in opportunities and an audience aligned with your next stage of growth.
 Law of messaging — Clarity beats cleverness. People follow creators when they immediately understand what you stand for, what problem you solve, and why your perspective matters.
 Law of the enemy — Defining a clear "enemy" (a bad habit, outdated industry norm, common myth, or flawed mindset—rather than a specific person) unites your audience around a shared struggle and makes your stance memorable.
 Law of before — Document the struggle, rough drafts, and early stages before you achieve the result. People connect far more deeply with a transparent "work in progress" than a polished highlight reel that appears out of nowhere.
@@ -105,8 +115,31 @@ Law of transformation — High-value content moves the viewer from a "before" st
 Law of levels — Different viewers are at different stages of awareness (beginners, intermediates, experts). Structuring content across entry-level hooks and deeper insights lets you capture broad reach while retaining dedicated fans.
 Law of gap — Authority comes from bridging the gap between where your audience currently is and where they want to be, even if you are only a few steps ahead of them on the same path.
 Law of repeated offender — Your best ideas deserve to be repeated, reframed, and remixed. Most of your audience won't see a post the first time, and repeating core themes across different angles is how you become known for something specific.   
-The Swimmers Body Illusion
 
+Law of Assumption: Popularized by Neville Goddard, this states that whatever you genuinely assume and feel to be true—acting as though your desire is already fulfilled—will eventually harden into fact in your reality.
+Law of Detachment: You must release obsessive attachment to how and when a goal happens; clinging tightly creates resistance, whereas trusting the outcome allows things to unfold naturally.
+Law of Reflection: Your external reality and relationships act as a mirror of your internal state, beliefs, and subconscious self-concept.
+Law of Becoming: You attract and experience what you are (your identity and habits), not merely what you wish for or chase from a place of lack.
+Law of Habit: Repeated thoughts, emotional reactions, and daily behaviors carve neural and behavioral defaults that quietly dictate your long-term trajectory.
+Law of Gratitude: Deliberately focusing on appreciation shifts your baseline mindset from scarcity to abundance, making you notice and act on more positive opportunities.
+Law of Autosuggestion: Coined by Émile Coué and popularized by Napoleon Hill, it holds that repeating deliberate affirmations or mental images gradually reprograms your subconscious beliefs.
+Law of Momentum: Consistent small actions compound over time; once a positive or negative pattern is in motion, it requires far less energy to sustain than to start from a standstill.
+Law of Clarity: Vague intentions produce vague results; clearly defining exactly what you want directs your focus, decisions, and energy efficiently.
+Law of Terminal (or Terminus / End): Focus on the end result rather than getting bogged down in the middle steps—similar to "living in the end," where you anchor your mindset to the final outcome.
+Law of Attention: Whatever you give your sustained focus and mental energy to—whether problems or solutions—expands in your perception and experience.
+
+The Swimmers Body Illusion
+Law of Effect: Behaviors followed by satisfying consequences are more likely to be repeated, while those followed by unpleasant consequences are less likely to recur.
+Yerkes–Dodson Law: Performance increases with physiological or mental arousal, but only up to an optimal point; beyond that threshold, high stress causes performance to drop.
+Hick's Law: The time it takes to make a decision increases logarithmically as the number and complexity of choices grow.
+Weber–Fechner Law: The perceived change in a stimulus is proportional to its initial intensity—meaning the larger or stronger something already is, the bigger the change required for you to notice a difference.
+Parkinson's Law: Work expands to fill whatever amount of time is allotted for its completion.
+Law of Least Effort: When choosing among several ways to achieve the same goal, people naturally gravitate toward the option that requires the least physical or cognitive effort.
+Zeigarnik Effect (Law): People remember uncompleted or interrupted tasks much better than tasks they have already finished.
+Peak–End Rule (Law): People judge an entire experience largely based on how they felt at its most intense point (the peak) and at its conclusion (the end), rather than the average of every moment.
+Serial Position Effect (Law): When presented with a list, people recall the first items (primacy effect) and the last items (recency effect) best, while forgetting the middle items.
+Pygmalion Effect (Law): Higher expectations placed on a person lead to an increase in their actual performance, acting as a self-fulfilling prophecy.
+Ben Franklin Effect (Law): Someone who has already done a favor for you is more likely to do another favor for you—and like you more—than someone you have done a favor for, as their mind rationalizes the initial kindness.
 
 Repositories:
 https://github.com/qybaihe/bla

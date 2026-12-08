@@ -1,0 +1,80 @@
+.zip-bomb-page {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  color: white;
+}
+
+.zip-bomb-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.zip-bomb-header h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.zip-bomb-header p {
+  color: #aaa;
+  font-size: 1.2rem;
+}
+
+.zip-bomb-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.zip-bomb-card {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.zip-bomb-card:hover {
+  transform: translateY(-5px);
+  border-color: #666;
+}
+
+.zip-bomb-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.zip-bomb-card p {
+  color: #ccc;
+  margin-bottom: 1rem;
+  min-height: 3em;
+}
+
+.size-tag {
+  font-weight: bold;
+  color: #888 !important;
+  margin-bottom: 1.5rem !important;
+}
+
+.download-btn {
+  background: #fff;
+  color: #000;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.download-btn:hover {
+  background: #ddd;
+}
+
+.download-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+"
