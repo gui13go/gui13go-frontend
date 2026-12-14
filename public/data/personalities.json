@@ -5142,7 +5142,7 @@
     ],
     "slug": "xuanzang",
     "flag": "🇨🇳 China",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "China",
       "Tang dynasty",
@@ -7013,7 +7013,7 @@
     ],
     "slug": "al-ghazali",
     "flag": "🇹🇷 Seljuk Empire",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Seljuk Empire",
       "Turkey",
@@ -7464,7 +7464,7 @@
     ],
     "slug": "eleanor-of-aquitaine",
     "flag": "🇫🇷 France",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "France",
       "Duchy of Aquitaine"
@@ -7509,7 +7509,7 @@
     ],
     "slug": "frederick-barbarossa",
     "flag": "🇩🇪 Holy Roman Empire",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Holy Roman Empire",
       "Germany",
@@ -7571,7 +7571,7 @@
     ],
     "slug": "averroes-ibn-rushd",
     "flag": "🇪🇸 Al-Andalus",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Al-Andalus",
       "Spain"
@@ -8002,7 +8002,7 @@
     ],
     "slug": "richard-the-lionheart",
     "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "England",
       "United Kingdom"
@@ -8185,7 +8185,7 @@
     "quotes": [],
     "slug": "leonardo-of-pisa",
     "flag": "🇮🇹 Italy",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Italy",
       "Republic of Pisa"
@@ -9451,7 +9451,7 @@
     ],
     "slug": "marco-polo",
     "flag": "🇮🇹 Italy",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Italy",
       "Republic of Venice"
@@ -9480,7 +9480,7 @@
     "quotes": [],
     "slug": "osman-i",
     "flag": "🇹🇷 Ottoman Empire",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Ottoman Empire",
       "Turkey"
@@ -9771,7 +9771,7 @@
     ],
     "slug": "giotto-di-bondone",
     "flag": "🇮🇹 Italy",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Italy",
       "Republic of Florence"
@@ -9944,7 +9944,7 @@
     ],
     "slug": "william-of-ockham",
     "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "England",
       "United Kingdom"
@@ -10092,7 +10092,7 @@
     ],
     "slug": "robert-the-bruce",
     "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Scotland",
       "United Kingdom"
@@ -10792,7 +10792,7 @@
     "quotes": [],
     "slug": "filippo-brunelleschi",
     "flag": "🇮🇹 Italy",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Italy"
     ]
@@ -10855,7 +10855,7 @@
     "quotes": [],
     "slug": "donatello",
     "flag": "🇮🇹 Italy",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Italy",
       "Republic of Florence"
@@ -11504,7 +11504,7 @@
     ],
     "slug": "jan-van-eyck",
     "flag": "🇧🇪 Belgium",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Belgium",
       "Southern Netherlands"
@@ -11639,7 +11639,7 @@
     ],
     "slug": "mehmed-ii-the-conqueror",
     "flag": "🇹🇷 Ottoman Empire",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Ottoman Empire",
       "Turkey"
@@ -11672,7 +11672,7 @@
     "quotes": [],
     "slug": "sandro-botticelli",
     "flag": "🇮🇹 Italy",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Italy"
     ]
@@ -11774,7 +11774,7 @@
     "quotes": [],
     "slug": "hieronymus-bosch",
     "flag": "🇳🇱 Netherlands",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Netherlands",
       "Northern Low Countries"
@@ -12032,7 +12032,7 @@
     "quotes": [],
     "slug": "amerigo-vespucci",
     "flag": "🇮🇹 Italy",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Italy",
       "Republic of Florence",
@@ -12555,7 +12555,7 @@
     ],
     "slug": "albrecht-durer",
     "flag": "🇩🇪 Germany",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Germany",
       "Duchy of Bavaria"
@@ -15269,7 +15269,7 @@
     ],
     "slug": "tycho-brahe",
     "flag": "🇩🇰 Denmark",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Denmark"
     ]
@@ -16362,7 +16362,7 @@
     ],
     "slug": "john-donne",
     "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "England",
       "United Kingdom"
@@ -17175,7 +17175,7 @@
     ],
     "slug": "oliver-cromwell",
     "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "England",
       "United Kingdom",
@@ -18187,7 +18187,7 @@
     "quotes": [],
     "slug": "anton-van-leeuwenhoek",
     "flag": "🇳🇱 Netherlands",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Netherlands",
       "Dutch Republic"
@@ -20055,7 +20055,7 @@
     ],
     "slug": "carl-linnaeus",
     "flag": "🇸🇪 Sweden",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Sweden"
     ]
@@ -22080,7 +22080,7 @@
     ],
     "slug": "antoine-laurent-lavoisier",
     "flag": "🇫🇷 France",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "France"
     ]
@@ -23194,7 +23194,7 @@
     ],
     "slug": "horatio-nelson",
     "flag": "🇬🇧 United Kingdom",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "United Kingdom"
     ]
@@ -24114,7 +24114,7 @@
     ],
     "slug": "arthur-wellesley-1st-duke-of-wellington",
     "flag": "🇮🇪 Ireland",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Ireland",
       "United Kingdom",
@@ -26013,7 +26013,7 @@
     ],
     "slug": "lord-byron",
     "flag": "🇬🇧 United Kingdom",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "United Kingdom"
     ]
@@ -30593,7 +30593,7 @@
     ],
     "slug": "james-monroe",
     "flag": "🇺🇸 United States",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "United States"
     ]
@@ -31380,7 +31380,7 @@
     ],
     "slug": "florence-nightingale",
     "flag": "🇬🇧 United Kingdom",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "United Kingdom"
     ]
@@ -31634,7 +31634,7 @@
     ],
     "slug": "anita-garibaldi",
     "flag": "🇧🇷 Brazil",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Brazil"
     ]
@@ -33925,7 +33925,7 @@
     ],
     "slug": "dmitry-mendeleyev",
     "flag": "🇷🇺 Russia",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Russia",
       "Russian Empire"
@@ -34169,7 +34169,7 @@
     ],
     "slug": "william-morris",
     "flag": "🇬🇧 United Kingdom",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "United Kingdom"
     ]
@@ -35859,7 +35859,7 @@
     ],
     "slug": "pierre-auguste-renoir",
     "flag": "🇫🇷 France",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "France"
     ]
@@ -38038,7 +38038,7 @@
     ],
     "slug": "george-eastman",
     "flag": "🇺🇸 United States",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "United States"
     ]
@@ -40126,7 +40126,7 @@
     "quotes": [],
     "slug": "konstantin-stanislavsky",
     "flag": "🇷🇺 Russia",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Russia",
       "Russian Empire",
@@ -42194,7 +42194,7 @@
     ],
     "slug": "maria-montessori",
     "flag": "🇮🇹 Italy",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Italy"
     ]
@@ -45928,7 +45928,7 @@
     "slug": "eurico-gaspar-dutra",
     "keywords": "eurico gaspar dutra 🇧🇷 brazil 1883–1974 presidents of brazil military constitution of 1946 highways cold war feb construction of the rodovia presidente dutra connecting rio de janeiro and são paulo (1951) organization of the brazilian expeditionary force (feb) as minister of war (1942–1945) promulgation of the democratic 1946 brazilian constitution creation of the salte plan (saúde, alimentação, transporte e energia)",
     "flag": "🇧🇷 Brazil",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Brazil"
     ]
@@ -47171,7 +47171,7 @@
     ],
     "slug": "eugene-o-neill",
     "flag": "🇺🇸 United States",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "United States"
     ]
@@ -48505,7 +48505,7 @@
     ],
     "slug": "cole-porter",
     "flag": "🇺🇸 United States",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "United States"
     ]
@@ -49394,7 +49394,7 @@
     ],
     "slug": "john-ford",
     "flag": "🇺🇸 United States",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "United States"
     ]
@@ -50670,7 +50670,7 @@
     ],
     "slug": "lampiao",
     "flag": "🇧🇷 Brazil",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Brazil"
     ]
@@ -54512,7 +54512,7 @@
     "quotes": [],
     "slug": "katherine-hepburn",
     "flag": "🇺🇸 United States",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "United States"
     ]
@@ -56165,7 +56165,7 @@
     ],
     "slug": "maria-bonita",
     "flag": "🇧🇷 Brazil",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Brazil"
     ]
@@ -56998,7 +56998,7 @@
     ],
     "slug": "hedy-lamarr",
     "flag": "🇦🇹🇺🇸 Austria / United States",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Austria",
       "United States"
@@ -57669,7 +57669,7 @@
     ],
     "slug": "janio-quadros",
     "flag": "🇧🇷 Brazil",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Brazil"
     ]
@@ -58796,7 +58796,7 @@
     ],
     "slug": "federico-fellini",
     "flag": "🇮🇹 Italy",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Italy"
     ]
@@ -60655,7 +60655,7 @@
     ],
     "slug": "thich-nhat-hanh",
     "flag": "🇻🇳🇫🇷 Vietnam / France",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Vietnam",
       "France"
@@ -62862,7 +62862,7 @@
     ],
     "slug": "raoni-metuktire",
     "flag": "🇧🇷 Brazil",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Brazil"
     ]
@@ -63266,7 +63266,7 @@
     ],
     "slug": "alexei-leonov",
     "flag": "🇷🇺 Soviet Union",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Soviet Union",
       "Russia"
@@ -66934,7 +66934,7 @@
     ],
     "slug": "konrad-adenauer",
     "flag": "🇩🇪 Germany",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Germany",
       "Prussia"
@@ -70237,7 +70237,7 @@
     ],
     "slug": "richard-nixon",
     "flag": "🇺🇸 United States",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "United States"
     ]
