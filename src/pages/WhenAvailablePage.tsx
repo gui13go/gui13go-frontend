@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import {
   Calendar,
   Check,
+  CheckSquare,
   Clock,
   Copy,
   Eraser,
@@ -22,6 +23,7 @@ import {
   PARTICIPANT_PALETTE,
   type PollState,
   SLOTS_PER_DAY,
+  TOTAL_SLOTS,
   createDefaultPoll,
   decodePollFromString,
   encodePollToHash,
@@ -318,6 +320,17 @@ export const WhenAvailablePage: React.FC = () => {
     }
   }
 
+  const handleSelectAllMine = () => {
+    if (!activeParticipantId) return
+    const allSlots = Array.from({ length: TOTAL_SLOTS }, (_, i) => i)
+    setPoll((prev) => ({
+      ...prev,
+      participants: prev.participants.map((p) =>
+        p.id === activeParticipantId ? { ...p, slots: allSlots } : p
+      ),
+    }))
+  }
+
   const handleClearMine = () => {
     if (!activeParticipantId) return
     setPoll((prev) => ({
@@ -536,10 +549,16 @@ export const WhenAvailablePage: React.FC = () => {
             </p>
           </div>
           {activeParticipant && (
-            <button type="button" className="wa-btn wa-btn-sm" onClick={handleClearMine}>
-              <Eraser size={13} />
-              <span>Clear Mine</span>
-            </button>
+            <div className="wa-action-group">
+              <button type="button" className="wa-btn wa-btn-sm" onClick={handleSelectAllMine}>
+                <CheckSquare size={13} />
+                <span>Select All</span>
+              </button>
+              <button type="button" className="wa-btn wa-btn-sm" onClick={handleClearMine}>
+                <Eraser size={13} />
+                <span>Clear Mine</span>
+              </button>
+            </div>
           )}
         </div>
 
