@@ -84,6 +84,12 @@ const HUB_META = {
       'Self-hosted multi-model AI workspace running on mss1 via Cloudflare Tunnel with local Ollama inference, RAG pipelines, and persistent chat history.',
     image: '/favicon.svg',
   },
+  '/tools/when-available/': {
+    title: 'When Available | Group Meeting Time Finder',
+    description:
+      'Find the best time for you, your students, and your colleagues to meet. Paint your availability, compare real-time overlaps, and share via link with zero sign-up.',
+    image: '/favicon.svg',
+  },
   '/geolayers/': {
     title: 'GeoLayers & Geospatial Intelligence | Gui13go',
     description:
@@ -575,6 +581,25 @@ export async function prerenderAll() {
       </main>
     `,
     outPath: path.join(DIST_DIR, 'tools', 'open-webui', 'index.html'),
+  })
+
+  // 5c. When Available Group Meeting Finder (/tools/when-available/)
+  tasks.push({
+    route: '/tools/when-available/',
+    content: `
+      <main class="main" style="max-width: 1220px; margin: 0 auto; padding: 24px 20px 80px;">
+        <header class="gallery-header" style="margin-bottom: 28px;">
+          <div class="gallery-breadcrumbs">
+            <a href="/">Home</a> <span>/</span> <a href="/tools/">Tools</a> <span>/</span> <span>When Available</span>
+          </div>
+          <h1 class="gallery-title">When Available</h1>
+          <p class="gallery-subtitle">
+            Find the best time for you, your students, and your colleagues to meet. Paint your availability, compare real-time overlaps, and share via link with zero sign-up.
+          </p>
+        </header>
+      </main>
+    `,
+    outPath: path.join(DIST_DIR, 'tools', 'when-available', 'index.html'),
   })
 
   // 6. Agora Swarm Chamber routes (/agents/agora/ and /agents/agora-swarm/)

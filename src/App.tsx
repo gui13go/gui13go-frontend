@@ -22,6 +22,9 @@ const SwarmRoom = lazy(() =>
 const OpenWebUIPage = lazy(() =>
   import('./pages/OpenWebUIPage').then((m) => ({ default: m.OpenWebUIPage }))
 )
+const WhenAvailablePage = lazy(() =>
+  import('./pages/WhenAvailablePage').then((m) => ({ default: m.WhenAvailablePage }))
+)
 const AIPromptsPage = lazy(() =>
   import('./pages/AIPromptsPage').then((m) => ({ default: m.AIPromptsPage }))
 )
@@ -121,6 +124,10 @@ export function App() {
             <Route path="tools/open-webui/" element={<OpenWebUIPage />} />
             <Route path="tools/openwebui" element={<OpenWebUIPage />} />
             <Route path="tools/openwebui/" element={<OpenWebUIPage />} />
+
+            {/* Dedicated Meeting Availability Finder */}
+            <Route path="tools/when-available" element={<WhenAvailablePage />} />
+            <Route path="tools/when-available/" element={<WhenAvailablePage />} />
 
             {/* Dedicated AI Prompts Library */}
             <Route path="gallery/ai-prompts" element={<AIPromptsPage />} />
