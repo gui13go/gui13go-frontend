@@ -2911,7 +2911,7 @@
     ],
     "slug": "hillel-the-elder",
     "flag": "🇮🇷 Ancient Persia",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Ancient Persia",
       "Iran",
@@ -5917,7 +5917,7 @@
     ],
     "slug": "firdawsi",
     "flag": "🇮🇷 Persia",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Persia",
       "Iran",
@@ -6487,7 +6487,7 @@
     ],
     "slug": "shen-kuo",
     "flag": "🇨🇳 China",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "China",
       "Song dynasty"
@@ -6540,7 +6540,7 @@
     ],
     "slug": "anselm-of-canterbury",
     "flag": "🇫🇷 France",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "France"
     ]
@@ -6676,7 +6676,7 @@
     ],
     "slug": "su-shi-su-dongpo",
     "flag": "🇨🇳 China",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "China",
       "Song dynasty"
@@ -6781,7 +6781,7 @@
     ],
     "slug": "rashi",
     "flag": "🇫🇷 France",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "France"
     ]
@@ -7174,7 +7174,7 @@
     ],
     "slug": "peter-abelard",
     "flag": "🇫🇷 France",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "France"
     ]
@@ -7638,7 +7638,7 @@
     ],
     "slug": "zhu-xi",
     "flag": "🇨🇳 China",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "China",
       "Song dynasty"
@@ -7949,7 +7949,7 @@
     ],
     "slug": "henry-ii-of-england",
     "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "England",
       "United Kingdom"
@@ -8152,7 +8152,7 @@
     ],
     "slug": "ibn-al-arabi",
     "flag": "🇲🇦 Maghreb",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Maghreb",
       "Morocco",
@@ -8452,7 +8452,7 @@
     "quotes": [],
     "slug": "john-i-of-england",
     "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "England",
       "United Kingdom"
@@ -8513,7 +8513,7 @@
     ],
     "slug": "dogen-zenji",
     "flag": "🇯🇵 Japan",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Japan"
     ]
@@ -9279,7 +9279,7 @@
     ],
     "slug": "louis-ix-of-france",
     "flag": "🇫🇷 France",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "France"
     ]
@@ -9569,7 +9569,7 @@
     ],
     "slug": "johannes-eckehart",
     "flag": "🇩🇪 Germany",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Germany"
     ]
@@ -9730,7 +9730,7 @@
     ],
     "slug": "john-duns-scotus",
     "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Scotland",
       "United Kingdom"
@@ -10995,7 +10995,7 @@
     "quotes": [],
     "slug": "yung-lo",
     "flag": "🇨🇳 China",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "China",
       "Ming dynasty",
@@ -12169,7 +12169,7 @@
     ],
     "slug": "ivan-the-great",
     "flag": "🇷🇺 Russia",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Russia"
     ]
@@ -12400,7 +12400,7 @@
     "quotes": [],
     "slug": "lorenzo-de-medici",
     "flag": "🇮🇹 Italy",
-    "hasPortrait": false,
+    "hasPortrait": true,
     "countries": [
       "Italy",
       "Republic of Florence"
