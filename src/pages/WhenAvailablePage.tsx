@@ -913,7 +913,7 @@ export const WhenAvailablePage: React.FC = () => {
           <textarea
             className="wa-textarea"
             aria-label="Shared poll URLs"
-            placeholder="https://guilhermeviegas.dev/tools/when-available/#p=..."
+            placeholder="https://www.gui13go.pro/tools/when-available/#p=..."
             value={mergeInput}
             onChange={(e) => setMergeInput(e.target.value)}
           />

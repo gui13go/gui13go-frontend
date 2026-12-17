@@ -16,10 +16,10 @@
         const hostname = window.location.hostname;
         if (hostname === 'localhost' || hostname === '127.0.0.1') {
           // Attempt local backend gateway first if available, otherwise seamlessly use remote cluster
-          return 'https://ollama.guilhermeviegas.dev';
+          return 'https://ollama.gui13go.pro';
         }
       }
-      return 'https://ollama.guilhermeviegas.dev';
+      return 'https://ollama.gui13go.pro';
     })(),
     systemPrompt: '',
     greetingMessage: 'Lace \'em up! Coach Frank is here. What are your training or productivity goals today? No excuses, let\'s get to work!',

@@ -532,7 +532,7 @@ Signature phrases: 'Alice and Bob are dead.', 'Access: Granted.', 'Tick tock, Jo
     greetingMessage:
       "Access: Granted. I see you looking past the user-interface veneer. Name's J4ck3s0n. Ready to audit the perimeter or test where your defenses break?",
     quickPrompts: [
-      'Audit HTTP security headers for guilhermeviegas.dev',
+      'Audit HTTP security headers for www.gui13go.pro',
       'How would you enumerate subdomains on an enterprise target?',
       'Simulate an Nmap service scan against a perimeter router',
       "Why do you keep targeting John Doe's infrastructure?",

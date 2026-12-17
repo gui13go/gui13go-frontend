@@ -17,7 +17,7 @@ const DIST_DIR = path.join(FRONTEND_DIR, 'dist')
 const PUBLIC_DIR = path.join(FRONTEND_DIR, 'public')
 
 const SITE_NAME = 'Gui13go'
-const SITE_BASE_URL = 'https://gui13go.github.io'
+const SITE_BASE_URL = 'https://gui13go.pro'
 const DEFAULT_TITLE = 'Gui13go | Systems Engineering, Security & Architecture'
 const DEFAULT_DESCRIPTION =
   'Personal technical portfolio and blog on GNU/Linux, Systems Engineering, Security, Virtualization, and Cloud Architecture.'

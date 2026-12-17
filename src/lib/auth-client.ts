@@ -28,7 +28,7 @@ export interface SessionData {
 // In production or development, it points to the API backend gateway
 export const AUTH_SERVER_URL =
   import.meta.env.VITE_AUTH_SERVER_URL ||
-  (API_BASE_URL.includes('ollama') ? 'https://api.guilhermeviegas.dev' : API_BASE_URL)
+  (API_BASE_URL.includes('ollama') ? 'https://api.gui13go.pro' : API_BASE_URL)
 
 export const authClient = createAuthClient({
   baseURL: AUTH_SERVER_URL,

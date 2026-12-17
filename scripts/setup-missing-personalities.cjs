@@ -145,7 +145,7 @@ ${cssContent}
           avatar: ${JSON.stringify(avatarSrc)},
           role: ${JSON.stringify(roleDates)},
           model: 'gemma4:latest',
-          apiBaseUrl: 'https://ollama.guilhermeviegas.dev',
+          apiBaseUrl: 'https://ollama.gui13go.pro',
           systemPrompt: ${JSON.stringify(systemPrompt)},
           greetingMessage: ${JSON.stringify(greeting)},
           quickPrompts: ${JSON.stringify(quickPrompts)}

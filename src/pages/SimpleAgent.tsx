@@ -13,7 +13,7 @@ interface ChatMessage {
   timestamp: string
 }
 
-const OLLAMA_BASE_URL = 'https://ollama.guilhermeviegas.dev'
+const OLLAMA_BASE_URL = 'https://ollama.gui13go.pro'
 const MODEL_NAME = 'gemma4:latest'
 
 // Helper: Strip raw HTML tags if model returns any
